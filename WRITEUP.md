@@ -11,11 +11,19 @@ The approach is to measure, for a given amount of data, how well the best *wrong
 The main findings:
 
 - **A margin law.** For structures that are wrong in most of their atoms, the best achievable fit depends on the number of reflections per coordinate, written ρ, and hardly at all on the size of the structure. Between ρ = 1.5 and 4 it follows roughly 0.54 × exp(−3.57 / ρ). This comes from simulations of 8 to 20 atoms.
-- **A mechanism.** The average misfit of wrong structures depends only on ρ, their spread shrinks as the data grow, and their number grows exponentially with size. These effects cancel, which is why size drops out.
-- **A practical threshold.** With the roughly 10% error of a simple atomic model, the law puts the limit near ρ = 2. For typical organic crystals that is about 1.7 Å.
+- **A mechanism.** The average misfit of wrong structures depends only on ρ, their spread shrinks as the data grow, and their number is assumed to grow exponentially with size, which was not measured. If that holds, these effects cancel, which would explain why size drops out.
+- **A practical threshold.** With the roughly 10% error of a simple atomic model, the law puts the limit near ρ = 2. For typical organic crystals treated without symmetry that is about 1.8 Å.
 - **A blind test on 55 new structures.** Predictions were written down before any run. The rule held as a floor: below ρ = 1.6 the solver succeeded in 2% of cases. It did not hold as a guarantee: above ρ = 3 the solver succeeded in 47%, short of the predicted majority. One prediction, that wrong structures would usually fit as well as the true one at low ρ, was not confirmed.
 
-This is an empirical law with a partial explanation. It is not a theorem, and it does not solve the phase problem. It is a quantitative statement about when the problem is solvable from intensities alone, which the earlier literature flagged as unstudied.
+Added on 22 December 2026, and reported in the section on the benchmark:
+
+- **A benchmark.** 468 structures with measured data in five common space groups, with the information measure attached to every case, a scorer, a no-data control and a baseline.
+- **With symmetry imposed, the changeover came lower than predicted.** On 60 of those structures, a wrong structure fitted as well as the true one in 21 of 63 cases below ρ = 1.6 and in none of 117 cases above it. All 21 were at 2.5 Å and none at 2.0 Å. The first version of this report gave 51 of 63 below 1.6 and 9 of 117 above; those figures came from a scaling error found in review and are withdrawn. Counting with symmetry roughly doubles ρ, which moves the resolution where ρ falls to 1.6 from about 1.9 Å to about 2.3 Å for the median structure.
+- **With the molecule known, a similar changeover, and solutions at low resolution.** Treating each molecule as a rigid body with twistable bonds cuts the unknowns from about 48 to about 9. A wrong structure fitted as well as the true one in 31 of 36 cases below ρ = 1.6, in 3 of 15 between 1.6 and 2.1, and in none of 162 above. About half of the structures were solved at 2.0 to 3.0 Å, where the free-atom baseline solved none. The method is the established one from powder diffraction, and for a known molecule the count in reflections per unknown is, by construction, close to a score already used in protein crystallography. No new principle is claimed for this case.
+
+**Reviewed and corrected on 22 December 2026.** Three AI reviewer agents checked the numbers, the science and prior work, and the code. They found a scaling error in the two benchmark tests, a wrong figure in this summary, claims that went beyond the evidence, and missing prior work. The tests were re-run and the report corrected. What changed is listed in the section “Review and corrections”. The limits that remain: the searches were light, so every margin is an upper bound; the samples are small; and the prior-work check is still not a systematic review.
+
+“Law” is shorthand here for an empirical curve fitted to simulations, with a partial and unproven explanation. Every margin quoted is the best found by a finite search, so it is an upper bound, and these searches cannot prove that a structure is unique. It is not a theorem, and it does not solve the phase problem. It is a quantitative statement about when the problem is solvable from intensities alone, which the earlier literature flagged as unstudied.
 
 ## Background
 
@@ -40,9 +48,15 @@ The question of how many structures share the same intensities goes back to Patt
 
 So the count of exact solutions at the minimum is known, and the idea of error-induced ambiguity has a name. What was not found in these papers, or in a wider search, is a measurement of how the margin against wrong structures grows with data, for structures of realistic size in three dimensions. That is the gap this study addresses. The search was not exhaustive, and later papers in the Fischer series were read only as abstracts.
 
+**Added after review: earlier work on counting constraints.** Comparing the number of independent data with the number of unknowns is an old idea, and the first version of this report should have cited the work below. A reviewer pointed it out. The entries have been checked here against the papers’ abstracts only, not their full texts.
+
+- *Continuous densities.* Miao, Sayre and Chapman (1998) argued that intensities sampled at the Bragg positions leave the phase problem underdetermined by a factor of two. Elser and Millane (2008) derived a necessary condition for uniqueness from the support and symmetry of the object. Millane and Arnal (2015) characterised the crystallographic problem by a constraint ratio that depends on the size and symmetry of the molecule and of the cell. The ratio ρ used here is the same kind of quantity, counted for atoms and not for density. Those papers give a condition for uniqueness with exact data. What is measured here is how fast the margin grows once that condition is passed.
+- *Random measurements.* Maillard, Loureiro, Krzakala and Zdeborová (2020) prove sharp thresholds in the ratio of measurements to unknowns for phase retrieval with random sensing matrices, and a gap between what is possible in principle and what known fast algorithms reach. The setting is not crystallography, but the pattern found in this study, a floor in data per unknown with solvers falling short above it, has the same form.
+- *Practice.* The 1.2 Å rule comes from Sheldrick (1990), and Morris and Bricogne (2003) gave it a structural explanation. Wilson (1950) gave the largest likely R for a wrong structure, the classical reference for the random-structure value quoted in the next section. Read, Oeffner and McCoy (2020) measure the information gained by observing each reflection.
+
 ## Method
 
-**Model.** N equal point atoms at random positions in a triclinic cell with no symmetry. The data are the M lowest-resolution intensities, computed without error.
+**Model.** N equal point atoms at random positions in a cubic cell with no symmetry imposed. The data are the M lowest-resolution intensities, computed without error.
 
 **Misfit.** For a trial structure, R is the sum of absolute differences between trial and true amplitudes, divided by the sum of true amplitudes. R = 0 is a perfect fit. A random structure gives R near 0.6.
 
@@ -69,7 +83,7 @@ Best fit achieved by a structure with more than half its atoms misplaced. Each e
 | 3.0 | 16.2% | 16.9% | 17.0% | 17.9% | 16.4% |
 | 4.0 | 20.5% | 21.7% | 23.0% | 23.8% | 22.1% |
 
-Across a 2.5-fold range of size the margin at fixed ρ changes by about a tenth. The slight rise with size is probably the search becoming less effective for larger structures. The formula in the last column is a two-parameter fit made after seeing the data. It describes ρ from 1.5 to 4 and overestimates the margin at 1.2, where the margin must fall to zero as ρ approaches 1.
+Across a 2.5-fold range of size the margin at fixed ρ changes by 10 to 24% for ρ of 1.5 to 4, and nearly doubles at ρ = 1.2, where the values are small. The slight rise with size is probably the search becoming less effective for larger structures. The formula in the last column is a two-parameter fit made after seeing the data. It describes ρ from 1.5 to 4 and overestimates the margin at 1.2, where the margin must fall to zero as ρ approaches 1.
 
 ### Nearly right structures: the margin shrinks with size
 
@@ -85,11 +99,11 @@ For 8 atoms, raising the number of random trials from 100 to 10,000 lowered the 
 
 ## Why the law does not depend on size
 
-Three measured facts combine into an explanation.
+Two measured facts and one assumption combine into a possible explanation.
 
 1. **The typical wrong structure.** When a search stalls in a wrong local minimum, the average misfit depends only on ρ. It follows about 0.36 × (1 − 1/ρ): measured 6, 11, 17.5, 22, 25.5 and 29% at ρ = 1.2, 1.5, 2, 2.5, 3 and 4, against 6, 12, 18, 22, 24 and 27% from the formula. The same values appear for 8, 12, 16 and 20 atoms. The factor (1 − 1/ρ) is the fraction of measurements left over after the coordinates have absorbed what they can.
-2. **The spread.** For one target structure, the spread of misfits among wrong minima shrinks as one over the square root of the number of reflections. The product of spread and √M was 0.26, 0.29 and 0.30 for 8, 12 and 16 atoms at ρ = 3.
-3. **The number of wrong minima** grows exponentially with the number of atoms.
+2. **The spread.** For one target structure, the spread of misfits among wrong minima shrinks as one over the square root of the number of reflections. The product of spread and √M was 0.26, 0.29 and 0.30 for 8, 12 and 16 atoms at ρ = 3. This rests on one value of ρ. A reviewer who pooled all the runs did not find the product constant, so this is the weakest of the three steps.
+3. **The number of wrong minima** is assumed to grow exponentially with the number of atoms. This was not measured here. The 2014 paper in the table above shows such growth only for algebraic solutions at the minimum of data.
 
 The best wrong structure is the lowest draw from a distribution with fixed mean, a width proportional to 1/√N, and a number of draws exponential in N. For a bell-shaped distribution the lowest of e^(sN) draws lies √(2sN) widths below the mean. The √N cancels, leaving a quantity that depends only on ρ. This is the structure of the random energy model from statistical physics.
 
@@ -106,7 +120,7 @@ The first check used measured intensities for five triclinic organic crystals fr
 | 1.5 Å | 3.3 to 3.9 | 9 to 12% | 22 to 27% | 18 to 22% |
 | 1.3 Å | 5.1 to 6.1 | 12 to 15% | 21 to 34% | 27 to 30% |
 
-The true structure misfits by about 10% at every resolution, because real atoms are not points. Wrong structures follow the shape of the law, running 20 to 40% higher, as expected from a light search and from model error. The gap between right and wrong opens near ρ = 2, where the law crosses 10%. At 2.0 Å wrong structures fit better than the truth for two of the five crystals.
+The true structure misfits by about 10% at every resolution, because real atoms are not points. Wrong structures follow the shape of the law only loosely: case by case, the best wrong fit ranged from 0.74 to 2.3 times the value from the law. A light search and model error would both push it above the law. The gap between right and wrong opens near ρ = 2, where the law crosses 10%. At 2.0 Å wrong structures fit better than the truth for two of the five crystals.
 
 These five structures had been used earlier in the project, so this is a consistency check and not a prediction.
 
@@ -139,19 +153,116 @@ These five structures had been used earlier in the project, so this is a consist
 
 Two disclosures. Solver output for three of the 55 structures was seen before the run settings were reduced for speed, and the predictions file records this. The solved fraction above ρ = 3.5 rests on 25 cases.
 
+## A benchmark, and two further tests of the law
+
+This section was added on 22 December 2026, after the blind test. It reports a benchmark built from 468 structures, one of which (COD 2201391) was also in the blind test, and two tests of the law made on it. Everything here was run after the law was stated, but none of it was pre-registered.
+
+### The benchmark
+
+A pilot test set for solving structures at reduced resolution from measured data: 468 published organic crystals containing only carbon, hydrogen, nitrogen and oxygen, in the five most common space groups (P-1, P2₁2₁2₁ and P2₁/c with 110 each, P2₁ with 97, C2/c with 41). Each is cut at 2.5, 2.0, 1.7, 1.5 and 1.2 Å, with the full data to 0.84 Å kept as a reference. Every case carries its number of reflections per unknown and the margin predicted by the law. The set comes with a scorer, a control in which the intensities are shuffled so that the structural information is destroyed, and one baseline.
+
+The baseline, charge flipping followed by peak picking, solved 79% of structures at full resolution, 6% at 1.2 Å and none from 1.5 Å down. On the control it solved 0 of 117. A short search found no existing open benchmark with measured single-crystal data at reduced resolution, an information measure per case, and a no-data control. That search covered two recent papers in detail and was not exhaustive. The no-data control is not new as an idea: a reviewer reports that the XDXD paper (Zhao and co-workers, arXiv 2510.17936) includes a run of its model without diffraction data. That paper was read here only as an abstract.
+
+### Counting with symmetry changes the numbers
+
+When the crystal symmetry is used, the unknowns are the coordinates of one asymmetric unit and the data are the symmetry-unique reflections. Counted this way the median ρ at 2.0 Å is 2.5, against 1.4 when symmetry is ignored. The earlier sections of this report ignore symmetry, as the solver used there did. With symmetry, only 21 of the 468 structures fall below ρ = 1.6 at 2.0 Å, while 435 do at 2.5 Å.
+
+### Test 1: the law with symmetry imposed
+
+For 60 structures, 12 from each space group, wrong structures were sought at 2.5, 2.0 and 1.7 Å by annealing the atoms of the asymmetric unit with every symmetry copy generated. A structure counts as wrong when fewer than half its atoms are within 0.5 Å of a true atom. The published structure was refined in the same point-atom model for comparison.
+
+The figures below are from a re-run made after review. The first version did not correct the measured amplitudes for their fall-off with resolution whenever a case had fewer than 160 reflections. That made the true structure fit worse than it should, a median R of 0.15 where the corrected value is 0.06 near ρ = 2, and so overstated how often a wrong structure won. The amplitudes are now divided by the fall-off expected from the atomic scattering factors of the cell contents and a typical thermal motion (B = 4 Å²), which uses nothing from the true structure.
+
+| ρ (symmetry used) | Cases | A wrong structure fits at least as well as the true one | True structure R, median | Best wrong R found, median | Law |
+| --- | --- | --- | --- | --- | --- |
+| below 1.2 | 21 | 15 (71%) | 0.030 | 0.022 | 0.015 |
+| 1.2 to 1.6 | 42 | 6 (14%) | 0.044 | 0.061 | 0.043 |
+| 1.6 to 2.1 | 15 | 0 | 0.058 | 0.137 | 0.084 |
+| 2.1 to 3.0 | 46 | 0 | 0.077 | 0.212 | 0.144 |
+| 3.0 to 4.0 | 22 | 0 | 0.089 | 0.253 | 0.186 |
+| above 4.0 | 34 | 0 | 0.111 | 0.348 | 0.248 |
+
+The changeover lies between ρ = 1.2 and 1.6. That is lower than the 1.6 to 2.1 the law predicted, and lower than the first version of this test reported. By resolution, a wrong structure won in 21 of 60 cases at 2.5 Å and in none at 2.0 or 1.7 Å. Below ρ = 1.6 the space groups without a centre of symmetry did worse: a wrong structure won in 15 of 27 such cases, against 6 of 36 for the centrosymmetric groups.
+
+Two things account for the lower changeover. The true structure fits better than the 10% assumed when the threshold was derived: 3 to 6% at these resolutions once the amplitudes are scaled properly. And the best wrong structures found fit worse than the law says they could, by a factor of 1.4 to 1.6 above ρ = 1.6, which is the direction a light search errs in.
+
+**Limit.** The search was light: three starts per case, and it reached the true structure in only 3 of the 180 cases. A stronger search would find better-fitting wrong structures, so the counts of wins by wrong structures are lower bounds, and the true changeover may lie higher than this table shows. This test cannot show that any structure is uniquely determined. An earlier remark that a longer search on one structure at 2.0 Å found a wrong structure at R = 0.144 against 0.121 for the true one was made before the scaling fix and has not been repeated.
+
+### Test 2: the law when the molecule is known
+
+If the molecule is known, the unknowns shrink to its position, its orientation and the twist about each rotatable bond: a median of 9 numbers per structure in this sample, against 48 atomic coordinates. Searching over those numbers is the direct-space method long used for powder diffraction, in programs such as DASH and FOX. The method is not new and no claim is made for it here.
+
+On the same 60 structures, with four random starts each and the start with the lowest R taken as the answer:
+
+| Resolution | Solved, molecule known | Solved, free atoms (charge-flipping baseline) |
+| --- | --- | --- |
+| 2.0 Å | 35 of 60 (58%) | 0 |
+| 2.5 Å | 34 of 60 (57%) | 0 |
+| 3.0 Å | 29 of 60 (48%) | not run |
+| 4.0 Å | 5 of 58 (9%) | not run |
+
+These figures are from the re-run after the scaling fix described under test 1; the first version gave 29, 35, 27 and 2. In 103 of the 104 cases where some start reached the true structure, it was also the start with the lowest R. The exception was at 4.0 Å. Success fell with flexibility: at 2.0 and 2.5 Å it was 96% for 5 to 7 unknowns, 72% for 8 to 10, 9% for 11 to 14, and 0 of 4 cases for 15 or more.
+
+Before the fix, re-running the 25 failures at 2.5 Å with twelve more starts solved 13 of them, which gave 48 of 60 (80%) with 16 starts. Replica exchange with the same number of moves solved 11, so the more elaborate search gave no advantage. That re-run has not been repeated with the fix.
+
+The count behind it, with ρ taken as reflections per rigid-body and twist parameter:
+
+| ρ (molecular unknowns) | Cases where a wrong structure was found | A wrong structure fits at least as well as the true one |
+| --- | --- | --- |
+| below 1.2 | 16 | 16 |
+| 1.2 to 1.6 | 20 | 15 |
+| 1.6 to 2.1 | 15 | 3 |
+| above 2.1 | 162 | 0 |
+
+In a further 25 cases above ρ = 2.1 every start reached the true structure, so no wrong structure was available to compare. The changeover here lies between 1.6 and 2.1, higher than for free atoms with symmetry in test 1. It is probed almost entirely at one resolution: 32 of the 34 ambiguous cases are at 4.0 Å and the other two at 3.0 Å, so in this test ρ cannot be separated from resolution. Above the changeover the best wrong structure found fits 12 to 19% worse than the law allows: medians of 0.165, 0.227, 0.291 and 0.378 against 0.139, 0.193, 0.249 and 0.339 from the formula, for ρ of 2.1 to 3, 3 to 4, 4 to 6 and 6 to 10.
+
+**Do the tests agree?** Only roughly. A changeover from ambiguous to unambiguous appeared in both benchmark tests, between 1.2 and 2.1 reflections per unknown: at 1.2 to 1.6 for free atoms with symmetry and at 1.6 to 2.1 for whole molecules. In the blind test on triclinic structures without symmetry, the true structure still fitted best in 43 of 47 cases below 1.6, so no changeover was seen there in the range tested. An earlier version of this report said the same threshold had appeared under three ways of counting the unknowns. The evidence does not support that statement and it is withdrawn. What the tests do share is that above about 2 reflections per unknown no wrong structure was found that fits as well as the true one. With searches this light, that is an observation and not a proof of uniqueness.
+
+**Limits of test 2.**
+
+- The shape of each molecule, including its rings, bond lengths and angles, was taken from the published structure. That is the usual shortcut in tests of such methods and is easier than starting from a drawn molecule.
+- The search was light: four starts per case, sixteen for the re-run failures.
+- Hydrogen atoms and thermal motion were left out, and the sample is 60 small structures.
+- The literature check for prior statements of this threshold was short: four searches and three papers read. It found rules of thumb, such as data “to at least 2.5 Å” for one drug molecule (Shankland, 2004), and no statement in terms of data per unknown. Two relevant papers on this kind of search were not read: a study of how to tune the annealing in DASH, and a benchmark method for global optimisation in powder structure solution by Shankland, Markvardsen and co-workers. A second check, made later, read the first of those two papers and found the closest prior work in protein crystallography; see the note on prior work below.
+
+**Follow-up on the first limit: molecules built from their diagrams.** The test was repeated without borrowing the molecular shape from the answer. Only the bonding, bond orders and stereochemistry were read from the published structure, which is what a chemist’s drawing holds. Fresh three-dimensional models were then built with standard chemistry software (RDKit: distance geometry, then a force-field relaxation). A single built model often had the wrong ring pucker, so up to eight distinct shapes were kept per molecule and the starts cycled through them. Of the 60 structures, 49 could be built this way; the other 11 are salts or have a molecule on a symmetry element.
+
+| Resolution | Solved, built shapes, 8 starts | Solved, published shape, 4 starts |
+| --- | --- | --- |
+| 2.0 Å | 32 of 49 (65%) | 25 of 49 |
+| 2.5 Å | 33 of 49 (67%) | 33 of 49 (42 with 16 starts) |
+| 3.0 Å | 33 of 49 (67%) | 26 of 49 |
+
+The table above is from before the scaling fix; its re-run is in progress and the figures will be replaced. On those figures the result does not depend on taking the shape from the answer. Solved structures fit slightly worse with built shapes (R higher by 0.02 in the median), and in none of the 141 cases did a wrong structure fit as well as the published one, though in one case at 2.5 Å a start that reached the right structure did not have the lowest R. The test was not run at 4.0 Å, where most of the ambiguity in the published-shape test lies. The comparison is not at equal effort, eight starts against four or sixteen, and the bonding and stereochemistry still come from the published structure.
+
+**Note on prior work for test 2.** A second literature check changed the picture of what is new.
+
+- *Closest prior work.* In protein crystallography, Oeffner, Afonine, Millán, Sammito, Usón, Read and McCoy (Acta Cryst. D74, 245, 2018) give an empirical rule for placing a known model by molecular replacement: a log-likelihood gain of about ten times the number of degrees of freedom is enough to be confident of a correct placement (about 60 for the usual six, 50 in polar space groups, 30 in P1). The expected gain can be computed beforehand from the number of reflections, the fraction of the scattering the model accounts for and its expected error. That is already a threshold in information per unknown, for rigid-body placement, and it accounts for model error, which the rule in this report does not.
+- *Powder diffraction.* Kabova, Cole, Korb, López-Ibáñez, Williams and Shankland (J. Appl. Cryst. 50, 1411, 2017) test DASH on about a hundred structures. They report that success falls steeply with the number of degrees of freedom, especially torsions, and name resolution and number of reflections as fundamental factors, without giving a ratio or threshold.
+- *What remains distinct here.* The count needs no model, a changeover was also seen for free atoms with symmetry, where no model exists, and the simulations give a curve for the fit of the best wrong structure. Whether this adds anything beyond the 2018 rule in the case of a known molecule is an open question that a crystallographer familiar with that work should judge.
+- *Still not done.* The 2018 paper was read as a summary of most of its text, not in full. A related paper by McCoy and co-workers (PNAS, 2017) on placing very small fragments was read only as an abstract. The search covered about a dozen queries in total and is not a systematic review.
+
+**Direct comparison with the 2018 score.** The expected log-likelihood gain was computed for the 238 molecule-known cases, under assumptions chosen here and not taken from a program: a complete and accurate model (97% of the scattering, 0.2 Å error), no solvent term, and centric reflections handled by an extension of the paper’s formula. Under those assumptions every reflection carries nearly the same gain, about 0.8 units, so the gain per degree of freedom is about 0.8 times ρ by construction. The agreement that follows is arithmetic and not an independent finding. The logarithms of the two measures correlate at 0.996. They predict equally well: an area under the curve of 0.992 for both in telling ambiguous from unambiguous cases, on the 213 cases where a wrong structure was found, and 0.77 against 0.76 for predicting a solution.
+
+So for a known molecule, reflections per unknown is the 2018 score in other units and not a new principle. A real comparison would need models with realistic errors and missing parts, where the two measures differ. That was not done. An earlier version of this report set the gain at which ambiguity ended here, below 2 per degree of freedom, against the 10 that the 2018 paper gives as sufficient. That comparison was not valid and is withdrawn: the 2018 figure is a criterion for trusting a search result, not a threshold for ambiguity. Neither measure says much about whether the search will succeed, which depends on the number of unknowns and the effort spent.
+
+### What did not work
+
+Three attempts to solve structures by moving free atoms with symmetry imposed failed on a nine-atom test structure at 2.0, 1.7 and 1.5 Å: annealing ten times longer, replica exchange, and fitting coarse data first. At 1.7 Å the true structure fits clearly best (R = 0.20 against 0.275 for the best structure found), so the data appear to favour the right answer, but a random walk over free atoms does not reach it. These figures were obtained before the scaling fix, and the value for the true structure was not saved to a results file.
+
 ## What failed, and limits
 
 **The rule is a floor, not a guarantee.** Success rises steadily with ρ and is essentially absent below 1.6. But above the threshold the solver still fails in more than half the cases on these 22 to 38 atom structures. There the solver is the limit, not the information in the data.
 
-**An earlier claim did not generalise.** On two 20-atom crystals at 2.0 Å, wrong structures fit the measured data better than the true one. On the 55 larger structures the true structure was usually still the best fit at low ρ. The gap was small, 0 to 4 percentage points of R, and it narrowed as the search was strengthened, which is what the law predicts for ρ near 1.4. A thin margin is not an absent one. A stronger solver, or one with prior knowledge of chemistry, could in principle still succeed at 2 Å. Recent machine-learning methods claim exactly that.
+**An earlier claim did not generalise.** On two 20-atom crystals at 2.0 Å, wrong structures fit the measured data better than the true one. On the 55 larger structures the true structure was usually still the best fit at low ρ. The gap was small, with a median of 3.4 percentage points of R and a range from −3.9 to +11.1, and it narrowed as the search was strengthened, which is what the law predicts for ρ near 1.4. A thin margin is not an absent one. A stronger solver, or one with prior knowledge of chemistry, could in principle still succeed at 2 Å. Recent machine-learning methods claim exactly that.
 
-**Margins are upper bounds.** No search used here is exhaustive. More effort lowered the margins by 15 to 20%.
+**Margins are upper bounds.** No search used here is exhaustive. More effort lowered the margins by 15 to 20% in the one case where it was tried. In the tests on measured data the search for wrong structures almost never reached the true structure either, which shows how far from exhaustive it is. So a statement here that the true structure “fits best” means only that nothing better was found, and the thresholds could lie higher than reported.
 
 **The fitted formula is descriptive.** It has two parameters fitted to five points after the fact, and it is wrong near ρ = 1.
 
 **No theorem.** The mechanism explains size independence in outline. Neither the 0.36 × (1 − 1/ρ) law for typical wrong structures nor the margin law has been derived.
 
-**Narrow scope.** Simulations used equal point atoms at random positions with no symmetry and no error. Real-data tests used small triclinic organic crystals. Heavy atoms, higher symmetry, proteins and solvent were not tested. Two crystals with a sulfur or bromine atom in the first set were easier than the law suggests.
+**Narrow scope.** Simulations used equal point atoms at random positions with no symmetry and no error. Real-data tests used small organic crystals of carbon, hydrogen, nitrogen and oxygen: triclinic in the blind test, five common space groups in the later benchmark tests. Heavy atoms, disorder, proteins and solvent were not tested. Two crystals with a sulfur or bromine atom in the first set were easier than the law suggests.
 
 **Other directions tried and dropped.** Earlier in the project, three attempts to push the solver to lower resolution with chemical knowledge failed: a bond-geometry constraint inside the iteration, imposing the inversion symmetry, and treating protein residues as single scatterers on calculated data for crambin.
 
@@ -169,16 +280,37 @@ Two disclosures. Solver output for three of the 55 structures was seen before th
 4. Run the blind test with established programs such as SHELXT and SIR in place of the solver used here, to separate the information limit from the solver limit.
 5. Use the framework to predict the gain from extra measurements, starting with intensity gradients at Bragg peaks.
 
+## Review and corrections
+
+On 22 December 2026 the report and the code were reviewed by three AI reviewer agents (instances of Claude), one each for the numbers, the science and prior work, and the code. This is not peer review by crystallographers and does not replace it. Every table was found to regenerate from the raw output files. The review led to these changes.
+
+- **A scaling error in the two benchmark tests.** Measured amplitudes were not corrected for their fall-off with resolution when a case had fewer than 160 reflections, which covers most cases at 2.5 and 2.0 Å. The true structure then fitted worse than it should. Both tests were re-run. In the symmetry test the changeover moved from 1.6 to 2.1 down to 1.2 to 1.6. In the molecule test the numbers solved changed from 29, 35, 27 and 2 to 35, 34, 29 and 5 at 2.0, 2.5, 3.0 and 4.0 Å, and the ambiguity counts changed little. The earlier outputs are kept in the repository under `benchmark/results/before_scaling_fix/`. The five-structure check and the blind test use a different scaling routine and are not affected.
+- **A wrong figure in the summary.** The statement that symmetry moves the limit “from about 2 Å to about 2.5 Å” did not follow from the numbers and has been replaced.
+- **Claims withdrawn or weakened.** That the same threshold appeared under three ways of counting. That ambiguity ends far below the level the 2018 paper requires. The agreement with the 2018 score is now described as following by construction. The exponential number of wrong minima is now labelled an assumption. Margins and thresholds are stated throughout as limited by the search.
+- **Figures corrected.** The range of the gap in the blind test, the size dependence in the simulations, the spread of the real-data values around the law, and the number of cases above ρ = 2.1 in the molecule test (162, not 185).
+- **Prior work added** on constraint counting, on thresholds for random measurements, and on the origin of the 1.2 Å rule.
+- **Code.** The scorer now tries origin shifts from atoms spread through a submission and not only the first twelve. Molecular unknowns are counted correctly for one- and two-atom fragments and for polar space groups. A requirements file, the lists of structures used in each test and a script to download the source files were added.
+
+Points raised and not yet addressed:
+
+- There are no confidence intervals, and cases that come from the same structure at different resolutions are counted as if independent.
+- In every test except one, ρ changes only through resolution, so the two cannot be told apart.
+- “Wrong” is defined by phase error in the five-structure check and the blind test, and by misplaced atoms in the benchmark tests.
+- The true structure and the wrong structures did not get equal search effort. The reviewer who checked this found the refinement of the true structure had converged, so it should not bias the comparison.
+- The simulations and the blind test were not re-run.
+
 ## How this was done, and references
 
-The computations, literature checks and drafting were carried out with Claude, an AI model made by Anthropic, at the author’s direction. All code is plain Python with NumPy. Structures and measured intensities came from the Crystallography Open Database. The predictions for the blind test were saved to a file before the test was run.
+The computations, literature checks and drafting were carried out with Claude, an AI model made by Anthropic, at the author’s direction. The code is Python with NumPy; the benchmark also needs gemmi, and the built-shape test needs RDKit. Structures and measured intensities came from the Crystallography Open Database. The predictions for the blind test were saved to a file before the test was run.
 
-**Scripts and raw outputs** (in this repository, where some files have shorter names)
+**Scripts and raw outputs** (at https://github.com/pileofflapjacks1/phase-problem-margin-law, where some files have shorter names)
 
 - Margin simulations: `ambiguity_margin.py`, `ambiguity_margin_hopping.py`, `ambiguity_margin_seeded.py`, `ambiguity_profile.py`, with matching result files
 - Mechanism: `ambiguity_theory.py`, `ambiguity_minima_stats.py`, `ambiguity_tail.py`, `ambiguity_theory_results.txt`
 - Real data: `uniqueness_check.py`, `ambiguity_real_data_results.txt`
 - Blind test: `blind_test_predictions.txt`, `blind_test.py`, `blind_test_summary.txt`, and solver and annealing outputs
+
+The benchmark, the symmetry test and the molecule search are in the `benchmark/` folder of the same repository, with their raw outputs in `benchmark/results/`.
 
 **References**
 
@@ -191,3 +323,20 @@ The computations, literature checks and drafting were carried out with Claude, a
 - Patterson, A. L. (1944). Ambiguities in the X-ray analysis of crystal structures. Phys. Rev. 65, 195–201. Cited from the papers above.
 - Shkel, I. A., Lee, H. S. and Tsodikov, O. V. (2011). Conditional ambiguity of one-dimensional crystal structures determined from a minimum of diffraction intensity data. Acta Cryst. A67, 292–296.
 - van der Plas, J. L., de Graaff, R. A. G. and Schenk, H. (1998). Acta Cryst. A54, 262–266 and 267–272.
+
+* Shankland, K. (2004). Global Rietveld refinement. J. Res. Natl. Inst. Stand. Technol. 109, 143–154. Read as a summary, for the resolution guideline only.
+
+- Kabova, E. A., Cole, J. C., Korb, O., López-Ibáñez, M., Williams, A. C. and Shankland, K. (2017). Improved performance of crystal structure solution from powder diffraction data through parameter tuning of a simulated annealing algorithm. J. Appl. Cryst. 50, 1411–1420. Read as a summary.
+- Oeffner, R. D., Afonine, P. V., Millán, C., Sammito, M., Usón, I., Read, R. J. and McCoy, A. J. (2018). On the application of the expected log-likelihood gain to decision making in molecular replacement. Acta Cryst. D74, 245–255. Read as a summary.
+
+Added after review. These were checked against their abstracts and bibliographic records only.
+
+- Elser, V. and Millane, R. P. (2008). Reconstruction of an object from its symmetry-averaged diffraction pattern. Acta Cryst. A64, 273–279.
+- Maillard, A., Loureiro, B., Krzakala, F. and Zdeborová, L. (2020). Phase retrieval in high dimensions: statistical and computational phase transitions. arXiv 2006.05228.
+- Miao, J., Sayre, D. and Chapman, H. N. (1998). Phase retrieval from the magnitude of the Fourier transforms of nonperiodic objects. J. Opt. Soc. Am. A15, 1662–1669.
+- Millane, R. P. and Arnal, R. D. (2015). Uniqueness of the macromolecular crystallographic phase problem. Acta Cryst. A71, 592–598.
+- Morris, R. J. and Bricogne, G. (2003). Sheldrick’s 1.2 Å rule and beyond. Acta Cryst. D59, 615–617.
+- Read, R. J., Oeffner, R. D. and McCoy, A. J. (2020). Measuring and using information gained by observing diffraction data. Acta Cryst. D76, 238–247.
+- Sheldrick, G. M. (1990). Phase annealing in SHELX-90: direct methods for larger structures. Acta Cryst. A46, 467–473.
+- Wilson, A. J. C. (1950). Largest likely values for the reliability index. Acta Cryst. 3, 397–398.
+- Zhao, J. and co-workers (2025). XDXD: end-to-end crystal structure determination with low resolution X-ray diffraction. arXiv 2510.17936.

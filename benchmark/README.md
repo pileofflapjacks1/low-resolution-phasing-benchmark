@@ -112,24 +112,33 @@ That gap is what the benchmark is for.
 
 ## Limits
 
-- **The budget has had one test with symmetry imposed, and passed it.** The
+- **The budget has had one test with symmetry imposed; the changeover came lower than predicted.** The
   margin law was first measured on structures treated without symmetry. Here
   `rho` counts unique reflections against the coordinates of the asymmetric
   unit. `symmetry_margin.py` checked this on 60 entries (12 per space group) at
   2.5, 2.0 and 1.7 A by searching, with the symmetry imposed, for wrong
   structures that fit the data (`results/symmetry_margin_summary.txt`):
 
-  | rho | Cases | A wrong structure fits at least as well as the published one |
-  |---|---|---|
-  | below 1.2 | 21 | 21 (100 %) |
-  | 1.2 to 1.6 | 42 | 30 (71 %) |
-  | 1.6 to 2.1 | 15 | 7 (47 %) |
-  | 2.1 to 3.0 | 46 | 2 (4 %) |
-  | above 3.0 | 56 | 0 |
+  | rho | Cases | A wrong structure fits at least as well as the published one | Published structure R, median | Best wrong R found, median | Law |
+  |---|---|---|---|---|---|
+  | below 1.2 | 21 | 15 (71 %) | 0.030 | 0.022 | 0.015 |
+  | 1.2 to 1.6 | 42 | 6 (14 %) | 0.044 | 0.061 | 0.043 |
+  | 1.6 to 2.1 | 15 | 0 | 0.058 | 0.137 | 0.084 |
+  | 2.1 to 3.0 | 46 | 0 | 0.077 | 0.212 | 0.144 |
+  | 3.0 to 4.0 | 22 | 0 | 0.089 | 0.253 | 0.186 |
+  | above 4.0 | 34 | 0 | 0.111 | 0.348 | 0.248 |
 
-  The changeover sits where the law puts it. The search was light (three
-  starts per case, and it never found the true structure), so the counts above
-  rho of 2 are lower bounds on how often a wrong structure can win.
+  The changeover sits at rho 1.2 to 1.6, below the 1.6 to 2.1 the law
+  predicted: all 21 wins by a wrong structure are at 2.5 A. The search was
+  light (three starts per case; it reached the true structure in 3 of 180
+  cases), so these counts are lower bounds on how often a wrong structure can
+  win, and the test cannot show that a structure is unique.
+
+  **Correction.** An earlier version of this table (21/21, 30/42, 7/15, 2/46,
+  0/56) was wrong. Amplitudes were not corrected for their fall-off with
+  resolution when a case had fewer than 160 reflections, which inflated the R
+  of the published structure. The error was found in an agent review on
+  22 December 2026. The old outputs are in `results/before_scaling_fix/`.
 - **Only one baseline, and a weak one.** Charge flipping is a floor. SHELXT and
   SIR, the programs any new method should be compared with, need licences and
   were not run. Results from them are welcome.
@@ -152,29 +161,33 @@ each, the start with the lowest R taken as the answer):
 
 | Cut | Solved, molecule known | Solved, free atoms (charge flipping or annealing) |
 |---|---|---|
-| 2.0 A | 29 of 60 (48 %) | 0 |
-| 2.5 A | 35 of 60 (58 %) | 0 |
-| 3.0 A | 27 of 60 (45 %) | not run |
-| 4.0 A | 2 of 58 (3 %) | not run |
+| 2.0 A | 35 of 60 (58 %) | 0 |
+| 2.5 A | 34 of 60 (57 %) | 0 |
+| 3.0 A | 29 of 60 (48 %) | not run |
+| 4.0 A | 5 of 58 (9 %) | not run |
 
-The unknowns drop from a median of 48 coordinates to 9. Whenever any start
-reached the true structure, it was also the start with the lowest R, so the
-answer could be picked without knowing it.
+The unknowns drop from a median of 48 coordinates to 9. In 103 of the 104
+cases where some start reached the true structure, it was also the start with
+the lowest R, so the answer could be picked without knowing it. (Figures after
+the scaling correction described under Limits; before it: 29, 35, 27, 2.)
 
-What is new here is the check of the information budget with the unknowns
-counted this third way (reflections per rigid-body and twist parameter):
+The information budget with the unknowns counted as rigid-body and twist
+parameters:
 
-| Reflections per unknown | Cases | A wrong structure fits at least as well as the true one |
+| Reflections per unknown | Cases where a wrong structure was found | A wrong structure fits at least as well as the true one |
 |---|---|---|
-| below 1.2 | 18 | 18 |
-| 1.2 to 1.6 | 19 | 8 |
-| 1.6 to 2.1 | 16 | 1 |
-| above 2.1 | 185 | 0 |
+| below 1.2 | 16 | 16 |
+| 1.2 to 1.6 | 20 | 15 |
+| 1.6 to 2.1 | 15 | 3 |
+| above 2.1 | 162 | 0 |
 
-The changeover is again near 1.6, and the fit of the best wrong structure
-follows the margin law (`results/molecule_search_summary.txt`). Failures above
-the threshold are failures of the search, and they grow with the number of
-unknowns: 95 % solved with 5 to 7 unknowns, 20 % with 11 to 14.
+The changeover lies between 1.6 and 2.1, higher than for free atoms with
+symmetry. It is probed almost only at 4.0 A (32 of the 34 ambiguous cases), so
+rho and resolution cannot be separated here. The best wrong structure found
+fits 12 to 19 % worse than the margin law allows
+(`results/molecule_search_summary.txt`). Failures above the changeover are
+failures of the search, and they grow with the number of unknowns: at 2.0 and
+2.5 A, 96 % solved with 5 to 7 unknowns, 72 % with 8 to 10, 9 % with 11 to 14.
 
 ### With the molecule built from its diagram
 
@@ -205,7 +218,8 @@ More effort helps, and a cleverer search did not: the 25 entries unsolved at
 Twelve more plain starts solved 13 of them; replica exchange with the same
 number of moves solved 11. Counting the plain starts, 48 of 60 (80 %) are
 solved at 2.5 A with 16 starts, and in no case did a wrong structure fit as
-well as the true one (`results/molecule_search_strong_raw.txt`).
+well as the true one. That re-run was made before the scaling correction and
+has not been repeated (`results/before_scaling_fix/molecule_search_strong_raw.txt`).
 
 Prior work. A second literature check found the closest antecedent in protein
 crystallography: Oeffner et al., Acta Cryst. D74, 245 (2018), give an empirical
@@ -219,25 +233,27 @@ work, Kabova et al., J. Appl. Cryst. 50, 1411 (2017), report that success falls
 steeply with degrees of freedom and name resolution and reflection count as
 fundamental, without a ratio; Shankland, J. Res. NIST 109, 143 (2004), gives
 "at least 2.5 A" for one molecule. What remains distinct here: a count in plain
-reflections per unknown that needs no model, the same changeover for free
-atoms as for molecules with torsions, and one curve for the fit of the best
-wrong structure. Whether that adds to the 2018 rule for a known molecule is for
+reflections per unknown that needs no model, a changeover also for free
+atoms with symmetry, and a simulated curve for the fit of the best wrong
+structure. Whether that adds to the 2018 rule for a known molecule is for
 someone who knows that work to judge. Both papers were read as summaries, and
 the search was not a systematic review.
 
 Comparison with that rule (`ellg_compare.py`, `results/ellg_compare.txt`). The
 expected log-likelihood gain was computed for the 238 cases above under stated
 assumptions (complete, accurate model: 97 % of the scattering, 0.2 A error, no
-solvent term; centric reflections handled by our own extension). In this
-regime each reflection carries about 0.8 nats, so the gain per degree of
-freedom is simply about 0.8 times rho: the two are correlated at 0.997 and
-predict equally well (area under the curve 0.994 against 0.992 for telling
-ambiguous from unambiguous cases, 0.73 against 0.72 for predicting a solution).
-For a known molecule the reflections-per-unknown count is therefore the 2018
-score in other units, not a new principle. Two things the comparison adds:
-every ambiguous case had a gain below 2 per degree of freedom, far under the
-rule-of-thumb 10 that the 2018 paper gives as sufficient for confidence; and
-above that level neither score says much about whether the search succeeds.
+solvent term; centric reflections handled by our own extension). Under those
+assumptions every reflection carries nearly the same gain, about 0.8 nats, so
+the gain per degree of freedom is about 0.8 times rho by construction, and the
+agreement is arithmetic, not an independent finding: the logarithms correlate
+at 0.996, and both give an area under the curve of 0.992 for telling ambiguous
+from unambiguous cases (213 cases where a wrong structure was found) and 0.77
+against 0.76 for predicting a solution. For a known molecule the
+reflections-per-unknown count is therefore the 2018 score in other units, not a
+new principle. A real comparison needs models with realistic error and missing
+parts, which was not done. An earlier remark here, that ambiguity ended far
+below the 10 per degree of freedom of the 2018 paper, compared two different
+things and is withdrawn.
 
 Caveats: in the main tables the fragment geometry, including ring shapes, was
 taken from the published structure; the section above removes that shortcut

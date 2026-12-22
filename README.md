@@ -9,6 +9,11 @@ answer, and tests the resulting rule on real data.
 
 The full write-up, including what failed, is in [WRITEUP.md](WRITEUP.md).
 
+> **Reviewed and corrected, 22 December 2026.** Three AI reviewer agents checked the numbers, the
+> science and the code. A scaling error in the two benchmark tests was fixed and the tests re-run, some
+> claims were withdrawn, and missing prior work was added. `WRITEUP.md` has the details in its section
+> "Review and corrections"; `benchmark/README.md` has the corrected tables.
+
 ## Findings in brief
 
 - For structures wrong in most of their atoms, the best achievable misfit depends on rho and hardly on
@@ -68,3 +73,7 @@ Leggas and Tsodikov (2015) and Fischer, Kirfel and Zimmermann (2005). Full refer
 
 The computations, literature checks and drafting were carried out with Claude, an AI model made by Anthropic,
 at the author's direction.
+
+## Licence
+
+MIT; see `LICENSE`.
