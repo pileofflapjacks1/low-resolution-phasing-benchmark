@@ -173,7 +173,7 @@ Two disclosures. Solver output for three of the 55 structures was seen before th
 
 The computations, literature checks and drafting were carried out with Claude, an AI model made by Anthropic, at the author’s direction. All code is plain Python with NumPy. Structures and measured intensities came from the Crystallography Open Database. The predictions for the blind test were saved to a file before the test was run.
 
-**Scripts and raw outputs** (available from the author)
+**Scripts and raw outputs** (in this repository, where some files have shorter names)
 
 - Margin simulations: `ambiguity_margin.py`, `ambiguity_margin_hopping.py`, `ambiguity_margin_seeded.py`, `ambiguity_profile.py`, with matching result files
 - Mechanism: `ambiguity_theory.py`, `ambiguity_minima_stats.py`, `ambiguity_tail.py`, `ambiguity_theory_results.txt`
