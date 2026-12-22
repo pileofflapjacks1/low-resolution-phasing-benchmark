@@ -88,6 +88,7 @@ training data.
 | `symmetry_margin.py`, `symmetry_margin_analyse.py` | Test of the information budget with symmetry imposed |
 | `molecule_search.py`, `molecule_search_analyse.py` | Solving with the molecule known (rigid body plus bond twists) |
 | `molecule_search_strong.py` | The same with more starts or replica exchange |
+| `ellg_compare.py` | Compares reflections per unknown with the expected log-likelihood gain of Oeffner et al. (2018) |
 | `ideal_geometry.py` | Builds molecules from their diagrams (needs `rdkit`); used by `molecule_search.py --ideal` |
 
 ## Baseline results
@@ -223,6 +224,20 @@ atoms as for molecules with torsions, and one curve for the fit of the best
 wrong structure. Whether that adds to the 2018 rule for a known molecule is for
 someone who knows that work to judge. Both papers were read as summaries, and
 the search was not a systematic review.
+
+Comparison with that rule (`ellg_compare.py`, `results/ellg_compare.txt`). The
+expected log-likelihood gain was computed for the 238 cases above under stated
+assumptions (complete, accurate model: 97 % of the scattering, 0.2 A error, no
+solvent term; centric reflections handled by our own extension). In this
+regime each reflection carries about 0.8 nats, so the gain per degree of
+freedom is simply about 0.8 times rho: the two are correlated at 0.997 and
+predict equally well (area under the curve 0.994 against 0.992 for telling
+ambiguous from unambiguous cases, 0.73 against 0.72 for predicting a solution).
+For a known molecule the reflections-per-unknown count is therefore the 2018
+score in other units, not a new principle. Two things the comparison adds:
+every ambiguous case had a gain below 2 per degree of freedom, far under the
+rule-of-thumb 10 that the 2018 paper gives as sufficient for confidence; and
+above that level neither score says much about whether the search succeeds.
 
 Caveats: in the main tables the fragment geometry, including ring shapes, was
 taken from the published structure; the section above removes that shortcut
