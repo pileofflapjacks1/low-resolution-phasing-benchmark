@@ -1,0 +1,67 @@
+{
+ "cod_id": "2211917",
+ "space_group": "P -1",
+ "cell": [
+  8.3545,
+  10.3696,
+  10.637,
+  95.208,
+  110.924,
+  99.762
+ ],
+ "volume": 836.7,
+ "symmetry_operations": 2,
+ "non_h_atoms_in_cell": 50,
+ "non_h_atoms_in_asymmetric_unit": 25,
+ "cell_contents_non_h": {
+  "C": 42,
+  "N": 4,
+  "O": 4
+ },
+ "coordinates_to_find": 75,
+ "published_model_R": 0.041,
+ "cuts": {
+  "2.5": {
+   "reflections": 115,
+   "completeness": 1.0,
+   "rho": 1.53,
+   "budget": 0.053,
+   "rho_without_symmetry": 0.78
+  },
+  "2.0": {
+   "reflections": 220,
+   "completeness": 1.0,
+   "rho": 2.93,
+   "budget": 0.16,
+   "rho_without_symmetry": 1.5
+  },
+  "1.7": {
+   "reflections": 355,
+   "completeness": 1.0,
+   "rho": 4.73,
+   "budget": 0.254,
+   "rho_without_symmetry": 2.41
+  },
+  "1.5": {
+   "reflections": 518,
+   "completeness": 1.0,
+   "rho": 6.91,
+   "budget": 0.322,
+   "rho_without_symmetry": 3.52
+  },
+  "1.2": {
+   "reflections": 1005,
+   "completeness": 1.0,
+   "rho": 13.4,
+   "budget": 0.414,
+   "rho_without_symmetry": 6.84
+  },
+  "0.8": {
+   "reflections": 2945,
+   "completeness": 0.999,
+   "rho": 39.27,
+   "budget": 0.493,
+   "rho_without_symmetry": 20.03
+  }
+ }
+}

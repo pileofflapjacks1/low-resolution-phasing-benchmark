@@ -1,0 +1,50 @@
+entries: 468
+space group | entries | atoms to find (median, range) | atoms in cell (median)
+  P -1         |  110 |  26 (13-70) |  53
+  P 21 21 21   |  110 |  23 (10-36) |  92
+  P 1 21 1     |   97 |  27 (14-68) |  54
+  P 1 21/c 1   |   68 |  13 (8-33) |  52
+  C 1 2/c 1    |   41 |  15 (8-20) | 120
+  P 1 21/n 1   |   40 |  13 (9-33) |  52
+  P 1 21/a 1   |    2 |  17 (11-23) |  68
+cut | median reflections | median rho (symmetry used) | median rho (symmetry ignored) | median budget | entries with rho < 1.6
+   2.5 A |    72 |  1.25 |  0.71 | 0.031 | 435
+   2.0 A |   140 |  2.52 |  1.42 | 0.131 | 21
+   1.7 A |   224 |  4.17 |  2.34 | 0.230 | 0
+   1.5 A |   324 |  6.15 |  3.46 | 0.302 | 0
+   1.2 A |   628 | 12.07 |  6.78 | 0.402 | 0
+   0.8 A |  1776 | 35.28 | 19.91 | 0.488 | 0
+
+RESULTS on the real data: results/charge_flipping.txt
+by resolution cut:   cut | entries | solved | median fraction of atoms found
+   2.5 A |  468 |    0 ( 0%) | 0.18
+   2.0 A |  468 |    0 ( 0%) | 0.18
+   1.7 A |  468 |    0 ( 0%) | 0.20
+   1.5 A |  468 |    0 ( 0%) | 0.23
+   1.2 A |  468 |   29 ( 6%) | 0.28
+   0.8 A |  468 |  372 (79%) | 1.00
+by information (reflections per coordinate, symmetry used), low-resolution cuts only:
+  rho  0.0-1.5   |  398 cases | solved    0 ( 0%)
+  rho  1.5-2.0   |  192 cases | solved    0 ( 0%)
+  rho  2.0-3.0   |  359 cases | solved    0 ( 0%)
+  rho  3.0-4.0   |  250 cases | solved    0 ( 0%)
+  rho  4.0-6.0   |  425 cases | solved    0 ( 0%)
+  rho  6.0-10.0  |  447 cases | solved    2 ( 0%)
+  rho 10.0-up    |  269 cases | solved   27 (10%)
+
+NO-DATA CONTROL (shuffled intensities): results/charge_flipping_no_data_control.txt
+by resolution cut:   cut | entries | solved | median fraction of atoms found
+   2.5 A |  117 |    0 ( 0%) | 0.14
+   2.0 A |  117 |    0 ( 0%) | 0.14
+   1.7 A |  117 |    0 ( 0%) | 0.14
+   1.5 A |  117 |    0 ( 0%) | 0.13
+   1.2 A |  117 |    0 ( 0%) | 0.14
+   0.8 A |  117 |    0 ( 0%) | 0.13
+by information (reflections per coordinate, symmetry used), low-resolution cuts only:
+  rho  0.0-1.5   |   94 cases | solved    0 ( 0%)
+  rho  1.5-2.0   |   52 cases | solved    0 ( 0%)
+  rho  2.0-3.0   |   89 cases | solved    0 ( 0%)
+  rho  3.0-4.0   |   59 cases | solved    0 ( 0%)
+  rho  4.0-6.0   |  105 cases | solved    0 ( 0%)
+  rho  6.0-10.0  |  110 cases | solved    0 ( 0%)
+  rho 10.0-up    |   76 cases | solved    0 ( 0%)

@@ -1,0 +1,126 @@
+# Low-resolution phasing benchmark (pilot)
+
+A test set for methods that solve small-molecule crystal structures from
+intensities when the data stop short of atomic resolution. Every entry is a
+published structure with **measured** intensities from the Crystallography Open
+Database, cut at 2.5, 2.0, 1.7, 1.5 and 1.2 Å, plus the full data (0.84 Å) as a
+reference.
+
+Three things set it apart from the test sets used so far:
+
+1. **Real data.** Measured intensities with their errors, not intensities
+   calculated from the answer.
+2. **An information budget for every case.** Each entry and cut carries
+   `rho`, the number of unique reflections per unknown coordinate, and the
+   margin-law prediction of how well the best wrong structure can fit
+   (`budget`). Below `rho` of about 1.6 the data are predicted not to single out
+   one structure, so a method that still returns the right answer there is
+   drawing on prior knowledge rather than on the measurement.
+3. **A no-data control.** The same entries with the intensities shuffled within
+   resolution shells. Report the success rate on the control next to the
+   success rate on the real data. The difference is what the data contributed.
+
+This is a pilot. See "Limits" before relying on it.
+
+## Contents
+
+`pilot/` holds 468 structures containing only C, H, N and O, with no disorder
+and no atoms on special positions, each measured to at least 0.84 Å with 90 %
+completeness, and each with a published model that reproduces the data
+(R below 0.15 in our reader).
+
+| Space group | Entries | Atoms to find, median (range) |
+|---|---|---|
+| P-1 | 110 | 26 (13 to 70) |
+| P2₁2₁2₁ | 110 | 23 (10 to 36) |
+| P2₁/c (settings c, n, a) | 110 | 13 (8 to 33) |
+| P2₁ | 97 | 27 (14 to 68) |
+| C2/c | 41 | 15 (8 to 20) |
+
+| Cut | Median reflections | Median rho, symmetry used | Median rho, symmetry ignored | Entries with rho below 1.6 |
+|---|---|---|---|---|
+| 2.5 Å | 72 | 1.25 | 0.71 | 435 |
+| 2.0 Å | 140 | 2.52 | 1.42 | 21 |
+| 1.7 Å | 224 | 4.17 | 2.34 | 0 |
+| 1.5 Å | 324 | 6.15 | 3.46 | 0 |
+| 1.2 Å | 628 | 12.07 | 6.78 | 0 |
+| 0.84 Å | 1776 | 35.28 | 19.91 | 0 |
+
+Files:
+
+- `pilot/entries/ID/meta.json`: cell, space group, non-hydrogen cell contents,
+  number of coordinates to find, and for each cut the number of reflections,
+  completeness, `rho`, `rho_without_symmetry` and `budget`.
+- `pilot/entries/ID/d<cut>.hkl`: what a method may use. One line per unique
+  measured reflection: `h k l F² sigma`. Symmetry copies and Friedel pairs are
+  merged and systematic absences removed. `d0.8.hkl` is the full data.
+- `pilot/truth/ID.xyz`: published non-hydrogen atoms of the asymmetric unit.
+  For scoring only.
+- `pilot/cod_ids.txt`: the database identifiers, so the set can be rebuilt from
+  source with `build.py`.
+
+## Rules
+
+A method may use, for one entry and one cut: the cell, the space group, the
+non-hydrogen cell contents and the `d<cut>.hkl` file. It returns atom positions.
+
+`score.py` compares them with the published structure at any origin and in
+either hand. An atom is found when a submitted atom lies within 0.5 Å of it. A
+structure is **solved** when at least 80 % of the atoms are found and no more
+than 10 % extra atoms were submitted. Random positions typically score 15 to
+35 % under this rule because the best shift is searched for, which is why the
+bar is set at 80 %.
+
+Because the answers are public, the benchmark relies on honest use. Learned
+methods should state whether any of these database entries were in their
+training data.
+
+## Scripts
+
+| Script | What it does |
+|---|---|
+| `build.py` | Builds entries from database files (needs `gemmi`, `numpy`) |
+| `score.py` | Scores one submission |
+| `no_data_control.py` | Writes the shuffled control set |
+| `baseline_charge_flipping.py` | Baseline: charge flipping, then peak picking |
+| `run_baseline.sh` | Runs the baseline on every entry |
+| `summarise.py` | Tables of contents and of results |
+
+## Baseline results
+
+Charge flipping followed by peak picking, three starts per case
+(`results/charge_flipping.txt`, tables in `results/summary.txt`):
+
+| Cut | Solved on real data (468 entries) | Solved on the no-data control (117 entries) |
+|---|---|---|
+| 0.84 Å | 372 (79 %) | 0 |
+| 1.2 Å | 29 (6 %) | 0 |
+| 1.5 Å | 0 | 0 |
+| 1.7 Å | 0 | 0 |
+| 2.0 Å | 0 | 0 |
+| 2.5 Å | 0 | 0 |
+
+So the pipeline works where it should, and everything below 1.2 Å is open. At
+2.0 Å all but 21 entries have `rho` above 1.6, which the budget reads as
+"determined by the data in principle", and the baseline solves none of them.
+That gap is what the benchmark is for.
+
+## Limits
+
+- **The budget is a prediction under test, not an established fact.** The
+  margin law was measured on structures treated without symmetry. Here `rho`
+  counts unique reflections against the coordinates of the asymmetric unit,
+  which assumes the law carries over when the symmetry is imposed. In
+  centrosymmetric groups this doubles `rho`. Whether that is right is one of the
+  questions the benchmark is meant to answer. `rho_without_symmetry` is given so
+  both readings can be compared.
+- **Only one baseline, and a weak one.** Charge flipping is a floor. SHELXT and
+  SIR, the programs any new method should be compared with, need licences and
+  were not run. Results from them are welcome.
+- **Narrow chemistry.** C, H, N, O organics from one journal, five space
+  groups, no disorder. No heavy atoms, no solvent-rich or large structures.
+- **Scoring ignores element types and hydrogen atoms.**
+- **The control keeps the cell and contents.** A method that can guess a
+  structure from those alone will score on the control, which is the point, but
+  the control cannot tell memorising this structure from general chemical
+  knowledge.

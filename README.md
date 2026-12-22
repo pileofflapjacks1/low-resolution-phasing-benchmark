@@ -31,6 +31,7 @@ This is an empirical law with a partial explanation. It is not a theorem and not
 | `solver/` | Karle-Hauptman rank-projection solver and CIF/HKL readers used by the tests |
 | `data/` | Structures and measured intensities from the Crystallography Open Database |
 | `results/` | Raw outputs behind every table in the write-up |
+| `benchmark/` | Pilot benchmark for low-resolution phasing: 468 structures with measured data, an information budget per case, a scorer, a no-data control and a baseline. See `benchmark/README.md` |
 
 ## Running
 
