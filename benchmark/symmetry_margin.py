@@ -22,11 +22,29 @@ import gemmi
 import numpy as np
 
 from score import load_truth, score, read_atoms, expand
-from baseline_charge_flipping import normalise
 
 TAU = 2j * np.pi
 RMIN = 1.1
 ZNUM = {"C": 6, "N": 7, "O": 8}
+
+
+B_ASSUMED = 4.0   # A^2, a typical overall displacement parameter for organic crystals
+
+
+def sharpen(H, amp, cell, contents, B=B_ASSUMED):
+    """Turn measured amplitudes into point-atom amplitudes.
+
+    Divides by the fall-off expected from the atomic form factors of the cell
+    contents and an assumed overall displacement parameter.  Nothing here uses
+    the true structure.  (An earlier version normalised in resolution shells of
+    80 reflections, which did nothing when there were fewer than 160.)
+    """
+    out = np.empty(len(H))
+    for k, h in enumerate(H):
+        stol2 = 0.25 / cell.calculate_d([int(v) for v in h]) ** 2
+        f2 = sum(n * gemmi.Element(e).it92.calculate_sf(stol2) ** 2 for e, n in contents.items())
+        out[k] = amp[k] / (np.sqrt(f2) * np.exp(-B * stol2))
+    return out / np.sqrt(np.mean(out ** 2))
 
 
 class Model:
@@ -35,7 +53,7 @@ class Model:
         rows = [ln.split() for ln in open(os.path.join(bench, "entries", cid, "d%s.hkl" % cut))]
         H = np.array([[int(v) for v in r[:3]] for r in rows])
         amp = np.sqrt(np.maximum([float(r[3]) for r in rows], 0.0))
-        self.H, self.A = H, normalise(H, amp, self.cell)
+        self.H, self.A = H, sharpen(H, amp, self.cell, self.meta["cell_contents_non_h"])
         ops = self.sg.operations()
         self.rot = [np.array(op.rot) / 24.0 for op in ops]
         self.tran = [np.array(op.tran) / 24.0 for op in ops]

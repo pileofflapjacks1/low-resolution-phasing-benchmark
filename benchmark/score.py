@@ -64,8 +64,8 @@ def score(truth, sub, cell):
     best = 0
     for hand in (1.0, -1.0):
         s = (hand * sub) % 1.0
-        # candidate shifts: put one of the first submitted atoms on each true atom
-        for j in range(min(12, len(s))):
+        # candidate shifts: put one of 16 submitted atoms, spread through the list, on each true atom
+        for j in sorted(set(np.linspace(0, len(s) - 1, min(16, len(s))).astype(int))):
             for i in range(len(truth)):
                 t = truth[i] - s[j]
                 n, dt = count(truth, (s + t) % 1.0, orth)

@@ -27,6 +27,7 @@ import time
 import numpy as np
 
 from score import read_atoms, score
+from build import POLAR
 from symmetry_margin import Model, ZNUM
 
 BOND = 1.75   # angstrom, any pair of C, N, O closer than this is bonded
@@ -138,7 +139,8 @@ class Search:
         self.orth = np.array(m.cell.orth.mat.tolist())
         self.inv = np.linalg.inv(self.orth)
         self.frags = fragments(m, self.truth)
-        self.unknowns = sum(6 + len(f.tors) for f in self.frags)
+        # 3 numbers for a lone atom, 5 for a pair, otherwise 6 plus the twists; less any free origin direction
+        self.unknowns = sum({1: 3, 2: 5}.get(len(f.idx), 6 + len(f.tors)) for f in self.frags) - POLAR.get(m.meta["space_group"], 0)
         self.n = len(self.truth)
         if ideal:                                         # molecule built from its diagram (ideal_geometry.py)
             text = open(os.path.join(bench, "ideal", cid + ".xyz")).read().strip().split("\n\n")

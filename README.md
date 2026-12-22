@@ -35,7 +35,7 @@ This is an empirical law with a partial explanation. It is not a theorem and not
 
 ## Running
 
-Python 3 with NumPy only.
+Python 3 with NumPy; the `benchmark/` folder also needs gemmi, and its built-shape test needs RDKit (see `requirements.txt`).
 
 ```
 python3 simulation/margin.py 6 300                 # first margin curve: N atoms, random starts

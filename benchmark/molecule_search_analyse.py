@@ -1,12 +1,12 @@
 """
-Tables from molecule_search.py output.  Usage: python3 molecule_search_analyse.py <folder of output files>
+Tables from molecule_search.py output.  Usage: python3 molecule_search_analyse.py <raw output file, or a folder of them>
 "Solved" = the start with the lowest R has at least 80 % of atoms right (a blind pick).
 """
 import glob, os, sys
 import numpy as np
 
 rows = []
-for f in sorted(glob.glob(os.path.join(sys.argv[1], "*.txt"))):
+for f in ([sys.argv[1]] if os.path.isfile(sys.argv[1]) else sorted(glob.glob(os.path.join(sys.argv[1], "*.txt")))):
     for ln in open(f):
         p = ln.split("|")
         if len(p) < 4:
