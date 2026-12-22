@@ -143,6 +143,6 @@ That gap is what the benchmark is for.
 atoms with the symmetry imposed: ten times longer annealing, replica exchange,
 and coarse-to-fine fitting. On a nine-atom P2₁/c structure (COD 2212621) none
 found the true structure at 2.0, 1.7 or 1.5 Å, although its fit is clearly the
-best there (for example R 0.17 against 0.36 for the best structure found at
-1.5 Å). The answer is singled out by the data, but a random walk over atom
+best there at 1.7 Å (R 0.20 against 0.275 for the best structure found). At
+2.0 Å the best wrong structure found came close to it (0.144 against 0.121). The answer is singled out by the data, but a random walk over atom
 positions does not reach it. Raw output is in `experiments/results_2212621.txt`.
