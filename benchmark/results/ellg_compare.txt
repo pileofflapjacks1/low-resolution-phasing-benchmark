@@ -1,0 +1,16 @@
+check: acentric info at sigma_A=0.2 is 0.00077, small-signal formula 0.00080; centric 0.00074
+per reflection at sigma_A=0.95: acentric 0.75, centric 0.66 nats
+
+results/molecule_search_raw.txt: 238 cases
+correlation of log(eLLG/dof) with log(rho): 0.996; median eLLG per reflection 0.83
+ambiguity (a wrong structure fits as well as the true one), 213 cases with a wrong structure found, 34 ambiguous
+   AUC of rho         for 'unambiguous': 0.992   for 'solved': 0.759
+   AUC of eLLG/dof    for 'unambiguous': 0.992   for 'solved': 0.767
+   AUC of eLLG        for 'unambiguous': 0.976   for 'solved': 0.662
+   AUC of reflections for 'unambiguous': 0.978   for 'solved': 0.669
+eLLG/dof bin | cases | ambiguous | solved
+      0-2     |  53 |  34 |   1 (2%)
+      2-4     |  69 |   0 |  31 (45%)
+      4-6     |  50 |   0 |  29 (58%)
+      6-10    |  52 |   0 |  32 (62%)
+     10-20    |  14 |   0 |  10 (71%)

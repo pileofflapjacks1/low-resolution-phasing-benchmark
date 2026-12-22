@@ -1,0 +1,24 @@
+cases: 238  structures: 60
+unknowns per structure: median 9 (range 6-16); free-atom coordinates: median 48
+cut        | cases | solved (lowest-R start right) | any start right | wrong fits at least as well as truth | median truth R | median best wrong R | law
+4.0 A      |  58 |   5 ( 9%) |   6 (10%) |  32 of  58 | 0.035 | 0.041 | 0.050
+3.0 A      |  60 |  29 (48%) |  29 (48%) |   2 of  54 | 0.072 | 0.220 | 0.203
+2.5 A      |  60 |  34 (57%) |  34 (57%) |   0 of  51 | 0.092 | 0.339 | 0.303
+2.0 A      |  60 |  35 (58%) |  35 (58%) |   0 of  50 | 0.119 | 0.455 | 0.404
+
+rho_mol    | cases | solved (lowest-R start right) | any start right | wrong fits at least as well as truth | median truth R | median best wrong R | law
+0.0-1.2    |  16 |   0 ( 0%) |   1 ( 6%) |  16 of  16 | 0.024 | 0.004 | 0.015
+1.2-1.6    |  20 |   0 ( 0%) |   0 ( 0%) |  15 of  20 | 0.038 | 0.032 | 0.044
+1.6-2.1    |  15 |   1 ( 7%) |   1 ( 7%) |   3 of  15 | 0.034 | 0.070 | 0.073
+2.1-3.0    |  22 |   7 (32%) |   7 (32%) |   0 of  22 | 0.058 | 0.165 | 0.139
+3.0-4.0    |  25 |  10 (40%) |  10 (40%) |   0 of  23 | 0.072 | 0.227 | 0.193
+4.0-6.0    |  41 |  23 (56%) |  23 (56%) |   0 of  36 | 0.081 | 0.291 | 0.249
+6.0-10.0   |  52 |  31 (60%) |  31 (60%) |   0 of  45 | 0.100 | 0.378 | 0.339
+10.0-999.0 |  47 |  31 (66%) |  31 (66%) |   0 of  36 | 0.119 | 0.489 | 0.415
+
+unknowns   | cases | solved (lowest-R start right) | any start right | wrong fits at least as well as truth | median truth R | median best wrong R | law
+5-7        |  24 |  23 (96%) |  23 (96%) |   0 of  12 | 0.115 | 0.433 | 0.387
+8-10       |  60 |  43 (72%) |  43 (72%) |   0 of  53 | 0.110 | 0.398 | 0.355
+11-14      |  32 |   3 ( 9%) |   3 ( 9%) |   0 of  32 | 0.103 | 0.388 | 0.337
+15-39      |   4 |   0 ( 0%) |   0 ( 0%) |   0 of   4 | 0.119 | 0.406 | 0.274
+(last table: 2.5 and 2.0 A cuts only)
