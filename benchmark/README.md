@@ -136,3 +136,13 @@ That gap is what the benchmark is for.
   structure from those alone will score on the control, which is the point, but
   the control cannot tell memorising this structure from general chemical
   knowledge.
+
+## What did not work as a solver
+
+`experiments/` holds three attempts to solve entries by moving independent
+atoms with the symmetry imposed: ten times longer annealing, replica exchange,
+and coarse-to-fine fitting. On a nine-atom P2₁/c structure (COD 2212621) none
+found the true structure at 2.0, 1.7 or 1.5 Å, although its fit is clearly the
+best there (for example R 0.17 against 0.36 for the best structure found at
+1.5 Å). The answer is singled out by the data, but a random walk over atom
+positions does not reach it. Raw output is in `experiments/results_2212621.txt`.
