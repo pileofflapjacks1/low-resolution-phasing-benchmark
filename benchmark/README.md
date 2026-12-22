@@ -85,6 +85,7 @@ training data.
 | `baseline_charge_flipping.py` | Baseline: charge flipping, then peak picking |
 | `run_baseline.sh` | Runs the baseline on every entry |
 | `summarise.py` | Tables of contents and of results |
+| `symmetry_margin.py`, `symmetry_margin_analyse.py` | Test of the information budget with symmetry imposed |
 
 ## Baseline results
 
@@ -107,13 +108,24 @@ That gap is what the benchmark is for.
 
 ## Limits
 
-- **The budget is a prediction under test, not an established fact.** The
-  margin law was measured on structures treated without symmetry. Here `rho`
-  counts unique reflections against the coordinates of the asymmetric unit,
-  which assumes the law carries over when the symmetry is imposed. In
-  centrosymmetric groups this doubles `rho`. Whether that is right is one of the
-  questions the benchmark is meant to answer. `rho_without_symmetry` is given so
-  both readings can be compared.
+- **The budget has had one test with symmetry imposed, and passed it.** The
+  margin law was first measured on structures treated without symmetry. Here
+  `rho` counts unique reflections against the coordinates of the asymmetric
+  unit. `symmetry_margin.py` checked this on 60 entries (12 per space group) at
+  2.5, 2.0 and 1.7 A by searching, with the symmetry imposed, for wrong
+  structures that fit the data (`results/symmetry_margin_summary.txt`):
+
+  | rho | Cases | A wrong structure fits at least as well as the published one |
+  |---|---|---|
+  | below 1.2 | 21 | 21 (100 %) |
+  | 1.2 to 1.6 | 42 | 30 (71 %) |
+  | 1.6 to 2.1 | 15 | 7 (47 %) |
+  | 2.1 to 3.0 | 46 | 2 (4 %) |
+  | above 3.0 | 56 | 0 |
+
+  The changeover sits where the law puts it. The search was light (three
+  starts per case, and it never found the true structure), so the counts above
+  rho of 2 are lower bounds on how often a wrong structure can win.
 - **Only one baseline, and a weak one.** Charge flipping is a floor. SHELXT and
   SIR, the programs any new method should be compared with, need licences and
   were not run. Results from them are welcome.
