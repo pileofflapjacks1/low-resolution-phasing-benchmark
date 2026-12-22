@@ -1,0 +1,21 @@
+Blind test of the solvability rule. Written 2026-12-22T00:09Z, before the solver or the annealing
+check was run on the new structures (exception: 2208010 was run once as a timing test; it is flagged in the results).
+
+Structures: light-atom (C,H,N,O) triclinic P1 / P-1 entries from the Crystallography Open Database (Acta Cryst. E),
+cell volume 380-550 A^3, chosen by a seeded random shuffle of the query results, none used in earlier work.
+rho = unique measured reflections to the resolution cut / (3K - 3), K = non-hydrogen atoms in the P1 cell.
+Rule: margin against globally wrong structures ~ 0.54*exp(-3.57/rho); with ~10% model error the data determine the
+structure when rho >= 2.1.
+
+Predictions
+P1. rho < 1.6: the solver's lowest-R answer is wrong (phase error > 30 deg) in at least 90% of cases, and a wrong
+    structure found by annealing fits at least as well as the refined true structure in most cases.
+P2. rho >= 2.1: the refined true structure fits better than every wrong structure found by annealing in at least
+    90% of cases.
+P3. Solver success (lowest-R answer under 25 deg) is under 10% for rho < 1.6 and over 50% for rho > 3. Between 1.6
+    and 3 no prediction beyond a monotonic rise; the rule is about information, not about the solver.
+Resolutions tested: 2.0, 1.9, 1.8, 1.7, 1.6, 1.5, 1.4, 1.3 A for the solver; 2.0, 1.8, 1.7, 1.5 A for annealing.
+
+Amendment 2026-12-22T00:21Z, made for run time only, after seeing solver output for three structures
+(2208010, 2222918, 2222969; flagged) and no annealing output: solver resolutions reduced to 2.0-1.5 A in 0.1 A steps,
+4 starts of 1500 iterations; annealing at 2.0, 1.7, 1.5 A with 2 starts. Predictions unchanged.

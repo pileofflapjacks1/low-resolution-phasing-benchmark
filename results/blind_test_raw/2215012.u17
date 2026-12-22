@@ -1,0 +1,5 @@
+COD 2215012 at 1.7 A: 213 unique reflections, 114 coordinates in P1
+  published structure as point atoms: R=0.105; after local refinement R=0.075, phase err 4 deg
+  random start 0: final R=0.241, phase err 60 deg (9s)
+  random start 1: final R=0.256, phase err 69 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2

@@ -1,0 +1,38 @@
+# ambiguity_margin_hopping.py (needs ambiguity_margin.py saved as margin.py). 3 chains x 1000 hops, 2 targets. N rho M | lowest amplitude R of a wrong structure | hops landing on the true structure | total hops
+## random positions
+8 1.2 M 25 bestwrongR ['0.0038', '0.0039'] truth_hits [14, 10] of 3000
+8 1.5 M 32 bestwrongR ['0.0243', '0.0585'] truth_hits [29, 18] of 3000
+8 2.0 M 42 bestwrongR ['0.0451', '0.0921'] truth_hits [91, 24] of 3000
+8 2.5 M 52 bestwrongR ['0.0721', '0.1230'] truth_hits [80, 21] of 3000
+8 3.0 M 63 bestwrongR ['0.1302', '0.1220'] truth_hits [63, 30] of 3000
+8 4.0 M 84 bestwrongR ['0.1460', '0.1330'] truth_hits [57, 41] of 3000
+12 1.2 M 40 bestwrongR ['0.0093', '0.0153'] truth_hits [3, 1] of 3000
+12 1.5 M 50 bestwrongR ['0.0216', '0.0523'] truth_hits [49, 3] of 3000
+12 2.0 M 66 bestwrongR ['0.0645', '0.0890'] truth_hits [3, 1] of 3000
+12 2.5 M 82 bestwrongR ['0.0768', '0.1053'] truth_hits [65, 13] of 3000
+12 3.0 M 99 bestwrongR ['0.0985', '0.1314'] truth_hits [43, 11] of 3000
+12 4.0 M 132 bestwrongR ['0.1248', '0.1381'] truth_hits [18, 12] of 3000
+16 1.2 M 54 bestwrongR ['0.0054', '0.0115'] truth_hits [26, 0] of 3000
+16 1.5 M 68 bestwrongR ['0.0130', '0.0509'] truth_hits [78, 0] of 3000
+16 2.0 M 90 bestwrongR ['0.0228', '0.1000'] truth_hits [86, 0] of 3000
+16 2.5 M 112 bestwrongR ['0.0612', '0.1491'] truth_hits [32, 0] of 3000
+16 3.0 M 135 bestwrongR ['0.0953', '0.1784'] truth_hits [8, 0] of 3000
+16 4.0 M 180 bestwrongR ['0.1147', '0.2254'] truth_hits [13, 0] of 3000
+20 1.2 M 68 bestwrongR ['0.0162', '0.0120'] truth_hits [0, 0] of 3000
+20 1.5 M 86 bestwrongR ['0.0409', '0.0498'] truth_hits [0, 0] of 3000
+20 2.0 M 114 bestwrongR ['0.1087', '0.1082'] truth_hits [0, 0] of 3000
+20 2.5 M 142 bestwrongR ['0.1449', '0.1312'] truth_hits [0, 0] of 3000
+20 3.0 M 171 bestwrongR ['0.1856', '0.1762'] truth_hits [0, 0] of 3000
+## minimum spacing 1.2 A at 18 A^3 per atom
+8 1.2 M 25 bestwrongR ['0.0132', '0.0039'] truth_hits [26, 13] of 3000
+8 1.5 M 32 bestwrongR ['0.0599', '0.0585'] truth_hits [23, 17] of 3000
+8 2.0 M 42 bestwrongR ['0.0480', '0.0956'] truth_hits [117, 28] of 3000
+8 2.5 M 52 bestwrongR ['0.1059', '0.1230'] truth_hits [31, 27] of 3000
+8 3.0 M 63 bestwrongR ['0.1266', '0.1220'] truth_hits [53, 44] of 3000
+8 4.0 M 84 bestwrongR ['0.1755', '0.1492'] truth_hits [9, 37] of 3000
+12 1.2 M 40 bestwrongR ['0.0112', '0.0128'] truth_hits [0, 0] of 3000
+12 1.5 M 50 bestwrongR ['0.0462', '0.0438'] truth_hits [1, 0] of 3000
+12 2.0 M 66 bestwrongR ['0.0960', '0.1032'] truth_hits [5, 0] of 3000
+12 2.5 M 82 bestwrongR ['0.1351', '0.1293'] truth_hits [2, 2] of 3000
+12 3.0 M 99 bestwrongR ['0.1553', '0.1716'] truth_hits [4, 0] of 3000
+12 4.0 M 132 bestwrongR ['0.2195', '0.1774'] truth_hits [0, 2] of 3000

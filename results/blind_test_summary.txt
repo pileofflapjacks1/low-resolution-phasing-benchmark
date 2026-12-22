@@ -1,0 +1,23 @@
+structures with solver results: 55  atoms K range 22 38
+SOLVER: rho bin | cases | lowest-R answer <25deg | any start <25deg | lowest-R answer >30deg
+0.0-1.6 |  61 |   1 (2%) |   5 (8%) |  55 (90%)
+1.6-2.1 | 100 |   6 (6%) |   9 (9%) |  88 (88%)
+2.1-2.6 |  65 |  11 (17%) |  13 (20%) |  47 (72%)
+2.6-3.0 |  38 |  10 (26%) |  11 (29%) |  25 (66%)
+3.0-3.5 |  41 |  20 (49%) |  22 (54%) |  14 (34%)
+3.5-9.0 |  25 |  11 (44%) |  11 (44%) |  12 (48%)
+ANNEALING: rho bin | cases | truth fits better than every wrong structure found | median truth R | median best wrong R | median law
+0.0-1.6 |  47 (+0 where annealing only found the truth) |  43 (91%) | 0.086 | 0.124 | 0.041
+1.6-2.1 |  18 (+0 where annealing only found the truth) |  18 (100%) | 0.096 | 0.213 | 0.069
+2.1-2.6 |  39 (+0 where annealing only found the truth) |  39 (100%) | 0.119 | 0.250 | 0.119
+2.6-3.0 |  12 (+0 where annealing only found the truth) |  12 (100%) | 0.116 | 0.289 | 0.144
+3.0-3.5 |  26 (+0 where annealing only found the truth) |  26 (100%) | 0.129 | 0.319 | 0.183
+3.5-9.0 |  23 (+0 where annealing only found the truth) |  23 (100%) | 0.141 | 0.321 | 0.203
+
+Scorecard against blind_test_predictions.txt (55 structures, 330 solver cases, 165 annealing cases)
+P1 solver part  (rho<1.6: lowest-R answer wrong in >=90%): 55 of 61 = 90%.  HELD (at the limit)
+P1 annealing part (rho<1.6: a wrong structure fits at least as well as the truth in most cases): 4 of 47 with the
+   light search; 1 of 8 (plus 2 ties within 0.004) with a 3x longer search of 4 starts.  NOT CONFIRMED
+P2 (rho>=2.1: truth fits better than every wrong structure found): 100 of 100.  HELD (light search, weak test)
+P3 (solver success <10% for rho<1.6): 1 of 61 = 2%.  HELD
+P3 (solver success >50% for rho>3): 31 of 66 = 47%.  MISSED narrowly

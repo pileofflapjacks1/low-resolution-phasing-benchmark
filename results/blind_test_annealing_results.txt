@@ -1,0 +1,825 @@
+COD 2201391 at 2.0 A: 129 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.163; after local refinement R=0.098, phase err 5 deg
+  random start 0: final R=0.160, phase err 56 deg (7s)
+  random start 1: final R=0.116, phase err 43 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2201781 at 2.0 A: 127 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.161; after local refinement R=0.076, phase err 8 deg
+  random start 0: final R=0.114, phase err 61 deg (7s)
+  random start 1: final R=0.110, phase err 60 deg (14s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2202092 at 2.0 A: 105 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.177; after local refinement R=0.113, phase err 6 deg
+  random start 0: final R=0.127, phase err 120 deg (7s)
+  random start 1: final R=0.128, phase err 128 deg (13s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2205237 at 2.0 A: 138 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.190; after local refinement R=0.109, phase err 6 deg
+  random start 0: final R=0.182, phase err 55 deg (7s)
+  random start 1: final R=0.157, phase err 41 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2206671 at 2.0 A: 109 unique reflections, 69 coordinates in P1
+  published structure as point atoms: R=0.135; after local refinement R=0.062, phase err 5 deg
+  random start 0: final R=0.118, phase err 61 deg (7s)
+  random start 1: final R=0.109, phase err 58 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2207658 at 2.0 A: 130 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.154; after local refinement R=0.078, phase err 4 deg
+  random start 0: final R=0.162, phase err 49 deg (8s)
+  random start 1: final R=0.197, phase err 44 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2207813 at 2.0 A: 113 unique reflections, 72 coordinates in P1
+  published structure as point atoms: R=0.163; after local refinement R=0.082, phase err 6 deg
+  random start 0: final R=0.153, phase err 56 deg (7s)
+  random start 1: final R=0.124, phase err 64 deg (14s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2208010 at 2.0 A: 133 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.149; after local refinement R=0.085, phase err 6 deg
+  random start 0: final R=0.146, phase err 57 deg (8s)
+  random start 1: final R=0.112, phase err 55 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2208897 at 2.0 A: 141 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.217; after local refinement R=0.134, phase err 6 deg
+  random start 0: final R=0.216, phase err 61 deg (8s)
+  random start 1: final R=0.240, phase err 47 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2211062 at 2.0 A: 113 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.128; after local refinement R=0.086, phase err 4 deg
+  random start 0: final R=0.124, phase err 64 deg (7s)
+  random start 1: final R=0.129, phase err 53 deg (14s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2211941 at 2.0 A: 105 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.155; after local refinement R=0.069, phase err 5 deg
+  random start 0: final R=0.119, phase err 54 deg (7s)
+  random start 1: final R=0.135, phase err 50 deg (14s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2212862 at 2.0 A: 128 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.169; after local refinement R=0.100, phase err 5 deg
+  random start 0: final R=0.194, phase err 55 deg (7s)
+  random start 1: final R=0.160, phase err 54 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2213082 at 2.0 A: 131 unique reflections, 114 coordinates in P1
+  published structure as point atoms: R=0.245; after local refinement R=0.129, phase err 8 deg
+  random start 0: final R=0.131, phase err 50 deg (8s)
+  random start 1: final R=0.140, phase err 51 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2213757 at 2.0 A: 96 unique reflections, 66 coordinates in P1
+  published structure as point atoms: R=0.122; after local refinement R=0.057, phase err 5 deg
+  random start 0: final R=0.101, phase err 51 deg (7s)
+  random start 1: final R=0.091, phase err 60 deg (13s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2215012 at 2.0 A: 128 unique reflections, 114 coordinates in P1
+  published structure as point atoms: R=0.093; after local refinement R=0.063, phase err 2 deg
+  random start 0: final R=0.143, phase err 57 deg (8s)
+  random start 1: final R=0.096, phase err 51 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2215958 at 2.0 A: 109 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.152; after local refinement R=0.080, phase err 5 deg
+  random start 0: final R=0.122, phase err 52 deg (7s)
+  random start 1: final R=0.118, phase err 57 deg (14s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217099 at 2.0 A: 144 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.194; after local refinement R=0.089, phase err 8 deg
+  random start 0: final R=0.211, phase err 50 deg (8s)
+  random start 1: final R=0.200, phase err 60 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217140 at 2.0 A: 111 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.135; after local refinement R=0.071, phase err 4 deg
+  random start 0: final R=0.123, phase err 40 deg (7s)
+  random start 1: final R=0.169, phase err 55 deg (14s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217399 at 2.0 A: 105 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.117; after local refinement R=0.068, phase err 3 deg
+  random start 0: final R=0.089, phase err 37 deg (7s)
+  random start 1: final R=0.093, phase err 48 deg (14s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217641 at 2.0 A: 122 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.222; after local refinement R=0.106, phase err 7 deg
+  random start 0: final R=0.120, phase err 45 deg (8s)
+  random start 1: final R=0.200, phase err 54 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217913 at 2.0 A: 110 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.149; after local refinement R=0.086, phase err 4 deg
+  random start 0: final R=0.147, phase err 44 deg (7s)
+  random start 1: final R=0.124, phase err 47 deg (14s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2218551 at 2.0 A: 110 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.144; after local refinement R=0.063, phase err 4 deg
+  random start 0: final R=0.122, phase err 42 deg (7s)
+  random start 1: final R=0.166, phase err 49 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2220697 at 2.0 A: 137 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.184; after local refinement R=0.083, phase err 5 deg
+  random start 0: final R=0.137, phase err 55 deg (8s)
+  random start 1: final R=0.148, phase err 46 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2222047 at 2.0 A: 141 unique reflections, 108 coordinates in P1
+  published structure as point atoms: R=0.204; after local refinement R=0.107, phase err 6 deg
+  random start 0: final R=0.179, phase err 59 deg (9s)
+  random start 1: final R=0.182, phase err 50 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2222918 at 2.0 A: 117 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.197; after local refinement R=0.108, phase err 8 deg
+  random start 0: final R=0.144, phase err 59 deg (9s)
+  random start 1: final R=0.123, phase err 56 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2222969 at 2.0 A: 101 unique reflections, 66 coordinates in P1
+  published structure as point atoms: R=0.213; after local refinement R=0.101, phase err 5 deg
+  random start 0: final R=0.116, phase err 54 deg (7s)
+  random start 1: final R=0.131, phase err 42 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2223455 at 2.0 A: 112 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.192; after local refinement R=0.094, phase err 5 deg
+  random start 0: final R=0.153, phase err 46 deg (7s)
+  random start 1: final R=0.160, phase err 48 deg (13s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2223548 at 2.0 A: 129 unique reflections, 132 coordinates in P1
+  published structure as point atoms: R=0.224; after local refinement R=0.139, phase err 8 deg
+  random start 0: final R=0.138, phase err 57 deg (8s)
+  random start 1: final R=0.100, phase err 51 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 2 of 2
+COD 2224065 at 2.0 A: 110 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.148; after local refinement R=0.090, phase err 4 deg
+  random start 0: final R=0.137, phase err 51 deg (7s)
+  random start 1: final R=0.118, phase err 35 deg (14s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2225295 at 2.0 A: 130 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.172; after local refinement R=0.108, phase err 4 deg
+  random start 0: final R=0.137, phase err 36 deg (7s)
+  random start 1: final R=0.216, phase err 45 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2225708 at 2.0 A: 133 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.220; after local refinement R=0.140, phase err 5 deg
+  random start 0: final R=0.194, phase err 52 deg (8s)
+  random start 1: final R=0.174, phase err 47 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2225913 at 2.0 A: 93 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.138; after local refinement R=0.073, phase err 5 deg
+  random start 0: final R=0.103, phase err 47 deg (7s)
+  random start 1: final R=0.108, phase err 47 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2227150 at 2.0 A: 113 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.133; after local refinement R=0.065, phase err 5 deg
+  random start 0: final R=0.089, phase err 58 deg (8s)
+  random start 1: final R=0.097, phase err 60 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2227194 at 2.0 A: 114 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.142; after local refinement R=0.078, phase err 5 deg
+  random start 0: final R=0.152, phase err 46 deg (8s)
+  random start 1: final R=0.203, phase err 56 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2227832 at 2.0 A: 106 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.126; after local refinement R=0.071, phase err 5 deg
+  random start 0: final R=0.119, phase err 53 deg (8s)
+  random start 1: final R=0.105, phase err 54 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2229856 at 2.0 A: 135 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.206; after local refinement R=0.110, phase err 7 deg
+  random start 0: final R=0.212, phase err 56 deg (9s)
+  random start 1: final R=0.143, phase err 35 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2230377 at 2.0 A: 108 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.145; after local refinement R=0.088, phase err 5 deg
+  random start 0: final R=0.138, phase err 58 deg (8s)
+  random start 1: final R=0.154, phase err 51 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2230673 at 2.0 A: 120 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.161; after local refinement R=0.085, phase err 4 deg
+  random start 0: final R=0.160, phase err 46 deg (8s)
+  random start 1: final R=0.142, phase err 41 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2231121 at 2.0 A: 110 unique reflections, 75 coordinates in P1
+  published structure as point atoms: R=0.151; after local refinement R=0.073, phase err 6 deg
+  random start 0: final R=0.105, phase err 58 deg (8s)
+  random start 1: final R=0.107, phase err 55 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2231560 at 2.0 A: 108 unique reflections, 72 coordinates in P1
+  published structure as point atoms: R=0.138; after local refinement R=0.078, phase err 3 deg
+  random start 0: final R=0.147, phase err 37 deg (8s)
+  random start 1: final R=0.182, phase err 45 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2231842 at 2.0 A: 135 unique reflections, 93 coordinates in P1
+  published structure as point atoms: R=0.101; after local refinement R=0.048, phase err 4 deg
+  random start 0: final R=0.156, phase err 65 deg (9s)
+  random start 1: final R=0.139, phase err 60 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2235417 at 2.0 A: 129 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.232; after local refinement R=0.125, phase err 7 deg
+  random start 0: final R=0.167, phase err 51 deg (8s)
+  random start 1: final R=0.150, phase err 43 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2235554 at 2.0 A: 98 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.143; after local refinement R=0.074, phase err 4 deg
+  random start 0: final R=0.100, phase err 32 deg (8s)
+  random start 1: final R=0.099, phase err 35 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2235999 at 2.0 A: 115 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.166; after local refinement R=0.111, phase err 4 deg
+  random start 0: final R=0.154, phase err 60 deg (8s)
+  random start 1: final R=0.136, phase err 55 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2236810 at 2.0 A: 141 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.165; after local refinement R=0.075, phase err 4 deg
+  random start 0: final R=0.173, phase err 57 deg (8s)
+  random start 1: final R=0.189, phase err 49 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2236837 at 2.0 A: 109 unique reflections, 69 coordinates in P1
+  published structure as point atoms: R=0.168; after local refinement R=0.080, phase err 6 deg
+  random start 0: final R=0.117, phase err 47 deg (7s)
+  random start 1: final R=0.124, phase err 53 deg (14s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2239390 at 2.0 A: 109 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.175; after local refinement R=0.085, phase err 5 deg
+  random start 0: final R=0.100, phase err 49 deg (7s)
+  random start 1: final R=0.116, phase err 53 deg (14s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2239851 at 2.0 A: 120 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.166; after local refinement R=0.097, phase err 5 deg
+  random start 0: final R=0.163, phase err 48 deg (7s)
+  random start 1: final R=0.153, phase err 50 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2240539 at 2.0 A: 144 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.139; after local refinement R=0.077, phase err 4 deg
+  random start 0: final R=0.152, phase err 55 deg (10s)
+  random start 1: final R=0.154, phase err 62 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2240692 at 2.0 A: 111 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.229; after local refinement R=0.109, phase err 6 deg
+  random start 0: final R=0.083, phase err 58 deg (11s)
+  random start 1: final R=0.085, phase err 47 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 2 of 2
+COD 2241768 at 2.0 A: 100 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.223; after local refinement R=0.111, phase err 8 deg
+  random start 0: final R=0.085, phase err 50 deg (10s)
+  random start 1: final R=0.123, phase err 54 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 1 of 2
+COD 2241848 at 2.0 A: 144 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.163; after local refinement R=0.071, phase err 6 deg
+  random start 0: final R=0.165, phase err 56 deg (10s)
+  random start 1: final R=0.188, phase err 60 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2242099 at 2.0 A: 137 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.167; after local refinement R=0.111, phase err 6 deg
+  random start 0: final R=0.150, phase err 53 deg (9s)
+  random start 1: final R=0.185, phase err 60 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2242161 at 2.0 A: 128 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.196; after local refinement R=0.105, phase err 7 deg
+  random start 0: final R=0.120, phase err 59 deg (9s)
+  random start 1: final R=0.147, phase err 61 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2242423 at 2.0 A: 102 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.187; after local refinement R=0.109, phase err 6 deg
+  random start 0: final R=0.094, phase err 41 deg (9s)
+  random start 1: final R=0.082, phase err 52 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 2 of 2
+COD 2201391 at 1.7 A: 210 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.178; after local refinement R=0.120, phase err 5 deg
+  random start 0: final R=0.301, phase err 66 deg (9s)
+  random start 1: final R=0.286, phase err 61 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2201781 at 1.7 A: 210 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.139; after local refinement R=0.094, phase err 6 deg
+  random start 0: final R=0.189, phase err 62 deg (8s)
+  random start 1: final R=0.205, phase err 65 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2202092 at 1.7 A: 177 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.174; after local refinement R=0.119, phase err 6 deg
+  random start 0: final R=0.241, phase err 52 deg (8s)
+  random start 1: final R=0.208, phase err 51 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2205237 at 1.7 A: 236 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.188; after local refinement R=0.139, phase err 4 deg
+  random start 0: final R=0.324, phase err 60 deg (10s)
+  random start 1: final R=0.306, phase err 47 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2206671 at 1.7 A: 189 unique reflections, 69 coordinates in P1
+  published structure as point atoms: R=0.126; after local refinement R=0.078, phase err 5 deg
+  random start 0: final R=0.201, phase err 57 deg (8s)
+  random start 1: final R=0.192, phase err 59 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2207658 at 1.7 A: 205 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.164; after local refinement R=0.114, phase err 5 deg
+  random start 0: final R=0.305, phase err 57 deg (9s)
+  random start 1: final R=0.329, phase err 60 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2207813 at 1.7 A: 183 unique reflections, 72 coordinates in P1
+  published structure as point atoms: R=0.207; after local refinement R=0.155, phase err 8 deg
+  random start 0: final R=0.219, phase err 61 deg (9s)
+  random start 1: final R=0.234, phase err 61 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2208010 at 1.7 A: 213 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.157; after local refinement R=0.116, phase err 6 deg
+  random start 0: final R=0.256, phase err 62 deg (9s)
+  random start 1: final R=0.248, phase err 67 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2208897 at 1.7 A: 233 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.236; after local refinement R=0.164, phase err 8 deg
+  random start 0: final R=0.317, phase err 52 deg (9s)
+  random start 1: final R=0.321, phase err 60 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2211062 at 1.7 A: 185 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.132; after local refinement R=0.089, phase err 6 deg
+  random start 0: final R=0.259, phase err 68 deg (8s)
+  random start 1: final R=0.223, phase err 62 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2211941 at 1.7 A: 182 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.159; after local refinement R=0.103, phase err 4 deg
+  random start 0: final R=0.247, phase err 64 deg (8s)
+  random start 1: final R=0.233, phase err 54 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2212862 at 1.7 A: 212 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.198; after local refinement R=0.154, phase err 5 deg
+  random start 0: final R=0.303, phase err 61 deg (9s)
+  random start 1: final R=0.286, phase err 62 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2213082 at 1.7 A: 217 unique reflections, 114 coordinates in P1
+  published structure as point atoms: R=0.225; after local refinement R=0.153, phase err 6 deg
+  random start 0: final R=0.278, phase err 56 deg (9s)
+  random start 1: final R=0.261, phase err 60 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2213757 at 1.7 A: 155 unique reflections, 66 coordinates in P1
+  published structure as point atoms: R=0.108; after local refinement R=0.068, phase err 5 deg
+  random start 0: final R=0.181, phase err 60 deg (8s)
+  random start 1: final R=0.187, phase err 60 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2215012 at 1.7 A: 213 unique reflections, 114 coordinates in P1
+  published structure as point atoms: R=0.105; after local refinement R=0.075, phase err 4 deg
+  random start 0: final R=0.241, phase err 60 deg (9s)
+  random start 1: final R=0.256, phase err 69 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2215958 at 1.7 A: 183 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.138; after local refinement R=0.095, phase err 5 deg
+  random start 0: final R=0.254, phase err 57 deg (8s)
+  random start 1: final R=0.222, phase err 48 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217099 at 1.7 A: 232 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.173; after local refinement R=0.117, phase err 5 deg
+  random start 0: final R=0.294, phase err 60 deg (9s)
+  random start 1: final R=0.334, phase err 62 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217140 at 1.7 A: 180 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.142; after local refinement R=0.102, phase err 4 deg
+  random start 0: final R=0.299, phase err 68 deg (9s)
+  random start 1: final R=0.257, phase err 50 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217399 at 1.7 A: 160 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.138; after local refinement R=0.095, phase err 3 deg
+  random start 0: final R=0.252, phase err 58 deg (9s)
+  random start 1: final R=0.217, phase err 52 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217641 at 1.7 A: 203 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.210; after local refinement R=0.143, phase err 7 deg
+  random start 0: final R=0.281, phase err 58 deg (8s)
+  random start 1: final R=0.284, phase err 59 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217913 at 1.7 A: 186 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.145; after local refinement R=0.108, phase err 5 deg
+  random start 0: final R=0.239, phase err 55 deg (9s)
+  random start 1: final R=0.253, phase err 58 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2218551 at 1.7 A: 174 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.141; after local refinement R=0.089, phase err 4 deg
+  random start 0: final R=0.297, phase err 50 deg (9s)
+  random start 1: final R=0.285, phase err 55 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2220697 at 1.7 A: 237 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.175; after local refinement R=0.111, phase err 6 deg
+  random start 0: final R=0.318, phase err 63 deg (10s)
+  random start 1: final R=0.278, phase err 58 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2222047 at 1.7 A: 235 unique reflections, 108 coordinates in P1
+  published structure as point atoms: R=0.182; after local refinement R=0.131, phase err 4 deg
+  random start 0: final R=0.319, phase err 57 deg (10s)
+  random start 1: final R=0.352, phase err 63 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2222918 at 1.7 A: 202 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.198; after local refinement R=0.163, phase err 4 deg
+  random start 0: final R=0.276, phase err 63 deg (8s)
+  random start 1: final R=0.259, phase err 57 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2222969 at 1.7 A: 167 unique reflections, 66 coordinates in P1
+  published structure as point atoms: R=0.200; after local refinement R=0.134, phase err 8 deg
+  random start 0: final R=0.239, phase err 59 deg (8s)
+  random start 1: final R=0.242, phase err 48 deg (16s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2223455 at 1.7 A: 184 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.194; after local refinement R=0.129, phase err 6 deg
+  random start 0: final R=0.291, phase err 50 deg (8s)
+  random start 1: final R=0.259, phase err 36 deg (15s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2223548 at 1.7 A: 209 unique reflections, 132 coordinates in P1
+  published structure as point atoms: R=0.191; after local refinement R=0.149, phase err 5 deg
+  random start 0: final R=0.248, phase err 54 deg (10s)
+  random start 1: final R=0.241, phase err 52 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2224065 at 1.7 A: 183 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.179; after local refinement R=0.130, phase err 4 deg
+  random start 0: final R=0.223, phase err 48 deg (8s)
+  random start 1: final R=0.234, phase err 57 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2225295 at 1.7 A: 211 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.179; after local refinement R=0.137, phase err 5 deg
+  random start 0: final R=0.306, phase err 59 deg (9s)
+  random start 1: final R=0.300, phase err 60 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2225708 at 1.7 A: 216 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.229; after local refinement R=0.152, phase err 8 deg
+  random start 0: final R=0.264, phase err 61 deg (9s)
+  random start 1: final R=0.246, phase err 55 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2225913 at 1.7 A: 157 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.130; after local refinement R=0.088, phase err 6 deg
+  random start 0: final R=0.209, phase err 58 deg (8s)
+  random start 1: final R=0.218, phase err 63 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2227150 at 1.7 A: 183 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.136; after local refinement R=0.091, phase err 5 deg
+  random start 0: final R=0.184, phase err 61 deg (10s)
+  random start 1: final R=0.182, phase err 62 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2227194 at 1.7 A: 194 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.179; after local refinement R=0.129, phase err 6 deg
+  random start 0: final R=0.308, phase err 55 deg (9s)
+  random start 1: final R=0.327, phase err 56 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2227832 at 1.7 A: 172 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.148; after local refinement R=0.091, phase err 7 deg
+  random start 0: final R=0.229, phase err 61 deg (9s)
+  random start 1: final R=0.247, phase err 66 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2229856 at 1.7 A: 208 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.179; after local refinement R=0.122, phase err 6 deg
+  random start 0: final R=0.321, phase err 56 deg (10s)
+  random start 1: final R=0.276, phase err 59 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2230377 at 1.7 A: 177 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.210; after local refinement R=0.153, phase err 7 deg
+  random start 0: final R=0.232, phase err 65 deg (9s)
+  random start 1: final R=0.259, phase err 118 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2230673 at 1.7 A: 193 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.156; after local refinement R=0.101, phase err 5 deg
+  random start 0: final R=0.265, phase err 53 deg (9s)
+  random start 1: final R=0.265, phase err 62 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2231121 at 1.7 A: 177 unique reflections, 75 coordinates in P1
+  published structure as point atoms: R=0.126; after local refinement R=0.080, phase err 6 deg
+  random start 0: final R=0.182, phase err 60 deg (9s)
+  random start 1: final R=0.196, phase err 64 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2231560 at 1.7 A: 182 unique reflections, 72 coordinates in P1
+  published structure as point atoms: R=0.162; after local refinement R=0.123, phase err 3 deg
+  random start 0: final R=0.253, phase err 49 deg (10s)
+  random start 1: final R=0.274, phase err 54 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2231842 at 1.7 A: 231 unique reflections, 93 coordinates in P1
+  published structure as point atoms: R=0.109; after local refinement R=0.075, phase err 5 deg
+  random start 0: final R=0.231, phase err 65 deg (11s)
+  random start 1: final R=0.257, phase err 68 deg (22s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2235417 at 1.7 A: 211 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.187; after local refinement R=0.125, phase err 6 deg
+  random start 0: final R=0.237, phase err 57 deg (10s)
+  random start 1: final R=0.233, phase err 58 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2235554 at 1.7 A: 159 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.148; after local refinement R=0.099, phase err 3 deg
+  random start 0: final R=0.233, phase err 53 deg (9s)
+  random start 1: final R=0.207, phase err 49 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2235999 at 1.7 A: 185 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.161; after local refinement R=0.115, phase err 5 deg
+  random start 0: final R=0.221, phase err 53 deg (9s)
+  random start 1: final R=0.224, phase err 47 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2236810 at 1.7 A: 233 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.160; after local refinement R=0.108, phase err 4 deg
+  random start 0: final R=0.316, phase err 64 deg (9s)
+  random start 1: final R=0.297, phase err 56 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2236837 at 1.7 A: 181 unique reflections, 69 coordinates in P1
+  published structure as point atoms: R=0.144; after local refinement R=0.094, phase err 6 deg
+  random start 0: final R=0.194, phase err 56 deg (9s)
+  random start 1: final R=0.262, phase err 64 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2239390 at 1.7 A: 184 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.154; after local refinement R=0.110, phase err 5 deg
+  random start 0: final R=0.239, phase err 58 deg (9s)
+  random start 1: final R=0.273, phase err 58 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2239851 at 1.7 A: 193 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.179; after local refinement R=0.128, phase err 6 deg
+  random start 0: final R=0.277, phase err 61 deg (10s)
+  random start 1: final R=0.253, phase err 54 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2240539 at 1.7 A: 236 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.183; after local refinement R=0.129, phase err 7 deg
+  random start 0: final R=0.272, phase err 63 deg (11s)
+  random start 1: final R=0.305, phase err 69 deg (22s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2240692 at 1.7 A: 193 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.147; after local refinement R=0.098, phase err 4 deg
+  random start 0: final R=0.253, phase err 61 deg (9s)
+  random start 1: final R=0.235, phase err 64 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2241768 at 1.7 A: 159 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.189; after local refinement R=0.112, phase err 7 deg
+  random start 0: final R=0.223, phase err 55 deg (8s)
+  random start 1: final R=0.223, phase err 57 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2241848 at 1.7 A: 218 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.161; after local refinement R=0.105, phase err 5 deg
+  random start 0: final R=0.250, phase err 66 deg (10s)
+  random start 1: final R=0.291, phase err 61 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2242099 at 1.7 A: 227 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.163; after local refinement R=0.121, phase err 5 deg
+  random start 0: final R=0.274, phase err 53 deg (11s)
+  random start 1: final R=0.267, phase err 62 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2242161 at 1.7 A: 223 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.218; after local refinement R=0.155, phase err 5 deg
+  random start 0: final R=0.268, phase err 66 deg (10s)
+  random start 1: final R=0.303, phase err 54 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2242423 at 1.7 A: 177 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.137; after local refinement R=0.088, phase err 7 deg
+  random start 0: final R=0.202, phase err 56 deg (10s)
+  random start 1: final R=0.225, phase err 62 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2201391 at 1.5 A: 313 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.184; after local refinement R=0.140, phase err 5 deg
+  random start 0: final R=0.381, phase err 65 deg (10s)
+  random start 1: final R=0.378, phase err 54 deg (22s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2201781 at 1.5 A: 318 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.163; after local refinement R=0.123, phase err 7 deg
+  random start 0: final R=0.256, phase err 66 deg (10s)
+  random start 1: final R=0.251, phase err 72 deg (22s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2202092 at 1.5 A: 256 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.155; after local refinement R=0.139, phase err 4 deg
+  random start 0: final R=0.314, phase err 61 deg (9s)
+  random start 1: final R=0.326, phase err 114 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2205237 at 1.5 A: 331 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.197; after local refinement R=0.150, phase err 7 deg
+  random start 0: final R=0.349, phase err 53 deg (11s)
+  random start 1: final R=0.367, phase err 56 deg (22s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2206671 at 1.5 A: 267 unique reflections, 69 coordinates in P1
+  published structure as point atoms: R=0.147; after local refinement R=0.107, phase err 6 deg
+  random start 0: final R=0.261, phase err 65 deg (10s)
+  random start 1: final R=0.290, phase err 71 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2207658 at 1.5 A: 314 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.176; after local refinement R=0.142, phase err 4 deg
+  random start 0: final R=0.403, phase err 62 deg (11s)
+  random start 1: final R=0.400, phase err 60 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2207813 at 1.5 A: 272 unique reflections, 72 coordinates in P1
+  published structure as point atoms: R=0.198; after local refinement R=0.163, phase err 7 deg
+  random start 0: final R=0.314, phase err 63 deg (9s)
+  random start 1: final R=0.313, phase err 64 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2208010 at 1.5 A: 310 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.153; after local refinement R=0.130, phase err 5 deg
+  random start 0: final R=0.340, phase err 60 deg (10s)
+  random start 1: final R=0.328, phase err 69 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2208897 at 1.5 A: 335 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.201; after local refinement R=0.166, phase err 5 deg
+  random start 0: final R=0.381, phase err 60 deg (11s)
+  random start 1: final R=0.364, phase err 65 deg (22s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2211062 at 1.5 A: 289 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.157; after local refinement R=0.122, phase err 6 deg
+  random start 0: final R=0.319, phase err 64 deg (10s)
+  random start 1: final R=0.315, phase err 61 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2211941 at 1.5 A: 262 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.154; after local refinement R=0.121, phase err 4 deg
+  random start 0: final R=0.347, phase err 60 deg (11s)
+  random start 1: final R=0.338, phase err 64 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2212862 at 1.5 A: 313 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.203; after local refinement R=0.166, phase err 6 deg
+  random start 0: final R=0.352, phase err 54 deg (10s)
+  random start 1: final R=0.354, phase err 59 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2213082 at 1.5 A: 330 unique reflections, 114 coordinates in P1
+  published structure as point atoms: R=0.216; after local refinement R=0.162, phase err 7 deg
+  random start 0: final R=0.327, phase err 67 deg (11s)
+  random start 1: final R=0.326, phase err 57 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2213757 at 1.5 A: 228 unique reflections, 66 coordinates in P1
+  published structure as point atoms: R=0.100; after local refinement R=0.083, phase err 4 deg
+  random start 0: final R=0.230, phase err 68 deg (9s)
+  random start 1: final R=0.263, phase err 63 deg (17s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2215012 at 1.5 A: 300 unique reflections, 114 coordinates in P1
+  published structure as point atoms: R=0.115; after local refinement R=0.092, phase err 3 deg
+  random start 0: final R=0.319, phase err 69 deg (10s)
+  random start 1: final R=0.304, phase err 66 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2215958 at 1.5 A: 266 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.153; after local refinement R=0.118, phase err 6 deg
+  random start 0: final R=0.295, phase err 67 deg (9s)
+  random start 1: final R=0.328, phase err 65 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217099 at 1.5 A: 331 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.169; after local refinement R=0.128, phase err 6 deg
+  random start 0: final R=0.355, phase err 67 deg (10s)
+  random start 1: final R=0.361, phase err 66 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217140 at 1.5 A: 267 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.171; after local refinement R=0.141, phase err 4 deg
+  random start 0: final R=0.363, phase err 66 deg (11s)
+  random start 1: final R=0.309, phase err 47 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217399 at 1.5 A: 244 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.133; after local refinement R=0.108, phase err 3 deg
+  random start 0: final R=0.337, phase err 49 deg (9s)
+  random start 1: final R=0.314, phase err 54 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217641 at 1.5 A: 283 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.203; after local refinement R=0.160, phase err 8 deg
+  random start 0: final R=0.321, phase err 53 deg (10s)
+  random start 1: final R=0.386, phase err 58 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2217913 at 1.5 A: 265 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.155; after local refinement R=0.126, phase err 3 deg
+  random start 0: final R=0.289, phase err 58 deg (11s)
+  random start 1: final R=0.340, phase err 54 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2218551 at 1.5 A: 257 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.142; after local refinement R=0.110, phase err 5 deg
+  random start 0: final R=0.348, phase err 53 deg (12s)
+  random start 1: final R=0.375, phase err 48 deg (22s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2220697 at 1.5 A: 346 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.199; after local refinement R=0.157, phase err 4 deg
+  random start 0: final R=0.341, phase err 62 deg (12s)
+  random start 1: final R=0.394, phase err 72 deg (23s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2222047 at 1.5 A: 332 unique reflections, 108 coordinates in P1
+  published structure as point atoms: R=0.175; after local refinement R=0.140, phase err 4 deg
+  random start 0: final R=0.368, phase err 59 deg (11s)
+  random start 1: final R=0.408, phase err 72 deg (23s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2222918 at 1.5 A: 296 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.192; after local refinement R=0.153, phase err 6 deg
+  random start 0: final R=0.354, phase err 66 deg (10s)
+  random start 1: final R=0.336, phase err 64 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2222969 at 1.5 A: 230 unique reflections, 66 coordinates in P1
+  published structure as point atoms: R=0.202; after local refinement R=0.164, phase err 6 deg
+  random start 0: final R=0.313, phase err 49 deg (9s)
+  random start 1: final R=0.300, phase err 54 deg (18s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2223455 at 1.5 A: 261 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.182; after local refinement R=0.146, phase err 6 deg
+  random start 0: final R=0.309, phase err 55 deg (9s)
+  random start 1: final R=0.302, phase err 47 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2223548 at 1.5 A: 307 unique reflections, 132 coordinates in P1
+  published structure as point atoms: R=0.192; after local refinement R=0.143, phase err 6 deg
+  random start 0: final R=0.314, phase err 61 deg (11s)
+  random start 1: final R=0.325, phase err 67 deg (22s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2224065 at 1.5 A: 262 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.184; after local refinement R=0.153, phase err 4 deg
+  random start 0: final R=0.316, phase err 50 deg (11s)
+  random start 1: final R=0.348, phase err 55 deg (22s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2225295 at 1.5 A: 306 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.177; after local refinement R=0.145, phase err 7 deg
+  random start 0: final R=0.350, phase err 55 deg (11s)
+  random start 1: final R=0.333, phase err 51 deg (23s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2225708 at 1.5 A: 326 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.194; after local refinement R=0.156, phase err 6 deg
+  random start 0: final R=0.360, phase err 75 deg (11s)
+  random start 1: final R=0.346, phase err 52 deg (24s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2225913 at 1.5 A: 233 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.128; after local refinement R=0.098, phase err 4 deg
+  random start 0: final R=0.305, phase err 52 deg (10s)
+  random start 1: final R=0.300, phase err 67 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2227150 at 1.5 A: 272 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.138; after local refinement R=0.109, phase err 5 deg
+  random start 0: final R=0.271, phase err 70 deg (12s)
+  random start 1: final R=0.269, phase err 65 deg (22s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2227194 at 1.5 A: 284 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.172; after local refinement R=0.135, phase err 5 deg
+  random start 0: final R=0.364, phase err 68 deg (11s)
+  random start 1: final R=0.330, phase err 57 deg (23s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2227832 at 1.5 A: 260 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.149; after local refinement R=0.109, phase err 7 deg
+  random start 0: final R=0.303, phase err 55 deg (11s)
+  random start 1: final R=0.310, phase err 64 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2229856 at 1.5 A: 312 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.170; after local refinement R=0.139, phase err 6 deg
+  random start 0: final R=0.349, phase err 70 deg (11s)
+  random start 1: final R=0.350, phase err 54 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2230377 at 1.5 A: 261 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.192; after local refinement R=0.173, phase err 5 deg
+  random start 0: final R=0.322, phase err 58 deg (11s)
+  random start 1: final R=0.370, phase err 59 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2230673 at 1.5 A: 283 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.142; after local refinement R=0.111, phase err 5 deg
+  random start 0: final R=0.338, phase err 54 deg (10s)
+  random start 1: final R=0.328, phase err 58 deg (23s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2231121 at 1.5 A: 263 unique reflections, 75 coordinates in P1
+  published structure as point atoms: R=0.131; after local refinement R=0.105, phase err 5 deg
+  random start 0: final R=0.289, phase err 65 deg (11s)
+  random start 1: final R=0.265, phase err 63 deg (22s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2231560 at 1.5 A: 257 unique reflections, 72 coordinates in P1
+  published structure as point atoms: R=0.175; after local refinement R=0.141, phase err 5 deg
+  random start 0: final R=0.305, phase err 52 deg (10s)
+  random start 1: final R=0.361, phase err 50 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2231842 at 1.5 A: 340 unique reflections, 93 coordinates in P1
+  published structure as point atoms: R=0.124; after local refinement R=0.099, phase err 5 deg
+  random start 0: final R=0.281, phase err 71 deg (13s)
+  random start 1: final R=0.259, phase err 73 deg (24s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2235417 at 1.5 A: 312 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.197; after local refinement R=0.168, phase err 4 deg
+  random start 0: final R=0.356, phase err 64 deg (11s)
+  random start 1: final R=0.312, phase err 52 deg (23s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2235554 at 1.5 A: 235 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.169; after local refinement R=0.138, phase err 4 deg
+  random start 0: final R=0.346, phase err 62 deg (10s)
+  random start 1: final R=0.295, phase err 50 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2235999 at 1.5 A: 274 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.157; after local refinement R=0.112, phase err 8 deg
+  random start 0: final R=0.309, phase err 68 deg (10s)
+  random start 1: final R=0.328, phase err 70 deg (19s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2236810 at 1.5 A: 334 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.170; after local refinement R=0.134, phase err 5 deg
+  random start 0: final R=0.389, phase err 64 deg (11s)
+  random start 1: final R=0.366, phase err 64 deg (24s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2236837 at 1.5 A: 261 unique reflections, 69 coordinates in P1
+  published structure as point atoms: R=0.146; after local refinement R=0.111, phase err 5 deg
+  random start 0: final R=0.308, phase err 64 deg (10s)
+  random start 1: final R=0.272, phase err 64 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2239390 at 1.5 A: 267 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.160; after local refinement R=0.126, phase err 6 deg
+  random start 0: final R=0.343, phase err 66 deg (11s)
+  random start 1: final R=0.324, phase err 59 deg (23s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2239851 at 1.5 A: 283 unique reflections, 78 coordinates in P1
+  published structure as point atoms: R=0.187; after local refinement R=0.156, phase err 6 deg
+  random start 0: final R=0.322, phase err 64 deg (12s)
+  random start 1: final R=0.332, phase err 61 deg (24s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2240539 at 1.5 A: 339 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.193; after local refinement R=0.147, phase err 8 deg
+  random start 0: final R=0.352, phase err 56 deg (12s)
+  random start 1: final R=0.373, phase err 68 deg (24s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2240692 at 1.5 A: 291 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.175; after local refinement R=0.130, phase err 4 deg
+  random start 0: final R=0.328, phase err 65 deg (12s)
+  random start 1: final R=0.340, phase err 59 deg (24s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2241768 at 1.5 A: 234 unique reflections, 90 coordinates in P1
+  published structure as point atoms: R=0.174; after local refinement R=0.132, phase err 5 deg
+  random start 0: final R=0.307, phase err 51 deg (11s)
+  random start 1: final R=0.302, phase err 58 deg (21s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2241848 at 1.5 A: 333 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.155; after local refinement R=0.127, phase err 5 deg
+  random start 0: final R=0.348, phase err 69 deg (13s)
+  random start 1: final R=0.330, phase err 62 deg (27s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2242099 at 1.5 A: 332 unique reflections, 102 coordinates in P1
+  published structure as point atoms: R=0.140; after local refinement R=0.117, phase err 4 deg
+  random start 0: final R=0.314, phase err 63 deg (13s)
+  random start 1: final R=0.337, phase err 66 deg (24s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2242161 at 1.5 A: 329 unique reflections, 96 coordinates in P1
+  published structure as point atoms: R=0.182; after local refinement R=0.148, phase err 6 deg
+  random start 0: final R=0.356, phase err 69 deg (13s)
+  random start 1: final R=0.332, phase err 65 deg (24s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
+COD 2242423 at 1.5 A: 253 unique reflections, 84 coordinates in P1
+  published structure as point atoms: R=0.145; after local refinement R=0.112, phase err 5 deg
+  random start 0: final R=0.297, phase err 60 deg (11s)
+  random start 1: final R=0.287, phase err 52 deg (20s)
+  wrong structures (err > 30 deg) fitting at least as well as the refined true structure: 0 of 2
