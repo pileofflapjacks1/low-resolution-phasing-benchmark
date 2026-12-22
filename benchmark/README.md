@@ -87,6 +87,7 @@ training data.
 | `summarise.py` | Tables of contents and of results |
 | `symmetry_margin.py`, `symmetry_margin_analyse.py` | Test of the information budget with symmetry imposed |
 | `molecule_search.py`, `molecule_search_analyse.py` | Solving with the molecule known (rigid body plus bond twists) |
+| `molecule_search_strong.py` | The same with more starts or replica exchange |
 
 ## Baseline results
 
@@ -172,6 +173,18 @@ The changeover is again near 1.6, and the fit of the best wrong structure
 follows the margin law (`results/molecule_search_summary.txt`). Failures above
 the threshold are failures of the search, and they grow with the number of
 unknowns: 95 % solved with 5 to 7 unknowns, 20 % with 11 to 14.
+
+More effort helps, and a cleverer search did not: the 25 entries unsolved at
+2.5 A were re-run with `molecule_search_strong.py` at three times the effort.
+Twelve more plain starts solved 13 of them; replica exchange with the same
+number of moves solved 11. Counting the plain starts, 48 of 60 (80 %) are
+solved at 2.5 A with 16 starts, and in no case did a wrong structure fit as
+well as the true one (`results/molecule_search_strong_raw.txt`).
+
+Prior work: a short literature check found empirical resolution guidelines for
+this kind of search, for example "at least 2.5 A" for famotidine (Shankland,
+J. Res. NIST 109, 143, 2004), but no statement of a threshold in data per
+unknown. The check was not exhaustive.
 
 Caveats: the fragment geometry, including ring shapes, was taken from the
 published structure, which is easier than starting from a drawn molecule.
