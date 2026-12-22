@@ -206,10 +206,23 @@ number of moves solved 11. Counting the plain starts, 48 of 60 (80 %) are
 solved at 2.5 A with 16 starts, and in no case did a wrong structure fit as
 well as the true one (`results/molecule_search_strong_raw.txt`).
 
-Prior work: a short literature check found empirical resolution guidelines for
-this kind of search, for example "at least 2.5 A" for famotidine (Shankland,
-J. Res. NIST 109, 143, 2004), but no statement of a threshold in data per
-unknown. The check was not exhaustive.
+Prior work. A second literature check found the closest antecedent in protein
+crystallography: Oeffner et al., Acta Cryst. D74, 245 (2018), give an empirical
+rule for molecular replacement that a log-likelihood gain of about ten times
+the number of degrees of freedom is enough for a confident placement (about 60
+for six, 50 in polar groups, 30 in P1), with the expected gain computable in
+advance from the number of reflections and the model's completeness and error.
+That is already a threshold in information per unknown for a known rigid
+model, and it handles model error, which the rule here does not. In powder
+work, Kabova et al., J. Appl. Cryst. 50, 1411 (2017), report that success falls
+steeply with degrees of freedom and name resolution and reflection count as
+fundamental, without a ratio; Shankland, J. Res. NIST 109, 143 (2004), gives
+"at least 2.5 A" for one molecule. What remains distinct here: a count in plain
+reflections per unknown that needs no model, the same changeover for free
+atoms as for molecules with torsions, and one curve for the fit of the best
+wrong structure. Whether that adds to the 2018 rule for a known molecule is for
+someone who knows that work to judge. Both papers were read as summaries, and
+the search was not a systematic review.
 
 Caveats: in the main tables the fragment geometry, including ring shapes, was
 taken from the published structure; the section above removes that shortcut
