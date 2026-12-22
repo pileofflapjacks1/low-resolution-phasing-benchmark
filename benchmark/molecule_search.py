@@ -1,7 +1,7 @@
 """
 Solve a benchmark entry when the molecule is known.
 
-Usage:  python3 molecule_search.py <benchmark folder> ID [starts] [cuts ...]
+Usage:  python3 molecule_search.py <benchmark folder> ID [starts] [cuts ...] [--ideal]
 
 The asymmetric unit is treated as one or more connected fragments.  Each
 fragment keeps its bond lengths, bond angles and ring shapes; what is searched
@@ -14,6 +14,8 @@ This is the direct-space approach long used for powder data (for example DASH
 and FOX); nothing in the method is new.  NOTE: the fragment geometry is taken
 from the published structure, which is the usual shortcut in tests of such
 methods and is more favourable than building the molecule from a drawing.
+With --ideal the geometry comes instead from ideal/ID.xyz, built from the
+chemical diagram by ideal_geometry.py.
 
 Output, one line per cut:
   ID sg atoms fragments unknowns cut reflections rho_molecule | truth R | per start: R/fraction of atoms right
@@ -123,7 +125,7 @@ def fragments(m, frac):
 
 
 class Search:
-    def __init__(self, bench, cid, cut, dmax=None):
+    def __init__(self, bench, cid, cut, dmax=None, ideal=False):
         self.m = m = Model(bench, cid, cut)
         if dmax is not None:                              # keep only reflections coarser than dmax
             d = np.array([m.cell.calculate_d([int(v) for v in h]) for h in m.H])
@@ -138,6 +140,22 @@ class Search:
         self.frags = fragments(m, self.truth)
         self.unknowns = sum(6 + len(f.tors) for f in self.frags)
         self.n = len(self.truth)
+        if ideal:                                         # molecule built from its diagram (ideal_geometry.py)
+            text = open(os.path.join(bench, "ideal", cid + ".xyz")).read().strip().split("\n\n")
+            self.shapes = []
+            for block in text:
+                rows = [ln.split() for ln in block.splitlines()]
+                xyz = np.array([[float(v) for v in r[1:4]] for r in rows]); mol = [r[4] for r in rows]
+                for f in self.frags:
+                    if len(set(mol[a] for a in f.idx)) != 1:
+                        raise ValueError("fragment does not match one built molecule")
+                self.shapes.append([xyz[f.idx] - xyz[f.idx].mean(0) for f in self.frags])
+            self.use_shape(0)
+
+    def use_shape(self, k):
+        """Switch every fragment to the k-th built shape (cycling)."""
+        for f, ref in zip(self.frags, self.shapes[k % len(self.shapes)]):
+            f.ref = ref
 
     def coords(self, state):
         frac = np.zeros((self.n, 3))
@@ -182,28 +200,35 @@ class Search:
         return score(self.m.truth_cell, self.m.copies(self.coords(state) % 1.0), self.m.cell)
 
 
-def run(bench, cid, cut, starts, rng, dmax=None):
+def run(bench, cid, cut, starts, rng, dmax=None, ideal=False):
     s = Search(bench, cid, "2.5" if dmax else cut, dmax)
     # the published structure expressed in the model, then refined locally
     truth_state = [(f.centre @ s.inv.T, np.eye(3), np.zeros(len(f.tors))) for f in s.frags]
     ts, Rt = s.anneal(truth_state, rng, 300 * s.unknowns, 1e-9, 1e-9, 0.03, 0.005)
+    ft = s.right(ts)
+    if ideal:                                             # search with the built molecule instead
+        s = Search(bench, cid, "2.5" if dmax else cut, dmax, ideal=True)
     out = []
-    for _ in range(starts):
+    for k in range(starts):
+        if ideal:
+            s.use_shape(k)
         st = s.random_state(rng)
         st, R = s.anneal(st, rng, 5000 * s.unknowns, 0.04, 0.002, 1.0, 0.05)
         st, R = s.anneal(st, rng, 300 * s.unknowns, 1e-9, 1e-9, 0.03, 0.005)
         out.append((R, s.right(st)))
-    return s, Rt, s.right(ts), out
+    return s, Rt, ft, out
 
 
 if __name__ == "__main__":
     bench, cid = sys.argv[1], sys.argv[2]
-    starts = int(sys.argv[3]) if len(sys.argv) > 3 else 4
-    cuts = sys.argv[4:] or ["3.0", "2.5", "2.0", "1.7"]
+    ideal = "--ideal" in sys.argv                      # use ideal/ID.xyz instead of the published shape
+    args = [a for a in sys.argv if a != "--ideal"]
+    starts = int(args[3]) if len(args) > 3 else 4
+    cuts = args[4:] or ["3.0", "2.5", "2.0", "1.7"]
     rng = np.random.default_rng(int(cid) % 100000)
     for cut in cuts:
         t0 = time.time()
-        s, Rt, ft, out = run(bench, cid, cut, starts, rng, dmax=float(cut) if float(cut) > 2.5 else None)
+        s, Rt, ft, out = run(bench, cid, cut, starts, rng, dmax=float(cut) if float(cut) > 2.5 else None, ideal=ideal)
         M = len(s.m.H)
         print(cid, s.m.meta["space_group"].replace(" ", ""), s.n, len(s.frags), s.unknowns, cut, M, "%.2f" % (M / s.unknowns),
               "| truth %.3f %.2f |" % (Rt, ft), " ".join("%.3f/%.2f" % o for o in out), "| %.0fs" % (time.time() - t0), flush=True)

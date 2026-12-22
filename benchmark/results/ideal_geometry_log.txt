@@ -1,0 +1,60 @@
+SKIP 2220675 ValueError molecule on a symmetry element or polymeric
+2203256 molecules 1 heavy atoms 14 distinct shapes 1
+SKIP 2223154 ValueError molecule on a symmetry element or polymeric
+2243224 molecules 1 heavy atoms 12 distinct shapes 8
+2242524 molecules 1 heavy atoms 15 distinct shapes 2
+2221396 molecules 1 heavy atoms 12 distinct shapes 1
+2208029 molecules 1 heavy atoms 20 distinct shapes 2
+2221175 molecules 1 heavy atoms 19 distinct shapes 1
+2215477 molecules 1 heavy atoms 15 distinct shapes 8
+SKIP 2235094 ValueError molecule on a symmetry element or polymeric
+SKIP 2239055 ValueError Final molecular charge (0) does not match input (-3); could not find valid bond 
+2226231 molecules 1 heavy atoms 13 distinct shapes 1
+2209416 molecules 1 heavy atoms 21 distinct shapes 3
+SKIP 2227612 ValueError molecule on a symmetry element or polymeric
+SKIP 2240431 ValueError molecule on a symmetry element or polymeric
+2212831 molecules 1 heavy atoms 18 distinct shapes 1
+SKIP 2220883 ValueError Final molecular charge (0) does not match input (-2); could not find valid bond 
+2240714 molecules 1 heavy atoms 18 distinct shapes 5
+2233653 molecules 1 heavy atoms 23 distinct shapes 8
+SKIP 2201391 ValueError molecule on a symmetry element or polymeric
+2200139 molecules 1 heavy atoms 18 distinct shapes 1
+2242159 molecules 1 heavy atoms 15 distinct shapes 2
+2226346 molecules 1 heavy atoms 24 distinct shapes 2
+2231503 molecules 1 heavy atoms 15 distinct shapes 2
+2231857 molecules 1 heavy atoms 15 distinct shapes 3
+2241592 molecules 1 heavy atoms 17 distinct shapes 8
+2229008 molecules 1 heavy atoms 22 distinct shapes 8
+2224931 molecules 1 heavy atoms 16 distinct shapes 6
+SKIP 2207174 ValueError Final molecular charge (0) does not match input (-1); could not find valid bond 
+2234057 molecules 1 heavy atoms 16 distinct shapes 4
+2218128 molecules 1 heavy atoms 23 distinct shapes 2
+2209305 molecules 1 heavy atoms 14 distinct shapes 8
+2202393 molecules 1 heavy atoms 24 distinct shapes 1
+2225181 molecules 1 heavy atoms 20 distinct shapes 6
+2206684 molecules 1 heavy atoms 21 distinct shapes 8
+2242549 molecules 1 heavy atoms 16 distinct shapes 8
+2208899 molecules 1 heavy atoms 23 distinct shapes 4
+2203893 molecules 1 heavy atoms 18 distinct shapes 8
+2211580 molecules 1 heavy atoms 19 distinct shapes 8
+2225455 molecules 1 heavy atoms 23 distinct shapes 3
+2212855 molecules 1 heavy atoms 14 distinct shapes 5
+2214069 molecules 1 heavy atoms 15 distinct shapes 8
+2230871 molecules 1 heavy atoms 22 distinct shapes 6
+2227547 molecules 1 heavy atoms 13 distinct shapes 1
+2207252 molecules 1 heavy atoms 20 distinct shapes 6
+2206534 molecules 1 heavy atoms 12 distinct shapes 1
+2230404 molecules 1 heavy atoms 18 distinct shapes 8
+2228756 molecules 2 heavy atoms 18 distinct shapes 3 1
+2218974 molecules 1 heavy atoms 15 distinct shapes 1
+2223524 molecules 1 heavy atoms 9 distinct shapes 1
+2210952 molecules 1 heavy atoms 14 distinct shapes 1
+2201786 molecules 1 heavy atoms 9 distinct shapes 3
+2203004 molecules 1 heavy atoms 12 distinct shapes 1
+SKIP 2203365 ValueError Final molecular charge (0) does not match input (-1); could not find valid bond 
+2215960 molecules 1 heavy atoms 14 distinct shapes 1
+2218863 molecules 1 heavy atoms 17 distinct shapes 1
+2221062 molecules 1 heavy atoms 8 distinct shapes 4
+2202968 molecules 1 heavy atoms 10 distinct shapes 1
+SKIP 2233768 ValueError Final molecular charge (0) does not match input (-1); could not find valid bond 
+2242209 molecules 1 heavy atoms 14 distinct shapes 8

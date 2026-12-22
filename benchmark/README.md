@@ -88,6 +88,7 @@ training data.
 | `symmetry_margin.py`, `symmetry_margin_analyse.py` | Test of the information budget with symmetry imposed |
 | `molecule_search.py`, `molecule_search_analyse.py` | Solving with the molecule known (rigid body plus bond twists) |
 | `molecule_search_strong.py` | The same with more starts or replica exchange |
+| `ideal_geometry.py` | Builds molecules from their diagrams (needs `rdkit`); used by `molecule_search.py --ideal` |
 
 ## Baseline results
 
@@ -174,6 +175,30 @@ follows the margin law (`results/molecule_search_summary.txt`). Failures above
 the threshold are failures of the search, and they grow with the number of
 unknowns: 95 % solved with 5 to 7 unknowns, 20 % with 11 to 14.
 
+### With the molecule built from its diagram
+
+The caveat that the molecular shape came from the published structure has been
+tested. `ideal_geometry.py` reads only the bonding, bond orders and
+stereochemistry from the published structure (what a chemist's drawing holds)
+and builds fresh three-dimensional models with RDKit (ETKDG, then MMFF94). A
+single built model often has the wrong ring pucker, so up to eight distinct
+shapes are kept per molecule and the starts cycle through them. 49 of the 60
+structures could be built this way; the other 11 are salts or have a molecule
+on a symmetry element. On those 49, with eight starts and the lowest R taken
+as the answer (`results/molecule_search_ideal_raw.txt`):
+
+| Cut | Solved, built shapes, 8 starts | Solved, published shape, 4 starts |
+|---|---|---|
+| 2.0 A | 32 of 49 (65 %) | 25 of 49 |
+| 2.5 A | 33 of 49 (67 %) | 33 of 49 (42 with 16 starts) |
+| 3.0 A | 33 of 49 (67 %) | 26 of 49 |
+
+So the result does not depend on borrowing the shape from the answer. The fit
+of a solved structure is slightly worse with built shapes (R higher by 0.02 in
+the median), and in no case did a wrong structure fit as well as the published
+one. The comparison is not at equal effort: eight starts against four or
+sixteen.
+
 More effort helps, and a cleverer search did not: the 25 entries unsolved at
 2.5 A were re-run with `molecule_search_strong.py` at three times the effort.
 Twelve more plain starts solved 13 of them; replica exchange with the same
@@ -186,8 +211,9 @@ this kind of search, for example "at least 2.5 A" for famotidine (Shankland,
 J. Res. NIST 109, 143, 2004), but no statement of a threshold in data per
 unknown. The check was not exhaustive.
 
-Caveats: the fragment geometry, including ring shapes, was taken from the
-published structure, which is easier than starting from a drawn molecule.
+Caveats: in the main tables the fragment geometry, including ring shapes, was
+taken from the published structure; the section above removes that shortcut
+for 49 structures. Bonding and stereochemistry are still read from the answer.
 Hydrogen atoms and thermal motion are left out. Four starts is a light search.
 
 ## What did not work as a solver
