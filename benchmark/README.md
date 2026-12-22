@@ -86,6 +86,7 @@ training data.
 | `run_baseline.sh` | Runs the baseline on every entry |
 | `summarise.py` | Tables of contents and of results |
 | `symmetry_margin.py`, `symmetry_margin_analyse.py` | Test of the information budget with symmetry imposed |
+| `molecule_search.py`, `molecule_search_analyse.py` | Solving with the molecule known (rigid body plus bond twists) |
 
 ## Baseline results
 
@@ -136,6 +137,45 @@ That gap is what the benchmark is for.
   structure from those alone will score on the control, which is the point, but
   the control cannot tell memorising this structure from general chemical
   knowledge.
+
+## Solving with the molecule known
+
+`molecule_search.py` treats each bonded fragment as a body with fixed bond
+lengths, angles and rings, and searches only for its position, orientation and
+the twists about rotatable bonds, with the space-group copies generated. This
+is the direct-space method long used for powder data (DASH, FOX and others);
+the method is not new. On 60 entries (12 per space group, four random starts
+each, the start with the lowest R taken as the answer):
+
+| Cut | Solved, molecule known | Solved, free atoms (charge flipping or annealing) |
+|---|---|---|
+| 2.0 A | 29 of 60 (48 %) | 0 |
+| 2.5 A | 35 of 60 (58 %) | 0 |
+| 3.0 A | 27 of 60 (45 %) | not run |
+| 4.0 A | 2 of 58 (3 %) | not run |
+
+The unknowns drop from a median of 48 coordinates to 9. Whenever any start
+reached the true structure, it was also the start with the lowest R, so the
+answer could be picked without knowing it.
+
+What is new here is the check of the information budget with the unknowns
+counted this third way (reflections per rigid-body and twist parameter):
+
+| Reflections per unknown | Cases | A wrong structure fits at least as well as the true one |
+|---|---|---|
+| below 1.2 | 18 | 18 |
+| 1.2 to 1.6 | 19 | 8 |
+| 1.6 to 2.1 | 16 | 1 |
+| above 2.1 | 185 | 0 |
+
+The changeover is again near 1.6, and the fit of the best wrong structure
+follows the margin law (`results/molecule_search_summary.txt`). Failures above
+the threshold are failures of the search, and they grow with the number of
+unknowns: 95 % solved with 5 to 7 unknowns, 20 % with 11 to 14.
+
+Caveats: the fragment geometry, including ring shapes, was taken from the
+published structure, which is easier than starting from a drawn molecule.
+Hydrogen atoms and thermal motion are left out. Four starts is a light search.
 
 ## What did not work as a solver
 
