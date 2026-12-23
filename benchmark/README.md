@@ -285,7 +285,8 @@ reflections left out of the phasing. What is added here is the measurement.
 The same five-part test on the molecule-known search at 3.0 Å
 (`molecule_search_crossval.py`, `results/molecule_search_crossval_summary.txt`),
 where the search does reach the true structure: 900 search results, 130 right
-and 730 wrong, about 7 reflections held back per run.
+(at least 80 % of atoms within 0.5 Å), 730 wrong (under 50 %) and 40 in between,
+counted as neither, about 7 reflections held back per run.
 
 | Rule | Right results passing | Wrong results passing |
 |---|---|---|
