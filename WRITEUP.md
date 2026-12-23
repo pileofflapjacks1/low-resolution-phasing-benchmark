@@ -412,7 +412,7 @@ Points raised in the first review and not yet addressed:
 
 The computations, literature checks and drafting were carried out with Claude, an AI model made by Anthropic, at the author’s direction. The code is Python with NumPy; the benchmark also needs gemmi, and the built-shape test needs RDKit. Structures and measured intensities came from the Crystallography Open Database. The predictions for the blind test were saved to a file before the test was run.
 
-**Scripts and raw outputs** (at https://github.com/pileofflapjacks1/phase-problem-margin-law, where some files have shorter names)
+**Scripts and raw outputs** (at https://github.com/pileofflapjacks1/low-resolution-phasing-benchmark, where some files have shorter names)
 
 - Margin simulations: `ambiguity_margin.py`, `ambiguity_margin_hopping.py`, `ambiguity_margin_seeded.py`, `ambiguity_profile.py`, with matching result files
 - Mechanism: `ambiguity_theory.py`, `ambiguity_minima_stats.py`, `ambiguity_tail.py`, `ambiguity_theory_results.txt`
