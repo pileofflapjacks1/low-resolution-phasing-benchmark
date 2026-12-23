@@ -12,7 +12,7 @@ Three things set it apart from the test sets used so far:
    calculated from the answer.
 2. **An information budget for every case.** Each entry and cut carries
    `rho`, the number of unique reflections per unknown coordinate, and the
-   margin-law prediction of how well the best wrong structure can fit
+   margin-curve prediction of how well the best wrong structure can fit
    (`budget`). Below `rho` of about 1.6 the data are predicted not to single out
    one structure, so a method that still returns the right answer there is
    drawing on prior knowledge rather than on the measurement.
@@ -113,7 +113,7 @@ That gap is what the benchmark is for.
 ## Limits
 
 - **The budget has had one test with symmetry imposed; the changeover came lower than predicted.** The
-  margin law was first measured on structures treated without symmetry. Here
+  margin curve was first measured on structures treated without symmetry. Here
   `rho` counts unique reflections against the coordinates of the asymmetric
   unit. `symmetry_margin.py` checked this on 60 entries (12 per space group) at
   2.5, 2.0 and 1.7 A by searching, with the symmetry imposed, for wrong
@@ -128,7 +128,7 @@ That gap is what the benchmark is for.
   | 3.0 to 4.0 | 22 | 0 | 0.089 | 0.253 | 0.186 |
   | above 4.0 | 34 | 0 | 0.111 | 0.348 | 0.248 |
 
-  The changeover sits at rho 1.2 to 1.6, below the 1.6 to 2.1 the law
+  The changeover sits at rho 1.2 to 1.6, below the 1.6 to 2.1 the curve
   predicted: all 21 wins by a wrong structure are at 2.5 A. The search was
   light (three starts per case; it reached the true structure in 3 of 180
   cases), so these counts are lower bounds on how often a wrong structure can
@@ -184,7 +184,7 @@ parameters:
 The changeover lies between 1.6 and 2.1, higher than for free atoms with
 symmetry. It is probed almost only at 4.0 A (32 of the 34 ambiguous cases), so
 rho and resolution cannot be separated here. The best wrong structure found
-fits 12 to 19 % worse than the margin law allows
+fits 12 to 19 % worse than the margin curve allows
 (`results/molecule_search_summary.txt`). Failures above the changeover are
 failures of the search, and they grow with the number of unknowns: at 2.0 and
 2.5 A, 96 % solved with 5 to 7 unknowns, 72 % with 8 to 10, 9 % with 11 to 14.
