@@ -229,11 +229,11 @@ In a further 25 cases above ρ = 2.1 every start reached the true structure, so 
 
 | Resolution | Solved, built shapes, 8 starts | Solved, published shape, 4 starts |
 | --- | --- | --- |
-| 2.0 Å | 32 of 49 (65%) | 25 of 49 |
-| 2.5 Å | 33 of 49 (67%) | 33 of 49 (42 with 16 starts) |
-| 3.0 Å | 33 of 49 (67%) | 26 of 49 |
+| 2.0 Å | 34 of 49 (69%) | 33 of 49 |
+| 2.5 Å | 29 of 49 (59%) | 31 of 49 |
+| 3.0 Å | 33 of 49 (67%) | 27 of 49 |
 
-The table above is from before the scaling fix; its re-run is in progress and the figures will be replaced. On those figures the result does not depend on taking the shape from the answer. Solved structures fit slightly worse with built shapes (R higher by 0.02 in the median), and in none of the 141 cases did a wrong structure fit as well as the published one, though in one case at 2.5 Å a start that reached the right structure did not have the lowest R. The test was not run at 4.0 Å, where most of the ambiguity in the published-shape test lies. The comparison is not at equal effort, eight starts against four or sixteen, and the bonding and stereochemistry still come from the published structure.
+These figures are from the re-run after the scaling fix; the first version gave 32, 33 and 33 for built shapes. The result does not depend on taking the shape from the answer. Solved structures fit slightly worse with built shapes (R higher by 0.01 in the median), and in none of the 141 cases did a wrong structure fit as well as the published one, and whenever a start reached the right structure it had the lowest R. The test was not run at 4.0 Å, where most of the ambiguity in the published-shape test lies. The comparison is not at equal effort, eight starts against four, and the bonding and stereochemistry still come from the published structure.
 
 **Note on prior work for test 2.** A second literature check changed the picture of what is new.
 
@@ -284,7 +284,7 @@ Three attempts to solve structures by moving free atoms with symmetry imposed fa
 
 On 22 December 2026 the report and the code were reviewed by three AI reviewer agents (instances of Claude), one each for the numbers, the science and prior work, and the code. This is not peer review by crystallographers and does not replace it. Every table was found to regenerate from the raw output files. The review led to these changes.
 
-- **A scaling error in the two benchmark tests.** Measured amplitudes were not corrected for their fall-off with resolution when a case had fewer than 160 reflections, which covers most cases at 2.5 and 2.0 Å. The true structure then fitted worse than it should. Both tests were re-run. In the symmetry test the changeover moved from 1.6 to 2.1 down to 1.2 to 1.6. In the molecule test the numbers solved changed from 29, 35, 27 and 2 to 35, 34, 29 and 5 at 2.0, 2.5, 3.0 and 4.0 Å, and the ambiguity counts changed little. The earlier outputs are kept in the repository under `benchmark/results/before_scaling_fix/`. The five-structure check and the blind test use a different scaling routine and are not affected.
+- **A scaling error in the two benchmark tests.** Measured amplitudes were not corrected for their fall-off with resolution when a case had fewer than 160 reflections, which covers most cases at 2.5 and 2.0 Å. The true structure then fitted worse than it should. Both tests were re-run. In the symmetry test the changeover moved from 1.6 to 2.1 down to 1.2 to 1.6. In the molecule test the numbers solved changed from 29, 35, 27 and 2 to 35, 34, 29 and 5 at 2.0, 2.5, 3.0 and 4.0 Å, and the ambiguity counts changed little. With built shapes the numbers solved changed from 32, 33 and 33 to 34, 29 and 33 at 2.0, 2.5 and 3.0 Å. The earlier outputs are kept in the repository under `benchmark/results/before_scaling_fix/`. The five-structure check and the blind test use a different scaling routine and are not affected.
 - **A wrong figure in the summary.** The statement that symmetry moves the limit “from about 2 Å to about 2.5 Å” did not follow from the numbers and has been replaced.
 - **Claims withdrawn or weakened.** That the same threshold appeared under three ways of counting. That ambiguity ends far below the level the 2018 paper requires. The agreement with the 2018 score is now described as following by construction. The exponential number of wrong minima is now labelled an assumption. Margins and thresholds are stated throughout as limited by the search.
 - **Figures corrected.** The range of the gap in the blind test, the size dependence in the simulations, the spread of the real-data values around the law, and the number of cases above ρ = 2.1 in the molecule test (162, not 185).

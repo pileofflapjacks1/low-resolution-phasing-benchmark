@@ -203,15 +203,16 @@ as the answer (`results/molecule_search_ideal_raw.txt`):
 
 | Cut | Solved, built shapes, 8 starts | Solved, published shape, 4 starts |
 |---|---|---|
-| 2.0 A | 32 of 49 (65 %) | 25 of 49 |
-| 2.5 A | 33 of 49 (67 %) | 33 of 49 (42 with 16 starts) |
-| 3.0 A | 33 of 49 (67 %) | 26 of 49 |
+| 2.0 A | 34 of 49 (69 %) | 33 of 49 |
+| 2.5 A | 29 of 49 (59 %) | 31 of 49 |
+| 3.0 A | 33 of 49 (67 %) | 27 of 49 |
 
 So the result does not depend on borrowing the shape from the answer. The fit
-of a solved structure is slightly worse with built shapes (R higher by 0.02 in
-the median), and in no case did a wrong structure fit as well as the published
-one. The comparison is not at equal effort: eight starts against four or
-sixteen.
+of a solved structure is slightly worse with built shapes (R higher by 0.01 in
+the median), and in none of the 141 cases did a wrong structure fit as well as
+the published one. The comparison is not at equal effort: eight starts against
+four. Not run at 4.0 A. (Figures after the scaling correction; before it:
+32, 33, 33.)
 
 More effort helps, and a cleverer search did not: the 25 entries unsolved at
 2.5 A were re-run with `molecule_search_strong.py` at three times the effort.
