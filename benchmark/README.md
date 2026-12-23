@@ -240,6 +240,26 @@ structure. Whether that adds to the 2018 rule for a known molecule is for
 someone who knows that work to judge. Both papers were first read as summaries (the 2018 paper has since been read in full), and
 the search was not a systematic review.
 
+Re-run after the second review (`molecule_search_checked.py`,
+`results/molecule_search_checked_summary.txt`): all 60 entries at 4.0 Å with 10
+starts (and two low-data cases at 3.0 Å), with moves that make molecules
+overlap (atoms of different molecules under 2.2 Å) rejected, and the shell just
+beyond the cut (0.8 x cut to cut) held back and never fitted.
+
+| rho (molecule) | Cases | Wrong structure fits as well as the truth | ...and also on held-back data |
+|---|---|---|---|
+| below 1.2 | 16 | 16 | 0 |
+| 1.2 to 1.6 | 20 | 9 | 0 |
+| 1.6 to 2.1 | 15 | 0 | 0 |
+| above 2.1 | 9 | 0 | 0 |
+
+With overlaps excluded the ambiguous cases fall from 34 to 25 and none is left
+above rho 1.6. On the held-back shell the refined published structure has a
+median R of about 0.11 and the best wrong structures 0.5 to 0.7, so the ties on
+the fitted data are over-fitting of about a dozen reflections. The held-back
+shell is extra data, so this does not show that 4 Å data alone would suffice.
+Solved at 4.0 Å with 10 starts: 13 of 58. Hydrogens are still not modelled.
+
 Comparison with that rule (`ellg_compare.py`, `results/ellg_compare.txt`). The
 expected log-likelihood gain was computed for the 238 cases above under stated
 assumptions (complete, accurate model: 97 % of the scattering, 0.2 A error, no
