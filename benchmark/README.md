@@ -367,11 +367,7 @@ faults, not yet fixed:
 - FIXED: `molecule_search_checked.py` used to count the bond between the two
   halves of a molecule on a symmetry element as an overlap (6 of 60 entries).
   Those pairs are now exempt and the six entries were re-run for both
-  molecule runs; counts moved by at most three (the tables above for the 3.0 Å
-  cross-validation show the figures before the fix; current figures are in
-  `results/molecule_search_crossval_summary.txt`: 131 right, 728 wrong, 41 in
-  between; fitted R below 0.10 passes 102 and 40; held-back R below 0.25 passes
-  115 and 21; lowest fitted R right in 85 of 88 runs, lowest held-back R in 86).
+  molecule runs; counts moved by at most three, and the tables above show the figures after the fix.
   Earlier outputs are in `results/before_overlap_fix/`.
 - The published structure's held-back R is flattering: after the search's own
   cold annealing schedule it rose from about 0.1 to 0.3-0.4 in three entries.
