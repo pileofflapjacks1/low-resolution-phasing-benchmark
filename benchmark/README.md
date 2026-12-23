@@ -277,9 +277,10 @@ fit alone cannot pick the structure, cross-validation on the same data did in
 all 60. Cautions: the wrong structures are end points of a search that
 minimised the fit, not structures built to pass cross-validation; the
 published structure was refined from its known positions because no search
-here reaches it; the idea is not new: Brünger (1993, Acta Cryst. D49, 24-36, read as a
-summary) noted for equal-atom models that incorrect arrangements with R close
-to the correct one have higher free R, and SHELXD ranks trial solutions on
+here reaches it; the idea is not new: Brünger (1993, Acta Cryst. D49, 24-36, read in
+full) showed for one protein at 1.8 Å that incorrect arrangements of equal
+atoms fit as well as the correct one but have higher free R, and proposed free
+R as a score for ab initio searches, and SHELXD ranks trial solutions on
 reflections left out of the phasing. What is added here is the measurement.
 
 The same five-part test on the molecule-known search at 3.0 Å
