@@ -39,12 +39,12 @@ completeness, and each with a published model that reproduces the data
 
 | Cut | Median reflections | Median rho, symmetry used | Median rho, symmetry ignored | Entries with rho below 1.6 |
 |---|---|---|---|---|
-| 2.5 Å | 72 | 1.25 | 0.71 | 435 |
+| 2.5 Å | 72 | 1.25 | 0.72 | 435 |
 | 2.0 Å | 140 | 2.52 | 1.42 | 21 |
-| 1.7 Å | 224 | 4.17 | 2.34 | 0 |
-| 1.5 Å | 324 | 6.15 | 3.46 | 0 |
-| 1.2 Å | 628 | 12.07 | 6.78 | 0 |
-| 0.84 Å | 1776 | 35.28 | 19.91 | 0 |
+| 1.7 Å | 224 | 4.17 | 2.35 | 0 |
+| 1.5 Å | 324 | 6.15 | 3.47 | 0 |
+| 1.2 Å | 628 | 12.07 | 6.83 | 0 |
+| 0.84 Å | 1776 | 35.28 | 20.02 | 0 |
 
 Files:
 
@@ -106,7 +106,7 @@ Charge flipping followed by peak picking, three starts per case
 | 2.5 Å | 0 | 0 |
 
 So the pipeline works where it should, and everything below 1.2 Å is open. At
-2.0 Å all but 21 entries have `rho` above 1.6, which the budget reads as
+2.0 Å all but 21 entries have `rho` of 1.6 or more, which the budget reads as
 "determined by the data in principle", and the baseline solves none of them.
 That gap is what the benchmark is for.
 
@@ -237,7 +237,7 @@ fundamental, without a ratio; Shankland, J. Res. NIST 109, 143 (2004), gives
 reflections per unknown that needs no model, a changeover also for free
 atoms with symmetry, and a simulated curve for the fit of the best wrong
 structure. Whether that adds to the 2018 rule for a known molecule is for
-someone who knows that work to judge. Both papers were read as summaries, and
+someone who knows that work to judge. Both papers were first read as summaries (the 2018 paper has since been read in full), and
 the search was not a systematic review.
 
 Comparison with that rule (`ellg_compare.py`, `results/ellg_compare.txt`). The
@@ -268,5 +268,6 @@ atoms with the symmetry imposed: ten times longer annealing, replica exchange,
 and coarse-to-fine fitting. On a nine-atom P2₁/c structure (COD 2212621) none
 found the true structure at 2.0, 1.7 or 1.5 Å, although its fit is clearly the
 best there at 1.7 Å (R 0.20 against 0.275 for the best structure found). At
-2.0 Å the best wrong structure found came close to it (0.144 against 0.121). The answer is singled out by the data, but a random walk over atom
+2.0 Å the best wrong structure found came close to it (0.144 against 0.121).
+These figures predate the scaling fix. The data appear to favour the answer, but a random walk over atom
 positions does not reach it. Raw output is in `experiments/results_2212621.txt`.

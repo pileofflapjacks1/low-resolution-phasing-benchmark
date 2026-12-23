@@ -8,12 +8,12 @@ space group | entries | atoms to find (median, range) | atoms in cell (median)
   P 1 21/n 1   |   40 |  13 (9-33) |  52
   P 1 21/a 1   |    2 |  17 (11-23) |  68
 cut | median reflections | median rho (symmetry used) | median rho (symmetry ignored) | median budget | entries with rho < 1.6
-   2.5 A |    72 |  1.25 |  0.71 | 0.031 | 435
+   2.5 A |    72 |  1.25 |  0.72 | 0.031 | 435
    2.0 A |   140 |  2.52 |  1.42 | 0.131 | 21
-   1.7 A |   224 |  4.17 |  2.34 | 0.230 | 0
-   1.5 A |   324 |  6.15 |  3.46 | 0.302 | 0
-   1.2 A |   628 | 12.07 |  6.78 | 0.402 | 0
-   0.8 A |  1776 | 35.28 | 19.91 | 0.488 | 0
+   1.7 A |   224 |  4.17 |  2.35 | 0.230 | 0
+   1.5 A |   324 |  6.15 |  3.47 | 0.302 | 0
+   1.2 A |   628 | 12.07 |  6.83 | 0.402 | 0
+   0.8 A |  1776 | 35.28 | 20.02 | 0.488 | 0
 
 RESULTS on the real data: results/charge_flipping.txt
 by resolution cut:   cut | entries | solved | median fraction of atoms found
