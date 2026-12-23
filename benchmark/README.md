@@ -282,6 +282,26 @@ summary) noted for equal-atom models that incorrect arrangements with R close
 to the correct one have higher free R, and SHELXD ranks trial solutions on
 reflections left out of the phasing. What is added here is the measurement.
 
+The same five-part test on the molecule-known search at 3.0 Å
+(`molecule_search_crossval.py`, `results/molecule_search_crossval_summary.txt`),
+where the search does reach the true structure: 900 search results, 130 right
+and 730 wrong, about 7 reflections held back per run.
+
+| Rule | Right results passing | Wrong results passing |
+|---|---|---|
+| Fitted R below 0.10 | 101 of 130 | 37 of 730 |
+| Fitted R below 0.15 | 128 of 130 | 137 of 730 |
+| Held-back R below 0.25 | 114 of 130 | 18 of 730 |
+| Held-back R below 0.30 | 121 of 130 | 36 of 730 |
+
+Here there are about three reflections per unknown and the fit already tells
+right from wrong well (area under the curve 0.954); the held-back R is a little
+better (0.965) and gives a cleaner absolute threshold. Within a run, the lowest
+fitted R picked a right result in 84 of 87 runs that had one, the lowest
+held-back R in 85. So cross-validation helps most where over-fitting is
+strongest, near one reflection per unknown, and little where the fit is
+already decisive.
+
 Re-run after the second review (`molecule_search_checked.py`,
 `results/molecule_search_checked_summary.txt`): all 60 entries at 4.0 Å with 10
 starts (and two low-data cases at 3.0 Å), with moves that make molecules

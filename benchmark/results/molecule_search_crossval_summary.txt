@@ -1,0 +1,16 @@
+60 structures, 300 folds, 900 search results: 130 right, 730 wrong; median reflections held back 7.0
+free R, refined published structure: median 0.101, 10th to 90th percentile 0.059 to 0.166
+free R, right search results:        median 0.129, 10th to 90th percentile 0.078 to 0.269
+free R, wrong search results:        median 0.654, 10th to 90th percentile 0.388 to 0.883
+fitted R, right search results:      median 0.079, 10th to 90th percentile 0.054 to 0.111
+fitted R, wrong search results:      median 0.239, 10th to 90th percentile 0.122 to 0.383
+free R below 0.25: 114 of 130 right, 18 of 730 wrong
+free R below 0.30: 121 of 130 right, 36 of 730 wrong
+free R below 0.35: 125 of 130 right, 54 of 730 wrong
+free R below 0.40: 128 of 130 right, 78 of 730 wrong
+fitted R below 0.10: 101 of 130 right, 37 of 730 wrong
+fitted R below 0.15: 128 of 130 right, 137 of 730 wrong
+fitted R below 0.20: 129 of 130 right, 256 of 730 wrong
+folds where some start is right: 87 ; lowest fitted R is right in 84 ; lowest free R is right in 85
+folds where no start is right: 213 ; wrong fits as well as truth on fitted data in 11 ; on held-back data in 1
+area under the curve, right versus wrong: fitted R 0.954, free R 0.965
