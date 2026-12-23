@@ -351,15 +351,28 @@ Third agent review (23 December 2026) of the held-back runs: no leak of
 held-back reflections into the fitting was found, and shuffling the measured
 amplitudes removed the published structure's advantage, as it should. Known
 faults, not yet fixed:
-- `experiments/cv_steered_search.py` re-anneals the kept candidates each
-  generation at a temperature that destroys even the exact published structure
-  (19 to 44 % of atoms right afterwards in 12 of 12 trials), and its two arms
-  use different seeds and unequal effort. Its failure does NOT test whether a
-  held-back score can guide a search.
-- `molecule_search_checked.py` counts the bond between the two halves of a
-  molecule that sits on a symmetry element as an overlap (6 of the 60 entries),
-  which makes the true packing unreachable for those entries in the runs that
-  use the check. This affects numbers solved, not the held-back comparison.
+- FIXED: `experiments/cv_steered_search.py` used to re-anneal the kept
+  candidates at a temperature that destroyed even the published structure. Kept
+  candidates are now refined at zero temperature only, both modes share a seed,
+  and the reported score comes from a fifth used neither for fitting nor for
+  ranking. Re-run (`experiments/results_cv_steered_search.txt`): none of the 9
+  smallest structures solved in either mode; best member ever seen 42 % of
+  atoms right. With the published structure seeded into the population
+  (`--seed-truth`, `experiments/results_cv_steered_search_truth_seeded.txt`),
+  ranking by held-back R kept it on top through every generation in 3 of 3
+  entries and ranking by fitted R dropped it after one. The held-back mode ends
+  with WRONG structures (15 to 31 % of atoms right) whose R on the reporting
+  fifth is 0.09 to 0.33, as low as the published structure's: selecting on
+  held-back data over many rounds over-fits it.
+- FIXED: `molecule_search_checked.py` used to count the bond between the two
+  halves of a molecule on a symmetry element as an overlap (6 of 60 entries).
+  Those pairs are now exempt and the six entries were re-run for both
+  molecule runs; counts moved by at most three (the tables above for the 3.0 Å
+  cross-validation show the figures before the fix; current figures are in
+  `results/molecule_search_crossval_summary.txt`: 131 right, 728 wrong, 41 in
+  between; fitted R below 0.10 passes 102 and 40; held-back R below 0.25 passes
+  115 and 21; lowest fitted R right in 85 of 88 runs, lowest held-back R in 86).
+  Earlier outputs are in `results/before_overlap_fix/`.
 - The published structure's held-back R is flattering: after the search's own
   cold annealing schedule it rose from about 0.1 to 0.3-0.4 in three entries.
 - Wrong structures that fit ALL the data were never themselves cross-validated;
@@ -369,19 +382,12 @@ faults, not yet fixed:
   starts) and two at 3.0 Å (6 starts); "13 of 58 solved" compares with 6, not
   5, under the same definition (any start right).
 
-A search steered by held-back data (`experiments/cv_steered_search.py`,
-`experiments/results_cv_steered_search.txt`) did not work. A population of 16
-free-atom structures was evolved for 10 generations at 2.5 Å, keeping in each
-generation the four with the lowest R on a freshly held-back fifth of the data,
-with a control that kept the four with the lowest fitted R. On the 9 smallest
-structures (8 to 12 atoms) neither reached the true structure: the best member
-of any population had 33 to 56 % of its atoms right, and the final answers 17
-to 40 %. The reason is in `experiments/results_cv_gradient.txt` (20 structures):
-the held-back R is 0.13 for the published structure, 0.47 when 85 % of its
-atoms are kept and the rest randomised, and 0.60 to 0.68 from 70 % down to
-none. It recognises a nearly right structure but gives no slope towards one,
-and on about a dozen held-back reflections it is too noisy to rank poor
-candidates.
+The first steered-search run and its conclusion ("gives no slope") are
+superseded by the repaired run described in the review note above. The
+partly-right check stands (`experiments/results_cv_gradient.txt`, 20
+structures): held-back R is 0.13 for the published structure, 0.47 when 85 % of
+its atoms are kept and the rest randomised, and 0.60 to 0.68 from 70 % down to
+none.
 
 `experiments/` holds three attempts to solve entries by moving independent
 atoms with the symmetry imposed: ten times longer annealing, replica exchange,

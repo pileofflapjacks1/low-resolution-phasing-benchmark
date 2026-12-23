@@ -1,6 +1,8 @@
-# How much data does a crystal structure need?
+# Do the data pick the structure at low resolution?
 
-A measured margin curve and a benchmark for solving crystal structures from diffraction intensities alone.
+A cross-validation test, a margin curve from simulations and a benchmark, for solving crystal structures from diffraction intensities alone. (First titled "How much data does a crystal structure need?"; the repository name is from that version. See WRITEUP.md for what changed and why.)
+
+The computations, literature checks and drafting were done by Claude, an AI model, at the author's direction. All review so far was by AI agents, in three rounds. No crystallographer has checked it.
 
 X-ray diffraction records intensities and loses phases. This repository asks how many measured reflections
 per unknown atomic coordinate (written rho) are needed before the data single out the right structure. It

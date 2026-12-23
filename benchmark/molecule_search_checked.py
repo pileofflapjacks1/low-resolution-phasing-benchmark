@@ -48,6 +48,13 @@ class Checked(Search):
         self.intra = np.zeros((self.n, nop, self.n), bool)
         self.intra[:, 0, :] = same
         self.G = m.G
+        # A molecule that sits on a symmetry element is bonded to its own copy.  Pairs
+        # that are bonded, or share a bonded neighbour, across the element in the
+        # published structure (closer than 2.6 A there) are not overlaps.
+        self.exempt = np.zeros_like(self.intra)
+        placed = self.coords([(f.centre @ self.inv.T, np.eye(3), np.zeros(len(f.tors))) for f in self.frags])
+        d2, intra = self._pairs(placed)
+        self.exempt = (d2 < 2.6 ** 2) & ~intra
 
     def free_R(self, frac):
         if len(self.fA) < 3:
@@ -58,6 +65,10 @@ class Checked(Search):
 
     def overlaps(self, frac):
         """Number of intermolecular atom pairs closer than CONTACT (nearest lattice image)."""
+        d2, intra = self._pairs(frac)
+        return int(((d2 < CONTACT ** 2) & ~intra & ~self.exempt).sum())
+
+    def _pairs(self, frac):
         m = self.m
         cop = np.array([frac @ r.T + t for r, t in zip(m.rot, m.tran)])       # op, atom, 3 (not wrapped)
         d = cop[None, :, :, :] - frac[:, None, None, :]                       # a, op, b, 3
@@ -65,7 +76,7 @@ class Checked(Search):
         d2 = np.einsum("aobi,ij,aobj->aob", dw, self.G, dw)
         # same molecule only when the unwrapped vector is the nearest image
         intra = self.intra & (np.abs(d - dw).max(-1) < 1e-6)
-        return int(((d2 < CONTACT ** 2) & ~intra).sum())
+        return d2, intra
 
     def random_state(self, rng):
         best = None
