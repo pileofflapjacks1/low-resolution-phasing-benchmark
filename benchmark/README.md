@@ -285,22 +285,22 @@ reflections left out of the phasing. What is added here is the measurement.
 
 The same five-part test on the molecule-known search at 3.0 Å
 (`molecule_search_crossval.py`, `results/molecule_search_crossval_summary.txt`),
-where the search does reach the true structure: 900 search results, 130 right
-(at least 80 % of atoms within 0.5 Å), 730 wrong (under 50 %) and 40 in between,
+where the search does reach the true structure: 900 search results, 131 right
+(at least 80 % of atoms within 0.5 Å), 728 wrong (under 50 %) and 41 in between,
 counted as neither, about 7 reflections held back per run.
 
 | Rule | Right results passing | Wrong results passing |
 |---|---|---|
-| Fitted R below 0.10 | 101 of 130 | 37 of 730 |
-| Fitted R below 0.15 | 128 of 130 | 137 of 730 |
-| Held-back R below 0.25 | 114 of 130 | 18 of 730 |
-| Held-back R below 0.30 | 121 of 130 | 36 of 730 |
+| Fitted R below 0.10 | 102 of 131 | 40 of 728 |
+| Fitted R below 0.15 | 129 of 131 | 130 of 728 |
+| Held-back R below 0.25 | 115 of 131 | 21 of 728 |
+| Held-back R below 0.30 | 122 of 131 | 38 of 728 |
 
 Here there are about three reflections per unknown and the fit already tells
-right from wrong well (area under the curve 0.954); the held-back R is a little
-better (0.965) and gives a cleaner absolute threshold. Within a run, the lowest
-fitted R picked a right result in 84 of 87 runs that had one, the lowest
-held-back R in 85. So cross-validation helps most where over-fitting is
+right from wrong well (area under the curve 0.953); the held-back R is a little
+better (0.963), a difference this test cannot tell from noise. Within a run, the lowest
+fitted R picked a right result in 85 of 88 runs that had one, the lowest
+held-back R in 86. So cross-validation helps most where over-fitting is
 strongest, near one reflection per unknown, and little where the fit is
 already decisive.
 

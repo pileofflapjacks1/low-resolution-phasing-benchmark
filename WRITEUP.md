@@ -4,7 +4,7 @@ Dec 21, 2026
 
 ## Summary
 
-How this was made: the computations, literature checks and drafting were done by Claude, an AI model, at the author’s direction. All review so far was by AI agents, in three rounds. No crystallographer has checked it. X-ray diffraction records the intensity of each reflection from a crystal but loses its phase. For small molecules at high resolution the atomic structure can still be recovered from intensities alone. As resolution drops this stops working. This study asks a simple question about that boundary: **how many measured reflections per unknown atomic coordinate does it take before the data single out the right structure?**
+This version is of 23 December 2026; the first was of 21 December. How this was made: the computations, literature checks and drafting were done by Claude, an AI model, at the author’s direction. All review so far was by AI agents, in three rounds. No crystallographer has checked it. X-ray diffraction records the intensity of each reflection from a crystal but loses its phase. For small molecules at high resolution the atomic structure can still be recovered from intensities alone. As resolution drops this stops working. This study asks a simple question about that boundary: **how many measured reflections per unknown atomic coordinate does it take before the data single out the right structure?**
 
 The approach is to measure, for a given amount of data, how well the best *wrong* structure can fit. That misfit is the safety margin protecting the right answer. If the margin is smaller than the experimental and model error, the data cannot tell right from wrong.
 
@@ -16,7 +16,7 @@ The approach is to measure, for a given amount of data, how well the best *wrong
 - **Cautions.** The wrong structures came from searches that minimised the fit, not from attempts to pass cross-validation. The true structure was refined from its published positions, because no free-atom search here reaches it, so this is a test of a selection rule and not a solver. An attempt to make it a solver did not succeed. A population search at 2.5 Å that kept the candidates scoring best on held-back data solved none of the 9 smallest structures, and came no closer than a control that kept the best-fitting ones (the best candidate ever seen had at most 42% of its atoms right in either). The first version of this search was faulty and was repaired after the third review; this is the repaired run. Two things it showed are worth more than the failure. When the true structure was placed in the starting population, ranking by held-back score kept it on top through every generation in 3 of 3 structures, while ranking by fit discarded it after one. And the search ranked by held-back score ended with wrong structures (15% to 31% of atoms right) whose R on a further held-back fifth was 0.09 to 0.33, as low as the true structure’s. So a search that selects on held-back data over many rounds does produce wrong structures that pass the test, and the complete separation reported above holds only for candidates that were not selected that way. The held-back score recognises a nearly right structure (0.13 for the true one, 0.47 with 85% of its atoms in place) but is nearly flat below that (0.60 to 0.68 from 70% in place down to none, on 20 structures), which suggests it gives a search little to climb. The true structure’s own score is also flattering: after the same annealing schedule the search uses, it rose to 0.3 to 0.4 in the three structures checked. Hydrogen atoms are not modelled, there are no confidence intervals, and the review was by AI agents, not crystallographers.
 - **What this does to the earlier findings below.** The margin curve stands as a description of simulations. The thresholds drawn from it, and the word ambiguity for what happens below them, do not: the tests on measured data did not agree on a threshold, and the wrong structures found by search at low ρ are over-fits that fail on held-back data. Whether a wrong structure exists that fits all the data and would also pass was not tested.
 
-The findings in the order they were made:
+The earlier findings, in the order they were made. They are kept as a record and should be read with the points above in mind: where they say a structure is not determined, or that a case is ambiguous, they mean that a search found a wrong structure fitting as well as the true one.
 
 - **A margin curve.** For structures that are wrong in most of their atoms, the best achievable fit depends on the number of reflections per coordinate, written ρ, and hardly at all on the size of the structure. Between ρ = 1.5 and 4 it follows roughly 0.54 × exp(−3.57 / ρ). This comes from simulations of 8 to 20 atoms.
 - **A mechanism.** The average misfit of wrong structures depends only on ρ, their spread shrinks as the data grow, and their number is assumed to grow exponentially with size, which was not measured. If that holds, these effects cancel, which would explain why size drops out.
@@ -45,7 +45,7 @@ A counting argument says the problem needs ρ of at least 1. In practice the req
 
 ## Prior work and what it leaves open
 
-The question of how many structures share the same intensities goes back to Patterson, who named such structures homometric. Four papers bear directly on this study. All four were read in full.
+The question of how many structures share the same intensities goes back to Patterson, who named such structures homometric. Four papers bear directly on the question this study began with. The work closest to its main result, by Brünger, is described in the section on cross-validation. All four were read in full.
 
 | Paper | What it establishes | What it leaves open |
 | --- | --- | --- |
@@ -163,7 +163,7 @@ Two disclosures. Solver output for three of the 55 structures was seen before th
 
 ## A benchmark, and two further tests of the curve
 
-This section was added on 22 December 2026, after the blind test. It reports a benchmark built from 468 structures, one of which (COD 2201391) was also in the blind test, and two tests of the curve made on it. Everything here was run after the curve was stated, but none of it was pre-registered.
+This section was added on 22 December 2026, after the blind test. Throughout it, “ambiguous” means only that a search found a wrong structure that fits the fitted data as well as the true one; the later section on cross-validation shows such structures fail on held-back data. It reports a benchmark built from 468 structures, one of which (COD 2201391) was also in the blind test, and two tests of the curve made on it. Everything here was run after the curve was stated, but none of it was pre-registered.
 
 ### The benchmark
 
@@ -258,6 +258,80 @@ So for a known molecule, reflections per unknown is the 2018 score in other unit
 
 Three attempts to solve structures by moving free atoms with symmetry imposed failed on a nine-atom test structure at 2.0, 1.7 and 1.5 Å: annealing ten times longer, replica exchange, and fitting coarse data first. At 1.7 Å the true structure fits clearly best (R = 0.20 against 0.275 for the best structure found), so the data appear to favour the right answer, but a random walk over free atoms does not reach it. These figures were obtained before the scaling fix, and the value for the true structure was not saved to a results file.
 
+## Cross-validation: do the data recognise the true structure?
+
+This section was added on 23 December 2026. It reports the runs that came out of the second review, and it is now the main result of the report. In the sections above, a case is called “ambiguous” when a search found a wrong structure that fits the data as well as the true one. The runs here show that such wrong structures are over-fits: they fail on data they were not fitted to.
+
+**The idea and whose it is.** Fit a model to part of the data and judge it on the rest. This is the free R factor of Brünger (1992). In his 1993 paper (Acta Cryst. D49, 24–36, read in full) he did the following for one protein, penicillopepsin, with data from 6 to 1.8 Å. He replaced the model by unrestrained equal atoms placed at the known atomic positions, heated them by simulated annealing to temperatures up to 3000 K, and refined. The ordinary R stayed about constant while the phase error grew, so there are many false minima with R as low as the correct one. The free R, on a single held-back tenth of the data, was lowest for the correct arrangement and followed the phase error. He concluded that free R is a much better measure than R for telling correct from incorrect arrangements of the atoms, proposed it as a score for ab initio searches with such models, and noted that the computing of the time ruled out scoring all arrangements by brute force for a protein. His 1992 paper, not read here, had already refined a random arrangement of equal atoms to a low R. So the observation and the proposed use are both his. What is added here is a measurement in another setting: 60 small-molecule structures with measured data, 2.5 Å, about one reflection per unknown, symmetry imposed, and all five parts of the data held back in turn. His “correct” arrangement is defined as here, by refining from the known positions, so both studies give the true structure that advantage.
+
+A short search of the roughly 520 papers that cite his, by words in their titles and abstracts, found no test of his proposal for structures solved from scratch at low resolution. It found related work that uses other measures to recognise a correct solution among many trials (for example the figure of merit of Burla and co-workers, 2017) and ab initio work with loose atoms (Scheres and Gros, 2001 to 2004), none of which was read. Programs for locating heavy atoms have long ranked trial solutions on reflections left out of the phasing (the correlation on weak reflections in SHELXD, stated from memory), and a complete five-fold cross-validation for small molecules was described by Luebben and Gruene (2015). The search covers only papers whose abstracts are indexed, so a test may exist that it missed.
+
+### Run 1: free atoms at 2.5 Å, data split in five
+
+The 60 structures of Test 1, with symmetry imposed. The reflections inside the 2.5 Å cut were split at random into five parts. Each part in turn was held back while the search (3 random starts) and the refinement of the published structure used the other four. Nothing beyond 2.5 Å was used. ρ is 0.5 to 1.6 on the full data and 0.4 to 1.3 on the four-fifths fitted. About 12 reflections were held back each time.
+
+|  | Refined published structure | Wrong search results |
+| --- | --- | --- |
+| Fits the fitted four-fifths at least as well as the other |  | 237 of 300 runs |
+| Does as well as the published structure on the held-back fifth |  | 1 of 900 results |
+| Held-back R averaged over the five parts, median | 0.13 | 0.69 (best-fitting result of each part) |
+| Range over the 60 structures | 0.06 to 0.29 | 0.48 to 0.80 |
+| Without a centre of symmetry (24), median | 0.11 | 0.62 |
+| With a centre of symmetry (36), median | 0.14 | 0.72 |
+
+The two ranges do not overlap. The figure for wrong results averages five different structures, one from each part, so it describes what the search produces and not one candidate.
+
+### Run 2: the shell beyond the cut held back
+
+Two earlier runs held back the reflections just beyond the cut (down to 0.8 times the cut) in place of a part of the data inside it.
+
+| Test | Cases where a wrong structure fits as well as the true one | Of those, also on the held-back shell | Held-back R, true structure | Held-back R, wrong |
+| --- | --- | --- | --- | --- |
+| Free atoms, 2.5 Å, 10 starts | 25 of 60 | 0 | 0.18 (median) | none below 0.38 |
+| Molecule known, 4.0 Å, 10 starts, overlaps excluded | 25 of 60 | 0 | 0.11 (median) | 0.63 (median of best-fitting; 0.43 to 0.89) |
+
+The held-back shell is extra data, so this run does not show that the data inside the cut would have been enough. Run 1 was made to answer that.
+
+### Run 3: the molecule-known search at 3.0 Å, data split in five
+
+Here the search does reach the true structure, and ρ is about 3, so right and wrong search results can be compared directly. Of 900 results, 131 were right (at least 80% of atoms within 0.5 Å), 728 wrong (under 50%) and 41 in between, counted as neither. About 7 reflections were held back each time.
+
+| Rule | Right results passing | Wrong results passing |
+| --- | --- | --- |
+| Fitted R below 0.10 | 102 of 131 | 40 of 728 |
+| Fitted R below 0.15 | 129 of 131 | 130 of 728 |
+| Held-back R below 0.25 | 115 of 131 | 21 of 728 |
+| Held-back R below 0.30 | 122 of 131 | 38 of 728 |
+
+Within a run, the lowest fitted R picked a right result in 85 of the 88 runs that had one, and the lowest held-back R in 86. So where the fit already tells right from wrong, the held-back score adds no gain that this test can detect. Most wrong results that passed a held-back threshold came from parts with 6 or fewer held-back reflections.
+
+### Run 4: a search steered by the held-back score
+
+A population of 16 free-atom structures was evolved for 10 generations at 2.5 Å on the 9 smallest structures (8 to 12 atoms). In each generation the data were split afresh into three fifths for fitting, one fifth for ranking and one fifth for reporting. The four best-ranked candidates were kept, refined at zero temperature, and each gave three children with 30% of the atoms moved to random positions. One version ranked by R on the ranking fifth, a control ranked by the fitted R, and both started from the same population.
+
+|  | Ranked by held-back R | Ranked by fitted R |
+| --- | --- | --- |
+| Structures solved, of 9 | 0 | 0 |
+| Most atoms right in any candidate ever seen | 42% | 42% |
+| Atoms right in the final answer | 15% to 31% | 17% to 21% |
+| R of the final answer on the reporting fifth | 0.09 to 0.33 | 0.49 to 0.97 |
+| True structure placed in the starting population (3 structures) | stayed on top in every generation, 3 of 3 | discarded after one generation, 3 of 3 |
+
+Three things follow. The held-back score keeps a right answer once the population has it, and the fit does not. Neither version finds the answer from random starts. And the version ranked by held-back R ends with wrong structures whose R on a further held-back fifth is as low as the true structure’s: selecting on held-back data over many rounds over-fits that data too, because every reflection is used for ranking in some generation. So the clean separation of Run 1 holds for candidates that were not selected this way, and does not carry over to a search that is.
+
+A check on why the search gets no help (20 structures): with the published structure refined on four-fifths, the held-back R is 0.13. With 85% of its atoms kept and the rest moved to random positions it is 0.47, and from 70% kept down to none it is 0.60 to 0.68. The score separates a nearly right structure from the rest but barely distinguishes a half-right one from a random one.
+
+### What this shows and what it does not
+
+- It shows that the wrong structures these searches find at about one reflection per unknown are over-fits, and that the same data, used as a held-back test, recognise the refined true structure among them.
+- It does not show that the data lead to the true structure. No free-atom search here finds it.
+- The true structure is refined gently from positions that came from the full data. Given the search’s own annealing, in three structures checked, its held-back R rose from about 0.1 to 0.3 to 0.4.
+- Wrong structures that fit all the data in the cut were never themselves put to the test. The wrong results in Run 1 are new searches on each four-fifths.
+- A fifth of the cases in Run 1 have fewer reflections than unknowns. There no score computed from the data can single out one structure, and what the test shows is only that the published one is consistent with data it was not fitted to.
+- Hydrogen atoms are not modelled, there are no confidence intervals, and results from the same structure are not independent.
+
+Files, in `benchmark/` of the repository: `symmetry_margin_crossval.py`, `symmetry_margin_checked.py`, `molecule_search_checked.py`, `molecule_search_crossval.py`, with summaries under `results/`; `experiments/cv_steered_search.py` and `experiments/cv_gradient.py` with their outputs.
+
 ## What failed, and limits
 
 **The rule is a floor, not a guarantee.** Success rises steadily with ρ and is essentially absent below 1.6. But above the threshold the solver still fails in more than half the cases on these 22 to 38 atom structures. There the solver is the limit, not the information in the data.
@@ -312,7 +386,7 @@ The second review also found weaknesses that need new runs and are not fixed. Th
 - **Finding no wrong structure shows little** when the same search finds the true structure in 3 of 180 cases. The counts of “none above” a threshold are weaker evidence than the counts below it.
 - **Smaller points.** About one in seven of the bonds counted as free rotations is an amide or conjugated bond, so molecular unknowns are overcounted by about half a parameter per structure. The scale factor and thermal factor are not counted as unknowns. The simulated curve is for structures without a centre of symmetry, and is compared here with centrosymmetric ones.
 
-What can be said after both reviews: wrong structures that fit the data they were fitted to as well as the true one were demonstrated for ρ near or below 1 to 1.5, at 2.5 to 4 Å. Above that, none was found, by searches too weak to make that conclusive. In both re-runs every such wrong structure failed badly on reflections just beyond the cut, which the true structure fitted. A wrong structure of this kind is therefore an over-fit that slightly more data exposes, and the question becomes whether they can be told apart using only the data in hand. A third run tested that with cross-validation, the idea behind the free R factor of Brünger (1992). The reflections inside the 2.5 Å cut were split at random into five parts. Each part in turn was held back while the search (3 starts) and the refinement of the true structure used the other four, and no reflection beyond 2.5 Å was used at all. On the fitted four-fifths a wrong structure fitted as well as the true one in 237 of 300 runs. On the held-back fifth, about 12 reflections, a wrong structure did as well as the true one in 1 of 900. Averaged over the five parts, the true structure had a held-back R between 0.06 and 0.29 (median 0.13) in all 60 structures, and the best-fitting wrong structure between 0.48 and 0.80 (median 0.69), with no overlap, with or without a centre of symmetry. So at 2.5 Å, where ρ is 0.5 to 1.6 (0.4 to 1.3 on the four-fifths fitted) and the fit alone cannot pick the structure, the held-back score recognised the refined true structure in every case. This changes the reading of the low-ρ results in this report: the wrong structures the searches found there are over-fits. It does not show that no wrong structure could pass, and for the cases with ρ below 1 the data cannot determine the structure whatever the score. Three cautions. The wrong structures are end points of a search that minimised the fit, not structures built to pass cross-validation, and a stronger search might find some that do. The true structure was refined from the published positions, since no search here reaches it, so this is a test of a selection rule and not of a solver. And the idea is not new. Brünger (1993, Acta Cryst. D49, 24–36; now read in full) did the following for one protein, penicillopepsin, with data from 6 to 1.8 Å. He replaced the model by unrestrained equal atoms placed at the known atomic positions, heated them by simulated annealing to temperatures up to 3000 K, and refined. The ordinary R stayed about constant while the phase error grew, so there are many false minima with R as low as the correct one. The free R, on a single held-back tenth of the data, was lowest for the correct arrangement and followed the phase error. He concluded that free R is a much better measure than R for telling correct from incorrect arrangements of the atoms, proposed it as a score for ab initio searches with such models, and noted that the computing of the time ruled out scoring all arrangements by brute force for a protein. So both the observation and the proposed use are his. The differences here are of setting: 60 small-molecule structures and not one protein, 2.5 Å and about one reflection per unknown, symmetry imposed, and all five parts held back in turn, which he describes but did not run for this test. His “correct” arrangement is defined as here, by refining from the known positions, so both studies share that advantage for the true structure. His 1992 paper, not read here, had already refined a random arrangement of equal atoms to a low R, so starting from random positions is not new either. He also found, as here, that the published atomic positions are not themselves a minimum of the fit for such a model: refinement moved the atoms by 0.6 Å. A short search of the roughly 520 papers that cite his, by words in their titles and abstracts, found no test of his proposal for structures solved from scratch at low resolution. It found related work that uses other measures to recognise a correct solution among many trials (for example the figure of merit of Burla and co-workers, 2017) and ab initio work with loose atoms (Scheres and Gros, 2001 to 2004), none of which was read. The search covers only papers whose abstracts are indexed, so a test may exist that it missed. Programs for locating heavy atoms have long ranked trial solutions by their agreement with reflections left out of the phasing (the correlation on weak reflections in SHELXD), and a complete five-fold form of cross-validation for small molecules was described by Luebben and Gruene (2015). What this run adds is a measurement: on 60 measured structures at 2.5 Å, with about one reflection per unknown, the separation was complete. The same five-part test was then run on the molecule-known search at 3.0 Å, where the search does reach the true structure and ρ is about 3. Of 900 search results, 131 were right (at least 80% of atoms within 0.5 Å), 728 were wrong (under 50%), and 41 fell in between and are counted as neither. There the fit alone already tells them apart well, and the held-back R, on about 7 reflections, only a little better: a fitted R below 0.10 passed 102 right results and 40 wrong ones, a held-back R below 0.25 passed 115 right and 21 wrong, and within a run the lowest fitted R picked a right result in 85 of the 88 runs that had one against 86 for the lowest held-back R. (These figures include the re-run of six structures after the overlap check was repaired; they moved by one to three counts.) So cross-validation matters most where over-fitting is strongest, near one reflection per unknown, and adds little where the fit is already decisive.
+What can be said after both reviews: wrong structures that fit the data they were fitted to as well as the true one were demonstrated for ρ near or below 1 to 1.5, at 2.5 to 4 Å. Above that, none was found, by searches too weak to make that conclusive. In both re-runs every such wrong structure failed badly on reflections just beyond the cut, which the true structure fitted. The runs that followed from this, with data held back inside the cut, are reported in the section “Cross-validation: do the data recognise the true structure?”.
 
 **Third review, 23 December 2026.** Three more reviewer agents checked the version with the cross-validation results: the numbers, the whole document against the full text of Brünger (1993), and the code of the new runs. The headline figures reproduced. No leak of held-back reflections into the fitting was found, and a control with the measured amplitudes shuffled removed the true structure’s advantage, as it should. The statements about Brünger’s paper were found accurate. The reviewer of the whole document still said not to publish until four things were fixed: the claim that cross-validation “can pick” the structure went beyond the test; the section on uses still relied on the withdrawn thresholds; the credit to Brünger lacked references and counted random starts as new; and the AI authorship was not stated at the top. All four have been changed in the text. Seven loosely stated figures were corrected.
 
