@@ -1,0 +1,12 @@
+60 structures, 300 folds, 900 wrong end points; median reflections held back per fold 12.0
+per fold: wrong fits the fitted part as well as the truth in 237 of 300
+per fold: some wrong end point has free R <= truth's in 1 of 300
+per end point: wrong free R <= truth's in 1 of 900
+median free R: truth 0.119, wrong 0.699; truth 90th percentile 0.213, wrong 10th percentile 0.504
+per structure, five-fold free R: truth median 0.130 (max 0.285); best-fitting wrong median 0.693 (min 0.478); truth lower in 60 of 60
+  no centre: truth 0.110 (max 0.183), wrong 0.619 (min 0.478), truth lower in 24 of 24
+  centre   : truth 0.139 (max 0.285), wrong 0.724 (min 0.611), truth lower in 36 of 36
+  threshold 0.30 on five-fold free R: truth below in 60 of 60, wrong below in 0 of 60
+  threshold 0.35 on five-fold free R: truth below in 60 of 60, wrong below in 0 of 60
+  threshold 0.40 on five-fold free R: truth below in 60 of 60, wrong below in 0 of 60
+  threshold 0.45 on five-fold free R: truth below in 60 of 60, wrong below in 0 of 60

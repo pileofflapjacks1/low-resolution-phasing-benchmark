@@ -259,6 +259,26 @@ the ties on the fitted data are over-fitting, and the held-back shell is extra
 data, so this does not show that 2.5 Å data alone would suffice. No start
 reached the true structure.
 
+Cross-validation inside the cut (`symmetry_margin_crossval.py`,
+`results/symmetry_margin_crossval_summary.txt`): the reflections to 2.5 Å are
+split at random into five parts; each part in turn is held back while the
+search (3 starts) and the refinement of the published structure use the other
+four. Nothing beyond 2.5 Å is used.
+
+| | Published structure, refined | Best-fitting wrong structure |
+|---|---|---|
+| Fits the four fitted parts at least as well as the other | | 237 of 300 runs |
+| Held-back R, averaged over the five parts, median | 0.13 | 0.69 |
+| Range over the 60 structures | 0.06 to 0.29 | 0.48 to 0.80 |
+
+The two ranges do not overlap, and a single wrong end point did as well as the
+published structure on the held-back part in 1 of 900. So at 2.5 Å, where the
+fit alone cannot pick the structure, cross-validation on the same data did in
+all 60. Cautions: the wrong structures are end points of a search that
+minimised the fit, not structures built to pass cross-validation; the
+published structure was refined from its known positions because no search
+here reaches it; whether this use of cross-validation is new was not checked.
+
 Re-run after the second review (`molecule_search_checked.py`,
 `results/molecule_search_checked_summary.txt`): all 60 entries at 4.0 Å with 10
 starts (and two low-data cases at 3.0 Å), with moves that make molecules
