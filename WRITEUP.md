@@ -1,6 +1,6 @@
 # Do the data pick the structure at low resolution? A cross-validation test, a margin curve and a benchmark
 
-Dec 21, 2026
+Dec 23, 2026 · Joe
 
 > **Work in progress: this report needs further review.** No crystallographer has checked it, and it has not been peer reviewed. So far only AI agents have reviewed it. The results are preliminary and may change, so please do not rely on them without checking them yourself. Corrections and criticism are welcome.
 
