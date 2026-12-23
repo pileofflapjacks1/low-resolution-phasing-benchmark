@@ -346,6 +346,20 @@ Hydrogen atoms and thermal motion are left out. Four starts is a light search.
 
 ## What did not work as a solver
 
+A search steered by held-back data (`experiments/cv_steered_search.py`,
+`experiments/results_cv_steered_search.txt`) did not work. A population of 16
+free-atom structures was evolved for 10 generations at 2.5 Å, keeping in each
+generation the four with the lowest R on a freshly held-back fifth of the data,
+with a control that kept the four with the lowest fitted R. On the 9 smallest
+structures (8 to 12 atoms) neither reached the true structure: the best member
+of any population had 33 to 56 % of its atoms right, and the final answers 17
+to 40 %. The reason is in `experiments/results_cv_gradient.txt` (20 structures):
+the held-back R is 0.13 for the published structure, 0.47 when 85 % of its
+atoms are kept and the rest randomised, and 0.60 to 0.67 from 70 % down to
+none. It recognises a nearly right structure but gives no slope towards one,
+and on about a dozen held-back reflections it is too noisy to rank poor
+candidates.
+
 `experiments/` holds three attempts to solve entries by moving independent
 atoms with the symmetry imposed: ten times longer annealing, replica exchange,
 and coarse-to-fine fitting. On a nine-atom P2₁/c structure (COD 2212621) none
