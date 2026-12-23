@@ -1,4 +1,4 @@
-# How much data does a crystal structure need? A margin law for phasing from intensities alone
+# How much data does a crystal structure need? A measured margin curve and a benchmark for phasing from intensities alone
 
 Dec 21, 2026
 

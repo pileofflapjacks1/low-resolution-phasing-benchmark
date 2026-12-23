@@ -1,6 +1,6 @@
 # How much data does a crystal structure need?
 
-A margin law for solving crystal structures from diffraction intensities alone.
+A measured margin curve and a benchmark for solving crystal structures from diffraction intensities alone.
 
 X-ray diffraction records intensities and loses phases. This repository asks how many measured reflections
 per unknown atomic coordinate (written rho) are needed before the data single out the right structure. It
