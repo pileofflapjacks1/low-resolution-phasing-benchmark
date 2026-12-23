@@ -1,0 +1,10 @@
+60 cases, 600 starts; truth reached in 0 starts
+group | cases | median reflections | held back | wrong fits as well | also on held-back data | any wrong start as good on held-back | median R, free R: truth | best wrong | lowest wrong free R
+rho 0.0-1.0            | 11 |  48 |  48 | 10 |  0 |  0 | 0.029 0.165 | 0.014 0.649 | 0.382
+rho 1.0-1.2            | 10 |  55 |  49 |  6 |  0 |  0 | 0.028 0.184 | 0.027 0.647 | 0.498
+rho 1.2-1.6            | 39 |  63 |  62 |  9 |  0 |  0 | 0.045 0.189 | 0.058 0.722 | 0.511
+acentric rho 0.0-1.2   | 19 |  55 |  49 | 14 |  0 |  0 | 0.029 0.169 | 0.018 0.643 | 0.382
+acentric rho 1.2-1.6   |  5 |  63 |  55 |  3 |  0 |  0 | 0.039 0.189 | 0.037 0.633 | 0.511
+centro rho 0.0-1.2     |  2 |  38 |  49 |  2 |  0 |  0 | 0.028 0.205 | 0.013 0.690 | 0.649
+centro rho 1.2-1.6     | 34 |  62 |  66 |  6 |  0 |  0 | 0.047 0.191 | 0.060 0.732 | 0.524
+all                    | 60 |  61 |  56 | 25 |  0 |  0 | 0.037 0.184 | 0.042 0.688 | 0.382

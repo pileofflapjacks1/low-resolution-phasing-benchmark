@@ -240,6 +240,25 @@ structure. Whether that adds to the 2018 rule for a known molecule is for
 someone who knows that work to judge. Both papers were first read as summaries (the 2018 paper has since been read in full), and
 the search was not a systematic review.
 
+Symmetry test re-run after the second review (`symmetry_margin_checked.py`,
+`results/symmetry_margin_checked_summary.txt`): the 60 entries at 2.5 Å with 10
+starts in place of 3, and the shell from 2.5 to 2.0 Å held back and never fitted.
+
+| Group | Cases | Wrong structure fits as well as the truth | ...and also on held-back data |
+|---|---|---|---|
+| No centre, rho below 1.2 | 19 | 14 | 0 |
+| No centre, rho 1.2 to 1.6 | 5 | 3 | 0 |
+| Centre, rho below 1.2 | 2 | 2 | 0 |
+| Centre, rho 1.2 to 1.6 | 34 | 6 | 0 |
+| All | 60 | 25 | 0 |
+
+More starts raise the count from 21 to 25. On the held-back shell the refined
+published structure has a median R of 0.18; none of the 600 wrong end points
+is below 0.38 (median of the best-fitting ones 0.69). As in the molecule test,
+the ties on the fitted data are over-fitting, and the held-back shell is extra
+data, so this does not show that 2.5 Å data alone would suffice. No start
+reached the true structure.
+
 Re-run after the second review (`molecule_search_checked.py`,
 `results/molecule_search_checked_summary.txt`): all 60 entries at 4.0 Å with 10
 starts (and two low-data cases at 3.0 Å), with moves that make molecules
