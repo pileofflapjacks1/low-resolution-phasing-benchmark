@@ -118,7 +118,8 @@ def build(folder, out, cid):
             for op in sg.operations():
                 k = tuple(int(v) for v in np.array(h) @ (np.array(op.rot) // 24))
                 p1.add(max(k, (-k[0], -k[1], -k[2])))
-        rho_p1 = len(p1) / (3 * n_cell - 3)
+        n_prim = n_cell // (2 if sg.hm[0] in "CAI" else 1)   # a centred cell holds two primitive cells
+        rho_p1 = len(p1) / (3 * n_prim - 3)
         meta["cuts"]["%.1f" % cut] = {"reflections": len(keep), "completeness": round(len(keep) / max(n_pos, 1), 3),
                                       "rho": round(rho, 2), "budget": round(margin(rho), 3),
                                       "rho_without_symmetry": round(rho_p1, 2)}

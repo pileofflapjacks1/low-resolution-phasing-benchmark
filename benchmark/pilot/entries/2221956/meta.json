@@ -26,42 +26,42 @@
    "completeness": 0.945,
    "rho": 1.16,
    "budget": 0.025,
-   "rho_without_symmetry": 0.24
+   "rho_without_symmetry": 0.48
   },
   "2.0": {
    "reflections": 112,
    "completeness": 0.974,
    "rho": 2.49,
    "budget": 0.129,
-   "rho_without_symmetry": 0.54
+   "rho_without_symmetry": 1.09
   },
   "1.7": {
    "reflections": 180,
    "completeness": 0.984,
    "rho": 4.0,
    "budget": 0.221,
-   "rho_without_symmetry": 0.88
+   "rho_without_symmetry": 1.77
   },
   "1.5": {
    "reflections": 268,
    "completeness": 0.989,
    "rho": 5.96,
    "budget": 0.297,
-   "rho_without_symmetry": 1.33
+   "rho_without_symmetry": 2.68
   },
   "1.2": {
    "reflections": 517,
    "completeness": 0.994,
    "rho": 11.49,
    "budget": 0.396,
-   "rho_without_symmetry": 2.64
+   "rho_without_symmetry": 5.32
   },
   "0.8": {
    "reflections": 1526,
    "completeness": 0.998,
    "rho": 33.91,
    "budget": 0.486,
-   "rho_without_symmetry": 8.0
+   "rho_without_symmetry": 16.14
   }
  }
 }
