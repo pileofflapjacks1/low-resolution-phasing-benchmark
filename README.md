@@ -1,6 +1,8 @@
 # Do the data pick the structure at low resolution?
 
-A cross-validation test, a margin curve from simulations and a benchmark, for solving crystal structures from diffraction intensities alone. (First titled "How much data does a crystal structure need?"; the repository name is from that version. See WRITEUP.md for what changed and why.)
+> **Work in progress: this needs further review.** No crystallographer has checked it, and it has not been peer reviewed. The results are preliminary and may change. Corrections and criticism are welcome.
+
+A cross-validation test, a margin curve from simulations and a benchmark, for solving crystal structures from diffraction intensities alone. (First titled "How much data does a crystal structure need?"; the repository was then named phase-problem-margin-law. See WRITEUP.md for what changed and why.)
 
 The computations, literature checks and drafting were done by Claude, an AI model, at the author's direction. All review so far was by AI agents, in three rounds. No crystallographer has checked it.
 

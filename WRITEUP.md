@@ -2,6 +2,8 @@
 
 Dec 21, 2026
 
+> **Work in progress: this report needs further review.** No crystallographer has checked it, and it has not been peer reviewed. So far only AI agents have reviewed it. The results are preliminary and may change, so please do not rely on them without checking them yourself. Corrections and criticism are welcome.
+
 ## Summary
 
 This version is of 23 December 2026; the first was of 21 December. How this was made: the computations, literature checks and drafting were done by Claude, an AI model, at the author’s direction. All review so far was by AI agents, in three rounds. No crystallographer has checked it. X-ray diffraction records the intensity of each reflection from a crystal but loses its phase. For small molecules at high resolution the atomic structure can still be recovered from intensities alone. As resolution drops this stops working. This study asks a simple question about that boundary: **how many measured reflections per unknown atomic coordinate does it take before the data single out the right structure?**
