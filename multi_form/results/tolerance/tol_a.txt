@@ -1,0 +1,7 @@
+exact      rot  0.5 shift 0.2 draw 1 round 0 | misfit 0.218 phase err BEST 43 next [44, 45, 46] | per form [40, 43, 43, 41, 42, 45] | random level 88 | position err 0.8 deg 0.2 A | 137s
+exact      rot  1.0 shift 0.5 draw 1 round 0 | misfit 0.257 phase err BEST 76 next [65, 71, 85] | per form [76, 80, 75, 75, 77, 72] | random level 88 | position err 1.5 deg 0.5 A | 135s
+exact      rot  1.0 shift 0.5 draw 1 round 1 | misfit 0.252 phase err BEST 58 next [65, 70, 72] | per form [56, 61, 56, 56, 59, 58] | random level 86 | position err 1.4 deg 0.5 A | 121s
+fair       rot  0.0 shift 0.0 draw 1 round 0 | misfit 0.196 phase err BEST 33 next [33, 34, 34] | per form [30, 31, 32, 33, 34, 35] | random level 88 | position err 0.0 deg 0.0 A | 121s
+realistic  rot  0.0 shift 0.0 draw 1 round 0 | misfit 0.180 phase err BEST 37 next [37, 39, 39] | per form [35, 35, 36, 38, 37, 42] | random level 88 | position err 0.0 deg 0.0 A | 168s
+ellipsoid  rot  0.0 shift 0.0 draw 1 round 0 | misfit 0.199 phase err BEST 34 next [35, 40, 35] | per form [33, 32, 31, 34, 35, 37] | random level 88 | position err 0.0 deg 0.0 A | 125s
+realistic  rot  0.5 shift 0.2 draw 1 round 0 | misfit 0.210 phase err BEST 47 next [51, 50, 54] | per form [46, 47, 46, 47, 46, 48] | random level 88 | position err 0.8 deg 0.2 A | 179s

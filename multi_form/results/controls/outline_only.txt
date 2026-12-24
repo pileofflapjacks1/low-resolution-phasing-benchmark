@@ -1,0 +1,4 @@
+exact      outline, all        phase error 90 (90 with the other sign)
+exact      outline, beyond 8 A phase error 79 (101 with the other sign)
+realistic  outline, all        phase error 89 (91 with the other sign)
+realistic  outline, beyond 8 A phase error 87 (93 with the other sign)

@@ -1,0 +1,1 @@
+X d 2.5 r 15 l 36 | top 39.1 next 38.6 contrast 1.2 | pair err mean 62.4 max 126.4 vs-4lzt [ 45.  105.3 104.   22.2 126.4] | true-pair Z mean 0.2 (pair max 4.1) | refined from truth: score 17.2 err 8.9 max 13.7 | 70s refined top 41.5

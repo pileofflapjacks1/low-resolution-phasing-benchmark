@@ -18,6 +18,10 @@ The full write-up, including what failed, is in [WRITEUP.md](WRITEUP.md).
 > claims were withdrawn, and missing prior work was added. `WRITEUP.md` has the details in its section
 > "Review and corrections"; `benchmark/README.md` has the corrected tables.
 
+> **Second study, 24 December 2026: [phasing from several crystal forms](multi_form/REPORT.md).** With the molecule's outline and placement
+> given, measured lysozyme data from three to six crystal forms gave phases from random starts, up to a choice of sign. Finding the placement
+> from the data failed, so this does not solve an unknown structure. One protein, reviewed only by AI.
+
 ## Findings in brief
 
 - For structures wrong in most of their atoms, the best achievable misfit depends on rho and hardly on
@@ -40,11 +44,12 @@ This is an empirical law with a partial explanation. It is not a theorem and not
 | `solver/` | Karle-Hauptman rank-projection solver and CIF/HKL readers used by the tests |
 | `data/` | Structures and measured intensities from the Crystallography Open Database |
 | `results/` | Raw outputs behind every table in the write-up |
+| `multi_form/` | Second study: phasing lysozyme from several crystal forms, with report, plans, code, data and outputs. See `multi_form/README.md` |
 | `benchmark/` | Pilot benchmark for low-resolution phasing: 468 structures with measured data, an information budget per case, a scorer, a no-data control and a baseline. See `benchmark/README.md` |
 
 ## Running
 
-Python 3 with NumPy; the `benchmark/` folder also needs gemmi, and its built-shape test needs RDKit (see `requirements.txt`).
+Python 3 with NumPy; `multi_form/` also needs SciPy and gemmi; the `benchmark/` folder also needs gemmi, and its built-shape test needs RDKit (see `requirements.txt`).
 
 ```
 python3 simulation/margin.py 6 300                 # first margin curve: N atoms, random starts
@@ -72,6 +77,8 @@ Structure and intensity files in `data/` come from the Crystallography Open Data
 The solver is an implementation of the matrix method of van der Plas, de Graaff and Schenk (Acta Cryst. A54,
 1998). The question studied here follows Shkel, Lee and Tsodikov (2011), Al-Asadi, Leggas and Tsodikov (2014),
 Leggas and Tsodikov (2015) and Fischer, Kirfel and Zimmermann (2005). Full references are in the write-up.
+
+The nine lysozyme entries in `multi_form/data/` come from the Protein Data Bank, whose data are released under CC0.
 
 ## How this was made
 

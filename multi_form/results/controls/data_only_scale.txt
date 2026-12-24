@@ -1,0 +1,23 @@
+193l R against model-based scaling 0.066, relative scale 122.611
+8dz7 R against model-based scaling 0.059, relative scale 125.498
+1aki R against model-based scaling 0.069, relative scale 117.460
+2fbb R against model-based scaling 0.059, relative scale 115.901
+1ps5 R against model-based scaling 0.126, relative scale 113.551
+4lzt R against model-based scaling 0.063, relative scale 103.216
+data 15175 free params 5297 data/param 2.86
+it     0    0s R min/med 0.422 0.427  phase err min/med 86.2 89.3  n<60: 0
+it    50    8s R min/med 0.313 0.345  phase err min/med 45.7 58.0  n<60: 18
+it   100   14s R min/med 0.331 0.353  phase err min/med 47.5 65.0  n<60: 15
+it   150   22s R min/med 0.326 0.349  phase err min/med 45.0 100.4  n<60: 9
+it   200   29s R min/med 0.309 0.351  phase err min/med 42.5 79.3  n<60: 9
+it   250   35s R min/med 0.322 0.350  phase err min/med 43.9 94.7  n<60: 12
+it   300   42s R min/med 0.324 0.357  phase err min/med 50.0 108.6  n<60: 7
+it   350   49s R min/med 0.327 0.352  phase err min/med 45.3 70.2  n<60: 14
+it   400   56s R min/med 0.319 0.353  phase err min/med 48.5 70.1  n<60: 10
+final sorted by misfit (misfit:phase err) 0.185:149 0.186:32 0.187:30 0.194:34 0.199:36 0.199:36 0.200:36 0.200:36 0.200:143 0.203:130 0.204:141 0.206:142 0.208:142 0.209:53 0.210:140 0.211:51 0.211:43 0.212:41 0.214:125 0.214:137 0.216:140 0.216:49 0.217:137 0.217:53 0.221:113 0.225:136 0.229:48 0.229:130 0.233:49 0.239:60 0.243:55 0.244:85
+best by misfit, per form [150, 150, 150, 148, 147, 144]
+  shell 99.0-6.0 A: phase err of best 162
+  shell 6.0-4.0 A: phase err of best 161
+  shell 4.0-3.5 A: phase err of best 153
+  shell 3.5-3.0 A: phase err of best 132
+from model phases: misfit 0.173 phase err 22.9

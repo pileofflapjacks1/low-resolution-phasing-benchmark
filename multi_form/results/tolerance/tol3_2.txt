@@ -1,0 +1,11 @@
+realistic 5/2 draw 2 start position err 6.0 deg 1.7 A
+realistic 5/2 draw 2 | hop 10 A acc 0.24 | top5 misfit:err:pos  0.186:85:23.8 deg 6.9 A; 0.188:85:78.4 deg 10.3 A; 0.189:81:24.2 deg 7.7 A; 0.190:79:83.0 deg 13.1 A; 0.190:82:14.0 deg 2.9 A; 270s
+realistic 5/2 draw 2 | hop 8 A acc 0.37 | top5 misfit:err:pos  0.213:78:17.9 deg 4.1 A; 0.217:85:14.3 deg 3.3 A; 0.218:81:13.8 deg 3.0 A; 0.218:82:26.3 deg 4.0 A; 0.220:86:41.4 deg 11.5 A; 469s
+realistic 5/2 draw 2 | 6 A pass 0 misfit 0.243 phase err 87 random 86 | pos 17.9 deg 4.1 A | 472s
+realistic 5/2 draw 2 | 6 A pass 1 misfit 0.241 phase err 84 random 87 | pos 18.2 deg 4.1 A | 477s
+realistic 5/2 draw 2 | 6 A pass 2 misfit 0.241 phase err 88 random 88 | pos 18.0 deg 4.1 A | 481s
+realistic 5/2 draw 2 | 5 A pass 0 misfit 0.242 phase err 88 random 87 | pos 18.0 deg 4.0 A | 493s
+realistic 5/2 draw 2 | 5 A pass 1 misfit 0.239 phase err 86 random 87 | pos 18.1 deg 4.0 A | 507s
+realistic 5/2 draw 2 | 5 A pass 2 misfit 0.239 phase err 88 random 86 | pos 18.1 deg 4.0 A | 521s
+realistic 5/2 draw 2 | 4 A pass 0 misfit 0.231 phase err 89 random 88 | pos 18.2 deg 4.0 A | 564s
+realistic 5/2 draw 2 | 4 A pass 1 misfit 0.237 phase err 88 random 88 | pos 18.2 deg 4.0 A | 648s

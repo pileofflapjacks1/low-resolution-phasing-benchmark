@@ -1,0 +1,1 @@
+data-only scales, step 1 rotations, rough outline, true centres: misfit 0.207 phase err 52 random 88 pos 1.5 deg 0.0 A

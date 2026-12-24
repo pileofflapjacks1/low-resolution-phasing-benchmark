@@ -1,0 +1,4 @@
+realistic  rot  5.0 shift 2.0 draw 1 round 0 | misfit 0.255 phase err BEST 89 next [88, 88, 88] | per form [90, 90, 90, 88, 86, 85] | random level 89 | position err 7.7 deg 1.9 A | 264s
+realistic  rot  5.0 shift 2.0 draw 1 round 1 | misfit 0.255 phase err BEST 88 next [88, 87, 87] | per form [89, 89, 89, 89, 87, 82] | random level 88 | position err 7.7 deg 1.9 A | 269s
+realistic  rot  5.0 shift 2.0 draw 1 round 2 | misfit 0.253 phase err BEST 89 next [88, 88, 87] | per form [87, 88, 90, 91, 86, 85] | random level 88 | position err 7.7 deg 1.9 A | 283s
+realistic  rot  5.0 shift 2.0 draw 1 round 3 | misfit 0.252 phase err BEST 88 next [88, 88, 89] | per form [89, 90, 89, 86, 88, 84] | random level 88 | position err 7.6 deg 1.9 A | 390s

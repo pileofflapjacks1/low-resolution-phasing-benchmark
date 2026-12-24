@@ -1,0 +1,17 @@
+data 11067 free params 5297 data/param 2.09
+it     0    0s R min/med 0.401 0.406  phase err min/med 87.2 89.7  n<60: 0
+it    50    9s R min/med 0.283 0.307  phase err min/med 41.9 62.0  n<60: 15
+it   100   18s R min/med 0.294 0.311  phase err min/med 46.6 59.0  n<60: 17
+it   150   26s R min/med 0.291 0.313  phase err min/med 43.1 53.4  n<60: 22
+it   200   34s R min/med 0.288 0.310  phase err min/med 43.1 52.8  n<60: 21
+it   250   43s R min/med 0.284 0.308  phase err min/med 43.6 51.4  n<60: 21
+it   300   53s R min/med 0.280 0.307  phase err min/med 44.4 127.7  n<60: 13
+it   350   63s R min/med 0.293 0.310  phase err min/med 46.9 53.2  n<60: 18
+it   400   73s R min/med 0.289 0.310  phase err min/med 44.2 54.2  n<60: 18
+final sorted by misfit (misfit:phase err) 0.158:37 0.160:143 0.163:38 0.163:37 0.165:37 0.165:143 0.165:38 0.165:38 0.165:39 0.165:37 0.167:38 0.169:39 0.170:141 0.170:40 0.172:140 0.175:42 0.175:43 0.175:40 0.176:42 0.176:41 0.177:44 0.177:137 0.177:42 0.178:41 0.179:139 0.179:138 0.179:138 0.180:136 0.182:44 0.185:133 0.187:47 0.189:134
+best by misfit, per form [35, 35, 36, 38]
+  shell 99.0-6.0 A: phase err of best 19
+  shell 6.0-4.0 A: phase err of best 22
+  shell 4.0-3.5 A: phase err of best 33
+  shell 3.5-3.0 A: phase err of best 60
+from model phases: misfit 0.139 phase err 22.2

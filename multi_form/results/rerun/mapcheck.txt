@@ -1,0 +1,4 @@
+model phases       mean density at backbone atoms 2.00 sigma, at points shifted ~7 A 0.02; backbone above 1 sigma 96%
+recovered phases   mean density at backbone atoms 1.71 sigma, at points shifted ~7 A -0.01; backbone above 1 sigma 83%
+random phases      mean density at backbone atoms 0.06 sigma, at points shifted ~7 A 0.04; backbone above 1 sigma 14%
+map correlation with model-phased map: recovered 0.84 random 0.00
