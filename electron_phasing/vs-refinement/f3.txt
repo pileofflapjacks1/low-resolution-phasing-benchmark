@@ -1,0 +1,43 @@
+T20_pred1_0_0_401        placed                 err 47.0 cc 0.736 density 1.56
+T20_pred1_0_0_401        refined                err 27.0 cc 0.739 density 1.75
+T20_pred1_0_0_401        refined 2mFo-DFc       err 29.6 cc 0.694 density 1.61
+T20_pred1_0_0_401        placed+electron        err 24.5 cc 0.882 density 1.94
+T20_pred1_0_0_401        refined+electron       err 20.9 cc 0.897 density 2.07
+T20_pred1_0_0_401        refined+scrambled      err 44.8 cc 0.676 density 1.60
+   R work/free 0.2624 0.3080
+T20_2plh_0_0_401         placed                 err 43.3 cc 0.747 density 1.60
+T20_2plh_0_0_401         refined                err 36.4 cc 0.623 density 1.45
+T20_2plh_0_0_401         refined 2mFo-DFc       err 39.2 cc 0.577 density 1.33
+T20_2plh_0_0_401         placed+electron        err 24.7 cc 0.884 density 1.95
+T20_2plh_0_0_401         refined+electron       err 24.5 cc 0.866 density 1.95
+T20_2plh_0_0_401         refined+scrambled      err 53.2 cc 0.597 density 1.38
+   R work/free 0.3582 0.3661
+T20_3szs_0_0_401         placed                 err 48.9 cc 0.692 density 1.50
+T20_3szs_0_0_401         refined                err 39.6 cc 0.621 density 1.46
+T20_3szs_0_0_401         refined 2mFo-DFc       err 43.4 cc 0.573 density 1.34
+T20_3szs_0_0_401         placed+electron        err 25.3 cc 0.876 density 1.92
+T20_3szs_0_0_401         refined+electron       err 24.6 cc 0.848 density 1.91
+T20_3szs_0_0_401         refined+scrambled      err 52.0 cc 0.581 density 1.35
+   R work/free 0.4491 0.4756
+T10_pred1_0_0_401        placed                 err 46.9 cc 0.740 density 1.57
+T10_pred1_0_0_401        refined                err 30.4 cc 0.753 density 1.78
+T10_pred1_0_0_401        refined 2mFo-DFc       err 32.5 cc 0.710 density 1.64
+T10_pred1_0_0_401        placed+electron        err 35.0 cc 0.818 density 1.77
+T10_pred1_0_0_401        refined+electron       err 27.9 cc 0.846 density 1.98
+T10_pred1_0_0_401        refined+scrambled      err 44.4 cc 0.689 density 1.64
+   R work/free 0.2667 0.2813
+T10_2plh_0_0_401         placed                 err 44.3 cc 0.741 density 1.60
+T10_2plh_0_0_401         refined                err 36.7 cc 0.629 density 1.47
+T10_2plh_0_0_401         refined 2mFo-DFc       err 43.1 cc 0.580 density 1.34
+T10_2plh_0_0_401         placed+electron        err 35.8 cc 0.814 density 1.78
+T10_2plh_0_0_401         refined+electron       err 36.2 cc 0.769 density 1.75
+T10_2plh_0_0_401         refined+scrambled      err 54.5 cc 0.578 density 1.31
+   R work/free 0.3598 0.3537
+T10_3szs_0_0_401         placed                 err 48.8 cc 0.693 density 1.51
+T10_3szs_0_0_401         refined                err 39.9 cc 0.624 density 1.46
+T10_3szs_0_0_401         refined 2mFo-DFc       err 43.3 cc 0.570 density 1.31
+T10_3szs_0_0_401         placed+electron        err 38.8 cc 0.782 density 1.72
+T10_3szs_0_0_401         refined+electron       err 37.2 cc 0.743 density 1.70
+T10_3szs_0_0_401         refined+scrambled      err 53.3 cc 0.581 density 1.35
+   R work/free 0.4493 0.4370
+DONE

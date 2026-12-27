@@ -1,0 +1,4 @@
+random starts ['20', '11'] top Q [4622. 4448. 4437.] cc [0.74 0.13 0.12] median Q 4406 best cc 0.74 | from true phases Q 4660
+random starts ['20', '22'] top Q [4459. 4443. 4434.] cc [0.11 0.17 0.14] median Q 4409 best cc 0.19 | from true phases Q 4660
+random starts ['20', '33'] top Q [4441. 4436. 4426.] cc [0.12 0.08 0.07] median Q 4403 best cc 0.32 | from true phases Q 4660
+random starts ['20', '44'] top Q [4434. 4425. 4421.] cc [0.15 0.14 0.11] median Q 4401 best cc 0.26 | from true phases Q 4660

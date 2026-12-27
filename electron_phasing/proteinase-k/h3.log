@@ -1,0 +1,2 @@
+['qC.pkl', '1024', '8', '2', '/home/user/feas/7skx.pdb'] from true phases: score 12411 cc 0.80 (max possible 0.94)
+256 starts: top [12398.0, 12395.0, 12393.0, 12392.0, 12392.0, 12392.0, 12390.0, 12390.0] median 10344 | cc of top 8 [np.float64(0.81), np.float64(0.81), np.float64(0.81), np.float64(0.81), np.float64(0.81), np.float64(0.8), np.float64(0.82), np.float64(0.81)] mirror of winner 0.20 | phase error of winner 22 | best cc of any 0.82 262 s

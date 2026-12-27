@@ -1,0 +1,2 @@
+pk 14x80deg 3.0A noise x1 kappa 0.3 n 1024 seed 5: phases 5274 obs 101231 mult 78.4 terms 163457 true z 42.2 | relaxed truth 6894 cc 0.84 | search 64 starts top 6866 median 6225 cc [0.79, 0.39, 0.23, 0.17, 0.16, 0.14] 119 s
+pk 14x80deg 3.0A noise x1.25 kappa 0.4 n 1024 seed 6: phases 5274 obs 102405 mult 79.4 terms 164553 true z 45.2 | relaxed truth 7449 cc 0.88 | search 64 starts top 7441 median 6371 cc [0.88, 0.89, 0.88, 0.88, 0.88, 0.88] 135 s

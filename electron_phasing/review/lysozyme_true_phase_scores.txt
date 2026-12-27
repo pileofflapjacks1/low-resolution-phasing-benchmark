@@ -1,0 +1,4 @@
+/home/user/ly/w4.pkl judge_r.pdb 512 z 18.9 quad -1.2 known 1.000 Fcc 0.50
+  raw score 1377.0 T 0.3 relaxed 2411 cc 0.48 T 0.45 relaxed 2415 cc 0.39 T 0.6 relaxed 2423 cc 0.44 
+/home/user/ly/w4.pkl judge_r.pdb 1024 z 22.4 quad -0.1 known 1.000 Fcc 0.50
+  raw score 2010.0 T 0.3 relaxed 4209 cc 0.38 T 0.45 relaxed 4212 cc 0.37 T 0.6 relaxed 4230 cc 0.28 

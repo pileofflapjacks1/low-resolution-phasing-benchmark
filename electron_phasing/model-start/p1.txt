@@ -1,0 +1,19 @@
+A loc 2.8625151701389333
+m_2plh.pdb:1:46 fit 0.342 sigmaA [0.65 0.53 0.46 0.49] | model only: cc 0.751 err 43.2
+   T 2.5 combined cc 0.862 err 27.3 | scrambled cc 0.671 err 51.1
+m_3szs.pdb:1:46 fit 0.215 sigmaA [0.45 0.37 0.25 0.24] | model only: cc 0.067 err 88.7
+   T 2.5 combined cc 0.066 err 85.1 | scrambled cc 0.058 err 88.0
+m_1okh.pdb:7:30 fit 0.211 sigmaA [0.45 0.4  0.34 0.33] | model only: cc 0.068 err 84.9
+   T 2.5 combined cc 0.076 err 86.6 | scrambled cc 0.065 err 86.4
+m_1okh.pdb:1:32 fit 0.258 sigmaA [0.46 0.48 0.34 0.29] | model only: cc 0.652 err 51.0
+   T 2.5 combined cc 0.824 err 32.5 | scrambled cc 0.573 err 57.0
+B loc 2.9901631396901394
+m_1okh.pdb:1:46 fit 0.422 sigmaA [0.71 0.62 0.53 0.45] | model only: cc 0.768 err 42.0
+   T 2.5 combined cc 0.856 err 28.8 | scrambled cc 0.708 err 46.9
+m_2plh.pdb:1:46 fit 0.342 sigmaA [0.66 0.52 0.51 0.45] | model only: cc 0.746 err 44.0
+   T 2.5 combined cc 0.830 err 32.5 | scrambled cc 0.684 err 50.2
+m_3szs.pdb:1:46 fit 0.171 sigmaA [0.39 0.31 0.   0.23] | model only: cc 0.125 err 78.1
+   T 2.5 combined cc 0.120 err 88.2 | scrambled cc 0.123 err 87.5
+A loc 2.6191455317751
+m_1okh.pdb:1:46 fit 0.382 sigmaA [0.65 0.61 0.49 0.46] | model only: cc 0.755 err 42.2
+   T 2.5 combined cc 0.825 err 33.1 | scrambled cc 0.713 err 46.4

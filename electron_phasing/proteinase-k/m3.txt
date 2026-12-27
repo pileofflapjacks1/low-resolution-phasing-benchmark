@@ -1,0 +1,8 @@
+p2_m_1cse convention check 0.95 R work/free 0.5098 0.5681
+  placed             err 39.9 cc 0.410 density 0.92
+  refined            err 29.6 cc 0.612 density 1.06
+  refined 2mFo-DFc   err 31.0 cc 0.748 density 1.00
+  placed+electron    err 23.8 cc 0.673 density 1.17
+  refined+electron   err 18.6 cc 0.778 density 1.23
+  refined+scrambled  err 35.7 cc 0.570 density 0.98
+  true               err 0.0 cc 0.956 density 1.34

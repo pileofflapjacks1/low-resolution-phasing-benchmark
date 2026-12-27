@@ -1,0 +1,4 @@
+qS.pkl b7 real part z 2.4 imag part z -15.6 det A>0 True axis [ 0. -1.  0.] s0 [ 1.00000e-04 -1.00000e-04 -3.98687e+01] phi/frame slope 0.51 deg T 7000.0
+qS.pkl c5 real part z 4.3 imag part z -26.6 det A>0 True axis [ 0. -1.  0.] s0 [ 4.00000e-04 -3.00000e-04 -3.98687e+01] phi/frame slope 0.51 deg T 5000.0
+qS.pkl d4 real part z 2.9 imag part z -24.8 det A>0 True axis [ 0. -1.  0.] s0 [ 0.00000e+00 -1.00000e-04 -3.98687e+01] phi/frame slope 0.51 deg T 7000.0
+qS.pkl d5 real part z 3.3 imag part z -28.1 det A>0 True axis [ 0. -1.  0.] s0 [-2.00000e-04 -0.00000e+00 -3.98687e+01] phi/frame slope 0.51 deg T 7000.0

@@ -1,0 +1,7 @@
+ct 13x90deg 3.0A noise x1 kappa 0.4 n 512 seed 1: phases 8781 obs 13923 mult 22.5 terms 11155 true z 9.5 | relaxed truth 2129 cc 0.26 | search 128 starts top 2101 median 2081 cc [0.17, 0.18, 0.19, 0.18, 0.16, 0.19] 28 s
+mt 148x19deg 3.0A noise x1 kappa 0.4 n 512 seed 1: phases 6820 obs 60717 mult 97.8 terms 36758 true z 33.6 | relaxed truth 3640 cc 0.86 | search 128 starts top 3634 median 3355 cc [0.86, 0.87, 0.86, 0.87, 0.85, 0.85] 75 s
+lt 45x28deg 3.0A noise x1 kappa 0.4 n 512 seed 1: phases 2520 obs 57322 mult 89.3 terms 88599 true z 50.8 | relaxed truth 6704 cc 0.97 | search 128 starts top 6701 median 6697 cc [0.97, 0.96, 0.96, 0.97, 0.97, 0.97] 101 s
+mt 75x19deg 3.0A noise x1 kappa 0.4 n 512 seed 3: phases 6820 obs 31405 mult 50.6 terms 29022 true z 26.8 | relaxed truth 2192 cc 0.71 | search 128 starts top 2155 median 2124 cc [0.2, 0.15, 0.17, 0.26, 0.15, 0.15] 78 s
+lt 25x28deg 3.0A noise x1.5 kappa 0.3 n 512 seed 3: phases 2520 obs 31881 mult 49.7 terms 65189 true z 22.7 | relaxed truth 2125 cc 0.58 | search 64 starts top 2165 median 2133 cc [0.1, 0.15, 0.09, 0.12, 0.12, 0.11] 98 s
+mt 148x19deg 3.0A noise x1.5 kappa 0.3 n 512 seed 2: phases 6820 obs 60442 mult 97.3 terms 36795 true z 21.3 | relaxed truth 2054 cc 0.56 | search 128 starts top 2105 median 2039 cc [0.18, 0.17, 0.19, 0.18, 0.29, 0.16] 103 s
+lt 45x28deg 3.0A noise x2 kappa 0.3 n 512 seed 2: phases 2520 obs 56883 mult 88.6 terms 84284 true z 25.1 | relaxed truth 2683 cc 0.62 | search 64 starts top 2690 median 2637 cc [0.15, 0.6, 0.31, 0.44, 0.26, 0.12] 119 s

@@ -1,0 +1,7 @@
+cr 40x28deg 2.0A kappa 0.4 n 1024 seed 1: phases 2487 obs 55810 mult 22.5 terms 100290 true z 47.2 | relaxed truth 5890 cc 0.89 | search 128 starts top 5442 median 5369 cc [0.12, 0.1, 0.14, 0.11, 0.11, 0.12] 68 s
+cr 20x28deg 2.0A kappa 0.4 n 1024 seed 1: phases 2487 obs 27889 mult 11.3 terms 67313 true z 37.3 | relaxed truth 3779 cc 0.60 | search 128 starts top 3799 median 3749 cc [0.12, 0.11, 0.13, 0.1, 0.1, 0.11] 36 s
+ly 60x14deg 2.0A kappa 0.4 n 1024 seed 1: phases 6106 obs 55658 mult 9.2 terms 27599 true z 23.1 | relaxed truth 4240 cc 0.17 | search 64 starts top 4207 median 4167 cc [0.17, 0.18, 0.19, 0.16, 0.15, 0.17] 42 s
+ly 60x14deg 2.0A kappa 0.4 n 2048 seed 1: phases 6106 obs 55658 mult 9.2 terms 91573 true z 36.1 | relaxed truth 7765 cc 0.21 | search 64 starts top 7708 median 7645 cc [0.12, 0.14, 0.12, 0.12, 0.12, 0.12] 89 s
+ly 60x14deg 2.0A kappa 0.4 n 4096 seed 1: phases 6106 obs 55658 mult 9.2 terms 244041 true z 50.2 | relaxed truth 13013 cc 0.30 | search 64 starts top 13033 median 12968 cc [0.09, 0.11, 0.1, 0.1, 0.09, 0.1] 155 s
+cr 40x28deg 2.0A noise x1 kappa 0.4 n 1024 seed 2: phases 2487 obs 55977 mult 22.6 terms 102626 true z 43.8 | relaxed truth 5918 cc 0.88 | search 128 starts top 5537 median 5473 cc [0.1, 0.13, 0.12, 0.24, 0.12, 0.12] 90 s
+cr 28x28deg 2.0A noise x1 kappa 0.4 n 1024 seed 2: phases 2487 obs 39152 mult 15.8 terms 79978 true z 40.8 | relaxed truth 4660 cc 0.75 | search 128 starts top 4613 median 4559 cc [0.11, 0.11, 0.11, 0.11, 0.1, 0.11] 47 s

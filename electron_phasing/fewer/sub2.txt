@@ -1,0 +1,6 @@
+t_24_2 1024 relaxed truth 4095 cc 0.78 terms 91053
+t_20_2 1024 relaxed truth 3939 cc 0.78 terms 90772
+t_24_2 1024 T/loc 0.42 sweeps 3000 solved 0 of 128 top score 3919 cc 0.09 | median 3868 best wrong 3919 best right 0
+63 s
+t_20_2 1024 T/loc 0.42 sweeps 3000 solved 0 of 128 top score 3809 cc 0.10 | median 3767 best wrong 3809 best right 0
+83 s

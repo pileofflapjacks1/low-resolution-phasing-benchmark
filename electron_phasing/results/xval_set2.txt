@@ -1,0 +1,2 @@
+set2 118893 terms; set-1 phases score 32.5 sd, mirror -19.5 sd
+set2s 118893 terms; set-1 phases score -1.2 sd, mirror -0.2 sd

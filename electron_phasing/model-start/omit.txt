@@ -1,0 +1,28 @@
+A m_pred1.pdb fit 0.365, next different 0.250
+  left out 0-0 0 of 326 atoms
+   model     err 46.0 cc 0.740 density at left-out atoms 1.64, all atoms 1.64
+   combined  err 30.6 cc 0.847 density at left-out atoms 1.93, all atoms 1.93
+   scrambled err 54.2 cc 0.650 density at left-out atoms 1.45, all atoms 1.45
+   true      err 0.0 cc 0.962 density at left-out atoms 2.25, all atoms 2.25
+A m_1okh.pdb fit 0.382, next different 0.166
+  left out 31-46 100 of 274 atoms
+   model     err 49.6 cc 0.660 density at left-out atoms 0.61, all atoms 1.52
+   combined  err 30.3 cc 0.836 density at left-out atoms 1.56, all atoms 1.91
+   scrambled err 55.8 cc 0.596 density at left-out atoms 0.58, all atoms 1.38
+   true      err 0.0 cc 0.962 density at left-out atoms 2.21, all atoms 2.25
+  left out 1-15 87 of 274 atoms
+   model     err 53.2 cc 0.626 density at left-out atoms 0.48, all atoms 1.48
+   combined  err 32.5 cc 0.816 density at left-out atoms 1.43, all atoms 1.88
+   scrambled err 58.3 cc 0.554 density at left-out atoms 0.43, all atoms 1.32
+   true      err 0.0 cc 0.962 density at left-out atoms 2.22, all atoms 2.25
+B m_1okh.pdb fit 0.422, next different 0.184
+  left out 31-46 100 of 274 atoms
+   model     err 49.5 cc 0.664 density at left-out atoms 0.55, all atoms 1.52
+   combined  err 34.6 cc 0.798 density at left-out atoms 1.23, all atoms 1.81
+   scrambled err 57.8 cc 0.575 density at left-out atoms 0.53, all atoms 1.31
+   true      err 0.0 cc 0.959 density at left-out atoms 2.21, all atoms 2.29
+  left out 16-30 87 of 274 atoms
+   model     err 51.2 cc 0.672 density at left-out atoms 0.57, all atoms 1.56
+   combined  err 36.1 cc 0.799 density at left-out atoms 1.27, all atoms 1.84
+   scrambled err 54.2 cc 0.627 density at left-out atoms 0.57, all atoms 1.45
+   true      err 0.0 cc 0.959 density at left-out atoms 2.40, all atoms 2.29

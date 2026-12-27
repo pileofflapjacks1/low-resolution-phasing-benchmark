@@ -1,0 +1,5 @@
+Wilson B free 24.1 used 10.0 families 5348 obs 171517 mult 32.1
+thickness [7000 5000 5000 7000 7000 7000 7000 3800 7000] chi [1.51 1.28 1.   2.3  2.39 2.28 1.9  2.2  1.44]
+log I/expected by resolution [0.15, -0.19, 0.45, 0.23, 0.07, -0.13, -0.4, -0.65] R 0.215
+per crystal R / I ratio / scale range / cc [(np.float64(0.22), np.float64(1.02), '2.4e+05-6.1e+05', np.float64(0.98), 'L0.015'), (np.float64(0.19), np.float64(1.02), '6.4e+05-1.3e+06', np.float64(0.98), 'L0.015'), (np.float64(0.18), np.float64(1.0), '6.7e+05-1.4e+06', np.float64(0.98), 'L0.015'), (np.float64(0.48), np.float64(1.02), '8.3e+03-3.6e+04', np.float64(0.96), 'L0.015'), (np.float64(0.64), np.float64(1.08), '6e+03-2.6e+04', np.float64(0.93), 'L0.015'), (np.float64(0.63), np.float64(1.05), '5.4e+03-1.9e+04', np.float64(0.94), 'L0.016'), (np.float64(0.27), np.float64(1.0), '6.5e+04-8.6e+04', np.float64(0.99), 'L0.015'), (np.float64(0.3), np.float64(1.05), '1e+05-1.8e+05', np.float64(0.98), 'L0.015'), (np.float64(0.21), np.float64(0.97), '3.6e+05-5.4e+05', np.float64(0.97), 'L0.015')]
+done 462.10937452316284 triplets 215106 obs used 47740

@@ -1,0 +1,9 @@
+random starts ['10', '11'] top Q [3330. 3326. 3326.] cc [0.13 0.12 0.1 ] median Q 3304 best cc 0.16 | from true phases Q 3244
+random starts ['5', '11'] top Q [2654. 2652. 2649.] cc [0.14 0.1  0.04] median Q 2621 best cc 0.14 | from true phases Q 2582
+random starts ['10', '22'] top Q [3343. 3332. 3331.] cc [0.12 0.13 0.06] median Q 3299 best cc 0.13 | from true phases Q 3244
+random starts ['5', '22'] top Q [2655. 2654. 2651.] cc [0.08 0.12 0.11] median Q 2624 best cc 0.14 | from true phases Q 2582
+random starts ['10', '33'] top Q [3338. 3333. 3329.] cc [0.1  0.09 0.11] median Q 3300 best cc 0.15 | from true phases Q 3244
+random starts ['5', '33'] top Q [2653. 2652. 2649.] cc [0.07 0.12 0.09] median Q 2623 best cc 0.18 | from true phases Q 2582
+random starts ['10', '44'] top Q [3335. 3331. 3329.] cc [0.1  0.08 0.06] median Q 3298 best cc 0.14 | from true phases Q 3244
+random starts ['5', '44'] top Q [2646. 2641. 2639.] cc [0.12 0.1  0.11] median Q 2618 best cc 0.15 | from true phases Q 2582
+RDONE

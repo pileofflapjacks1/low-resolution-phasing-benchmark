@@ -1,0 +1,7 @@
+q7.pkl lam01 real part z 6.0 imag part z 28.7 det A>0 True axis [1. 0. 0.] s0 [-9.30000e-03 -6.20000e-03 -3.98687e+01] phi/frame slope 0.25 deg T 7000.0
+q7.pkl lam04 real part z 4.2 imag part z 23.4 det A>0 True axis [1. 0. 0.] s0 [ -0.3455  -0.0479 -39.8671] phi/frame slope 0.25 deg T 7000.0
+q7.pkl lam07 real part z 9.2 imag part z 28.6 det A>0 True axis [1. 0. 0.] s0 [ -0.2332  -0.0814 -39.8679] phi/frame slope 0.25 deg T 7000.0
+q7.pkl lam09 real part z 1.5 imag part z 22.3 det A>0 True axis [1. 0. 0.] s0 [ -0.2545  -0.1241 -39.8677] phi/frame slope 0.25 deg T 2100.0
+q7.pkl lam12 real part z 0.7 imag part z 17.3 det A>0 True axis [1. 0. 0.] s0 [ -0.4126  -0.1483 -39.8663] phi/frame slope 0.25 deg T 7000.0
+q7.pkl lam111 real part z 3.3 imag part z 21.6 det A>0 True axis [1. 0. 0.] s0 [-3.00000e-04  1.00000e-04 -3.98687e+01] phi/frame slope 0.25 deg T 5000.0
+q7.pkl lam112 real part z 3.9 imag part z 21.9 det A>0 True axis [1. 0. 0.] s0 [ 4.00000e-04 -3.00000e-04 -3.98687e+01] phi/frame slope 0.25 deg T 3800.0

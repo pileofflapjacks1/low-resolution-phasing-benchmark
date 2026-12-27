@@ -1,0 +1,2 @@
+coarse search 188s top [0.402, 0.401, 0.398, 0.392, 0.391, 0.39, 0.387, 0.386] median 0.269
+refined top [np.float64(0.164), np.float64(0.152), np.float64(0.138), np.float64(0.136), np.float64(0.136), np.float64(0.132), np.float64(0.128), np.float64(0.12), np.float64(0.12), np.float64(0.119), np.float64(0.109), np.float64(0.109), np.float64(0.108), np.float64(0.107), np.float64(0.106), np.float64(0.103), np.float64(0.1), np.float64(0.1), np.float64(0.098), np.float64(0.097)] 414s

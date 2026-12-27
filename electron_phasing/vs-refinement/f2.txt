@@ -1,0 +1,41 @@
+T20_1okh_31_46_401       placed                 err 48.7 cc 0.679 density 0.66
+T20_1okh_31_46_401       refined                err 40.7 cc 0.590 density 0.67
+T20_1okh_31_46_401       refined 2mFo-DFc       err 41.6 cc 0.548 density 0.95
+T20_1okh_31_46_401       placed+electron        err 25.7 cc 0.871 density 1.68
+T20_1okh_31_46_401       refined+electron       err 26.4 cc 0.848 density 1.61
+T20_1okh_31_46_401       refined+scrambled      err 61.1 cc 0.501 density 0.49
+   R work/free 0.4008 0.4478
+T20_1okh_31_46_401_b0 atoms added 39 total 39 of 114 | err 40.5 density 0.74 | 2mFo-DFc err 41.8 density 0.91 | R 0.3311 0.4681
+T20_1okh_31_46_401_b1 atoms added 28 total 67 of 114 | err 40.4 density 0.75 | 2mFo-DFc err 41.9 density 0.91 | R 0.2934 0.4744
+T20_1okh_31_46_401_b2 atoms added 13 total 80 of 114 | err 41.6 density 0.77 | 2mFo-DFc err 43.1 density 0.91 | R 0.2722 0.4776
+T20_1okh_31_46_401_b3 atoms added 8 total 88 of 114 | err 41.5 density 0.81 | 2mFo-DFc err 42.2 density 0.93 | R 0.2648 0.4699
+T20_1okh_31_46_401_b4 atoms added 4 total 92 of 114 | err 41.1 density 0.76 | 2mFo-DFc err 41.7 density 0.88 | R 0.2578 0.4732
+T20_1okh_31_46_401_b5 atoms added 6 total 98 of 114 | err 41.5 density 0.76 | 2mFo-DFc err 42.0 density 0.87 | R 0.2522 0.4842
+T20_1okh_0_0_401         placed                 err 40.9 cc 0.773 density 1.72
+T20_1okh_0_0_401         refined                err 30.8 cc 0.686 density 1.66
+T20_1okh_0_0_401         refined 2mFo-DFc       err 31.8 cc 0.639 density 1.53
+T20_1okh_0_0_401         placed+electron        err 24.0 cc 0.889 density 1.99
+T20_1okh_0_0_401         refined+electron       err 21.3 cc 0.889 density 2.05
+T20_1okh_0_0_401         refined+scrambled      err 48.5 cc 0.606 density 1.50
+   R work/free 0.2924 0.3303
+T10_1okh_31_46_401       placed                 err 49.1 cc 0.677 density 0.64
+T10_1okh_31_46_401       refined                err 42.8 cc 0.594 density 0.60
+T10_1okh_31_46_401       refined 2mFo-DFc       err 43.2 cc 0.549 density 0.88
+T10_1okh_31_46_401       placed+electron        err 38.1 cc 0.778 density 1.12
+T10_1okh_31_46_401       refined+electron       err 41.9 cc 0.703 density 1.00
+T10_1okh_31_46_401       refined+scrambled      err 57.0 cc 0.534 density 0.63
+   R work/free 0.4001 0.3848
+T10_1okh_31_46_401_b0 atoms added 39 total 39 of 114 | err 43.1 density 0.62 | 2mFo-DFc err 43.8 density 0.78 | R 0.3311 0.4131
+T10_1okh_31_46_401_b1 atoms added 29 total 68 of 114 | err 44.1 density 0.64 | 2mFo-DFc err 44.3 density 0.75 | R 0.2938 0.4321
+T10_1okh_31_46_401_b2 atoms added 10 total 78 of 114 | err 44.7 density 0.65 | 2mFo-DFc err 44.8 density 0.75 | R 0.2772 0.4387
+T10_1okh_31_46_401_b3 atoms added 7 total 85 of 114 | err 44.5 density 0.69 | 2mFo-DFc err 44.4 density 0.80 | R 0.2676 0.4296
+T10_1okh_31_46_401_b4 atoms added 9 total 94 of 114 | err 44.4 density 0.64 | 2mFo-DFc err 44.5 density 0.76 | R 0.2600 0.4399
+T10_1okh_31_46_401_b5 atoms added 5 total 99 of 114 | err 44.5 density 0.62 | 2mFo-DFc err 44.4 density 0.74 | R 0.2523 0.4383
+T10_1okh_0_0_401         placed                 err 41.4 cc 0.773 density 1.72
+T10_1okh_0_0_401         refined                err 31.6 cc 0.706 density 1.71
+T10_1okh_0_0_401         refined 2mFo-DFc       err 31.7 cc 0.660 density 1.57
+T10_1okh_0_0_401         placed+electron        err 32.1 cc 0.839 density 1.87
+T10_1okh_0_0_401         refined+electron       err 28.1 cc 0.840 density 1.96
+T10_1okh_0_0_401         refined+scrambled      err 45.7 cc 0.651 density 1.60
+   R work/free 0.2975 0.3048
+DONE

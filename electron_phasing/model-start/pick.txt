@@ -1,0 +1,6 @@
+A m_3szs.pdb 1 46 60 placements; best true cc 0.69: rank by fit 1, by Q 1, by plain Q 1, by scrambled Q 60
+   top by Q (fit,Q,Qscr,cc,plainQ): [[0.3, 92.44, -12.97, 0.69, 424.33], [0.26, 19.66, 3.08, 0.1, 161.74], [0.21, 13.04, -2.21, 0.11, 65.41], [0.19, 10.08, 3.58, 0.1, 142.52]]
+B m_3szs.pdb 1 46 60 placements; best true cc 0.70: rank by fit 1, by Q 2, by plain Q 1, by scrambled Q 1
+   top by Q (fit,Q,Qscr,cc,plainQ): [[0.31, 90.24, 11.06, 0.7, 515.61], [0.31, 90.21, 11.22, 0.7, 518.09], [0.13, 9.58, 5.72, 0.1, 103.4], [0.22, 8.43, 1.9, 0.06, -79.97]]
+A m_1okh.pdb 7 30 60 placements; best true cc 0.16: rank by fit 35, by Q 20, by plain Q 41, by scrambled Q 28
+   top by Q (fit,Q,Qscr,cc,plainQ): [[0.17, 6.7, 1.12, 0.12, 58.04], [0.12, 5.55, -1.36, 0.12, 61.12], [0.09, 3.84, 0.57, 0.15, 148.13], [0.17, 3.7, 0.43, 0.11, 95.61]]

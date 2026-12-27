@@ -1,0 +1,8 @@
+p2_m_4dzt_101_190 convention check 0.94 R work/free 0.5041 0.5390
+  placed             err 35.1 cc 0.493 density 0.59
+  refined            err 30.0 cc 0.628 density 0.68
+  refined 2mFo-DFc   err 31.6 cc 0.740 density 0.69
+  placed+electron    err 22.8 cc 0.718 density 0.99
+  refined+electron   err 20.2 cc 0.776 density 0.99
+  refined+scrambled  err 34.3 cc 0.594 density 0.65
+  true               err 0.0 cc 0.956 density 1.32

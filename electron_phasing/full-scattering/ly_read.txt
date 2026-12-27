@@ -1,0 +1,14 @@
+three-beam: even 8.3/8.0 odd 10.3/8.6 all 13.2/11.7 random phases all -0.8/-0.0
+mosaic 0 T 200: even 9.0/8.7 odd 11.0/10.5 all 14.2/13.6 scrambled all -0.0/0.3
+mosaic 0 T 400: even 10.2/9.7 odd 12.5/11.8 all 16.0/15.3 scrambled all -0.4/-0.1
+mosaic 0 T 800: even 10.7/10.1 odd 13.1/12.0 all 16.8/15.7 scrambled all -0.5/-0.1
+mosaic 0 T 1600: even 10.0/8.8 odd 12.3/10.9 all 15.7/13.9 scrambled all -0.2/0.2
+mosaic 0 T 3000: even 8.4/7.2 odd 11.0/9.8 all 13.6/11.9 scrambled all -0.1/0.4
+mosaic 1 T 200: even 9.1/8.8 odd 11.0/10.4 all 14.3/13.6 scrambled all 0.0/0.3
+mosaic 1 T 400: even 10.1/9.7 odd 12.4/11.6 all 16.0/15.2 scrambled all -0.2/-0.1
+mosaic 1 T 800: even 10.3/9.8 odd 13.0/11.8 all 16.6/15.3 scrambled all -0.4/-0.3
+mosaic 1 T 1600: even 9.2/8.1 odd 12.0/10.3 all 14.9/13.0 scrambled all -0.3/-0.4
+mosaic 1 T 3000: even 7.5/6.4 odd 10.4/8.9 all 12.6/10.8 scrambled all -0.1/-0.2
+chosen on even (np.float64(10.748758050764465), 0, 2, 800) odd ratio primary 1.27 pooled 1.40
+per sweep full [3.5 3.5 2.8 1.9 5.  1.1 4.4 3.3 2.6 2.2 5.4 3.1 2.6 2.5 4.3 2.8 1.1 3.9
+ 1.6 2.3 4.3 3.2 3.4 4.9 1.9 1.9 3.4 1.4 1.  2.2 4.  3.5]

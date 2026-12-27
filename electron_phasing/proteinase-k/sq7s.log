@@ -1,0 +1,2 @@
+['q7.pkl', '1024', '8', '1', 'scr'] from true phases: score 7265 cc 0.10 (max possible 0.96)
+256 starts: top [7428.0, 7427.0, 7420.0, 7419.0, 7419.0, 7417.0, 7413.0, 7410.0] median 7349 | cc of top 8 [np.float64(0.04), np.float64(0.06), np.float64(0.03), np.float64(0.07), np.float64(0.03), np.float64(0.0), np.float64(0.07), np.float64(0.05)] mirror of winner 0.08 | phase error of winner 88 | best cc of any 0.1 270 s

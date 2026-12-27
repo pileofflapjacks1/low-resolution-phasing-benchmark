@@ -1,0 +1,8 @@
+w4_mr2_44_86 convention check 0.95 R work/free 0.4802 0.5280
+  placed             err 29.1 cc 0.595 density 0.65
+  refined            err 27.8 cc 0.689 density 0.62
+  refined 2mFo-DFc   err 31.4 cc 0.579 density 0.73
+  placed+electron    err 26.0 cc 0.710 density 0.93
+  refined+electron   err 23.0 cc 0.765 density 0.87
+  refined+scrambled  err 33.9 cc 0.622 density 0.58
+  true               err 0.0 cc 0.935 density 1.47

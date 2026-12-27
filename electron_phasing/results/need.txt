@@ -1,0 +1,8 @@
+32 crystals, subset 0 top scores [5597, 5578, 5486] median 4826 vs structure [0.829, 0.822, 0.805, 0.102, 0.499, 0.103] true-phase score 4438
+32 crystals, subset 1 top scores [5402, 5393, 5391] median 4773 vs structure [0.833, 0.82, 0.823, 0.834, 0.827, 0.816] true-phase score 4212
+28 crystals, subset 0 top scores [4459, 4425, 4421] median 4353 vs structure [0.089, 0.077, 0.077, 0.107, 0.085, 0.06] true-phase score 3734
+28 crystals, subset 1 top scores [4624, 4616, 4601] median 4539 vs structure [0.114, 0.108, 0.071, 0.074, 0.065, 0.075] true-phase score 4008
+24 crystals, subset 0 top scores [4378, 4337, 4310] median 4262 vs structure [0.083, 0.097, 0.118, 0.065, 0.092, 0.104] true-phase score 3404
+24 crystals, subset 1 top scores [4456, 4423, 4423] median 4388 vs structure [0.116, 0.068, 0.116, 0.128, 0.048, 0.098] true-phase score 3580
+20 crystals, subset 0 top scores [4107, 4103, 4101] median 4052 vs structure [0.129, 0.107, 0.077, 0.132, 0.093, 0.114] true-phase score 3191
+20 crystals, subset 1 top scores [3675, 3666, 3657] median 3622 vs structure [0.081, 0.1, 0.06, 0.117, 0.103, 0.118] true-phase score 2890

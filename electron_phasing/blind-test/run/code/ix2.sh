@@ -1,0 +1,5 @@
+. /home/user/ed/code/env.sh; export OMP_NUM_THREADS=1; n=$1; cd /home/user/ly/pr/$n; d=2019041$(echo $n | sed 's/^r//; s#_#/#')
+dials.import /home/user/ly/x/tetragonal_lysozyme/$d/img/*.img goniometer.axis=-0.7716,-0.6361,0 beam.probe=electron output.experiments=im.expt >/dev/null 2>&1
+b=0; for v in A B C; do rm -f $v.expt; case $v in A) o="";; B) o="indexing.method=real_space_grid_search";; C) o="indexing.method=fft1d image_range=5,20";; esac
+timeout 40 dials.index im.expt strong.refl unit_cell=78,78,37.6,90,90,90 space_group=P43212 detector.fix=distance beam.fix=all max_lattices=1 output.experiments=$v.expt output.reflections=$v.refl output.log=$v.log $o > $v.out 2>&1; p=$(grep -A5 '% indexed' $v.out | tail -3 | head -1 | awk -F'|' '{printf "%d",$6+0}'); echo $v ${p:-0}; done | sort -k2 -nr | head -1 > best.txt
+v=$(cut -d' ' -f1 best.txt); cp $v.expt m.expt 2>/dev/null; cp $v.refl m.refl 2>/dev/null; echo $n $(cat best.txt) "$(grep -A5 '% indexed' $v.out | tail -3 | head -1 | tr -d ' ')" "$(grep -A6 'RMSDs by exp' $v.out | tail -2 | head -1 | tr -d ' ')" $(grep 'Unit cell' $v.out | tail -1 | cut -c1-55)

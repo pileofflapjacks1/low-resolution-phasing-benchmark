@@ -1,0 +1,28 @@
+A_1okh_0_0_401           placed                 err 41.5 cc 0.768 density 1.79
+A_1okh_0_0_401           refined                err 28.4 cc 0.782 density 1.88
+A_1okh_0_0_401           refined 2mFo-DFc       err 30.9 cc 0.729 density 1.74
+A_1okh_0_0_401           placed+electron        err 26.8 cc 0.869 density 2.01
+A_1okh_0_0_401           refined+electron       err 23.3 cc 0.876 density 2.05
+A_1okh_0_0_401           refined+scrambled      err 39.4 cc 0.712 density 1.72
+   R work/free 0.3296 0.3381
+A_pred1_0_0_401          placed                 err 46.0 cc 0.740 density 1.64
+A_pred1_0_0_401          refined                err 27.4 cc 0.788 density 1.91
+A_pred1_0_0_401          refined 2mFo-DFc       err 29.7 cc 0.732 density 1.77
+A_pred1_0_0_401          placed+electron        err 30.6 cc 0.847 density 1.93
+A_pred1_0_0_401          refined+electron       err 23.1 cc 0.877 density 2.08
+A_pred1_0_0_401          refined+scrambled      err 37.1 cc 0.735 density 1.80
+   R work/free 0.3070 0.3511
+A_1okh_31_46_401         placed                 err 49.6 cc 0.660 density 0.61
+A_1okh_31_46_401         refined                err 40.0 cc 0.670 density 0.59
+A_1okh_31_46_401         refined 2mFo-DFc       err 43.4 cc 0.625 density 0.87
+A_1okh_31_46_401         placed+electron        err 30.3 cc 0.836 density 1.56
+A_1okh_31_46_401         refined+electron       err 28.8 cc 0.837 density 1.39
+A_1okh_31_46_401         refined+scrambled      err 52.2 cc 0.600 density 0.59
+   R work/free 0.4578 0.4704
+B_1okh_16_30_401         placed                 err 51.2 cc 0.672 density 0.57
+B_1okh_16_30_401         refined                err 44.0 cc 0.636 density 0.62
+B_1okh_16_30_401         refined 2mFo-DFc       err 45.8 cc 0.605 density 0.84
+B_1okh_16_30_401         placed+electron        err 36.1 cc 0.799 density 1.27
+B_1okh_16_30_401         refined+electron       err 37.8 cc 0.756 density 1.18
+B_1okh_16_30_401         refined+scrambled      err 55.1 cc 0.576 density 0.58
+   R work/free 0.4152 0.3549

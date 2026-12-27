@@ -22,6 +22,10 @@ The full write-up, including what failed, is in [WRITEUP.md](WRITEUP.md).
 > given, measured lysozyme data from three to six crystal forms gave phases from random starts, up to a choice of sign. Finding the placement
 > from the data failed, so this does not solve an unknown structure. One protein, reviewed only by AI.
 
+> **Fourth study, 26 December 2026: [phasing proteins from electron multiple scattering](electron_phasing/README.md).** An outside check
+> of a new preprint's method on public images. It solved crambin and, after retuning, proteinase K, and failed a blind test on lysozyme.
+> Reviewed only by AI.
+
 ## Findings in brief
 
 - For structures wrong in most of their atoms, the best achievable misfit depends on rho and hardly on
@@ -46,6 +50,7 @@ This is an empirical law with a partial explanation. It is not a theorem and not
 | `results/` | Raw outputs behind every table in the write-up |
 | `multi_form/` | Second study: phasing lysozyme from several crystal forms, with report, plans, code, data and outputs. See `multi_form/README.md` |
 | `ai_solvers/` | Third study: how much two released neural phasing networks (PhAI, GraPhAI) take from the data and how much from what they learned. See `ai_solvers/RESULTS.md` |
+| `electron_phasing/` | Fourth study: plans, code and logs for tests of electron phasing on three proteins. See `electron_phasing/README.md` |
 | `benchmark/` | Pilot benchmark for low-resolution phasing: 468 structures with measured data, an information budget per case, a scorer, a no-data control and a baseline. See `benchmark/README.md` |
 
 ## Running

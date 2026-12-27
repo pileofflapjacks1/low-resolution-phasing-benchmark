@@ -1,0 +1,3 @@
+early 97178 terms; set-1 phases score 25.6 sd, mirror -15.0 sd
+earlys 97178 terms; set-1 phases score -0.9 sd, mirror -0.0 sd
+mine40s 131366 terms; set-1 phases score -1.1 sd, mirror -0.5 sd

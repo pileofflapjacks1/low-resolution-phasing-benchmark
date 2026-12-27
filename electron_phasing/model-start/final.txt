@@ -1,0 +1,59 @@
+done 20 20 ['L213', 'L166', 'L165', 'L176', 'L208', 'L206', 'L204', 'L175', 'L227', 'L164', 'L221', 'L215', 'L217', 'L173', 'L226', 'L209', 'L223', 'L219', 'L174', 'L178'] triplets 248865 reflections 2120
+T20 pred1 fit 0.407, best different 0.225; Q of chosen 210, best Q among different placements 22
+   model     err 47.0 cc 0.736 density at left-out atoms 1.56, all atoms 1.56
+   combined  err 24.5 cc 0.882 density at left-out atoms 1.94, all atoms 1.94
+   scrambled err 53.9 cc 0.657 density at left-out atoms 1.40, all atoms 1.40
+   true      err 0.0 cc 0.969 density at left-out atoms 2.24, all atoms 2.24
+T20 1okh fit 0.466, best different 0.186; Q of chosen 324, best Q among different placements 7
+   model     err 40.9 cc 0.773 density at left-out atoms 1.72, all atoms 1.72
+   combined  err 24.0 cc 0.889 density at left-out atoms 1.99, all atoms 1.99
+   scrambled err 49.8 cc 0.691 density at left-out atoms 1.52, all atoms 1.52
+   true      err 0.0 cc 0.969 density at left-out atoms 2.24, all atoms 2.24
+T20 omit fit 0.466, best different 0.186; Q of chosen 324, best Q among different placements 7
+  left out 1 15 87 of 274 atoms
+   model     err 51.0 cc 0.649 density at left-out atoms 0.54, all atoms 1.45
+   combined  err 26.6 cc 0.860 density at left-out atoms 1.56, all atoms 1.91
+   scrambled err 56.6 cc 0.593 density at left-out atoms 0.48, all atoms 1.31
+   true      err 0.0 cc 0.969 density at left-out atoms 2.19, all atoms 2.24
+  left out 16 30 87 of 274 atoms
+   model     err 50.6 cc 0.676 density at left-out atoms 0.54, all atoms 1.47
+   combined  err 25.9 cc 0.861 density at left-out atoms 1.51, all atoms 1.91
+   scrambled err 56.4 cc 0.608 density at left-out atoms 0.49, all atoms 1.32
+   true      err 0.0 cc 0.969 density at left-out atoms 2.26, all atoms 2.24
+  left out 31 46 100 of 274 atoms
+   model     err 48.7 cc 0.679 density at left-out atoms 0.66, all atoms 1.47
+   combined  err 25.7 cc 0.871 density at left-out atoms 1.68, all atoms 1.91
+   scrambled err 55.6 cc 0.605 density at left-out atoms 0.62, all atoms 1.31
+   true      err 0.0 cc 0.969 density at left-out atoms 2.27, all atoms 2.24
+T20 2plh fit 0.368, best different 0.295; Q of chosen 231, best Q among different placements 47
+   model     err 43.3 cc 0.747 density at left-out atoms 1.60, all atoms 1.60
+   combined  err 24.7 cc 0.884 density at left-out atoms 1.95, all atoms 1.95
+   scrambled err 51.4 cc 0.669 density at left-out atoms 1.43, all atoms 1.43
+   true      err 0.0 cc 0.969 density at left-out atoms 2.24, all atoms 2.24
+T20 3szs fit 0.328, best different 0.249; Q of chosen 82, best Q among different placements 14
+   model     err 48.9 cc 0.692 density at left-out atoms 1.50, all atoms 1.50
+   combined  err 25.3 cc 0.876 density at left-out atoms 1.92, all atoms 1.92
+   scrambled err 57.0 cc 0.616 density at left-out atoms 1.30, all atoms 1.30
+   true      err 0.0 cc 0.969 density at left-out atoms 2.24, all atoms 2.24
+done 10 10 ['L213', 'L166', 'L165', 'L176', 'L208', 'L206', 'L204', 'L175', 'L227', 'L164'] triplets 160475 reflections 2085
+T10 pred1 fit 0.413, best different 0.291; Q of chosen 129, best Q among different placements 21
+   model     err 46.9 cc 0.740 density at left-out atoms 1.57, all atoms 1.57
+   combined  err 35.0 cc 0.818 density at left-out atoms 1.77, all atoms 1.77
+   scrambled err 51.4 cc 0.690 density at left-out atoms 1.46, all atoms 1.46
+   true      err 0.0 cc 0.966 density at left-out atoms 2.22, all atoms 2.22
+T10 1okh fit 0.462, best different 0.189; Q of chosen 181, best Q among different placements 6
+   model     err 41.4 cc 0.773 density at left-out atoms 1.72, all atoms 1.72
+   combined  err 32.1 cc 0.839 density at left-out atoms 1.87, all atoms 1.87
+   scrambled err 48.4 cc 0.699 density at left-out atoms 1.54, all atoms 1.54
+   true      err 0.0 cc 0.966 density at left-out atoms 2.22, all atoms 2.22
+T5 pred1 fit 0.429, best different 0.317; Q of chosen 65, best Q among different placements 10
+   model     err 47.0 cc 0.740 density at left-out atoms 1.56, all atoms 1.56
+   combined  err 42.1 cc 0.763 density at left-out atoms 1.63, all atoms 1.63
+   scrambled err 51.3 cc 0.706 density at left-out atoms 1.48, all atoms 1.48
+   true      err 0.0 cc 0.964 density at left-out atoms 2.19, all atoms 2.19
+T5 1okh fit 0.445, best different 0.205; Q of chosen 79, best Q among different placements 6
+   model     err 43.3 cc 0.758 density at left-out atoms 1.67, all atoms 1.67
+   combined  err 39.8 cc 0.782 density at left-out atoms 1.73, all atoms 1.73
+   scrambled err 47.1 cc 0.722 density at left-out atoms 1.60, all atoms 1.60
+   true      err 0.0 cc 0.964 density at left-out atoms 2.19, all atoms 2.19
+ALLDONE
