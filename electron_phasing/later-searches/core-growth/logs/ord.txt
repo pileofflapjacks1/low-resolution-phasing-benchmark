@@ -1,0 +1,5 @@
+t_20_2 ordinary 256 starts: top 3772 median 3721, cc of top 0.15, right starts 0
+t_24_3 ordinary 256 starts: top 4670 median 4243, cc of top 0.81, right starts 1
+t_24_4 ordinary 256 starts: top 3589 median 3535, cc of top 0.08, right starts 0
+t_20_3 ordinary 256 starts: top 3958 median 3883, cc of top 0.08, right starts 0
+t_24_2 ordinary 256 starts: top 3885 median 3823, cc of top 0.10, right starts 0

@@ -1,0 +1,5 @@
+import sys,os; os.chdir('/home/user/pap/pr/'+sys.argv[1]); from dials.array_family import flex; import numpy as np; from dxtbx.model.experiment_list import ExperimentListFactory as E
+e=E.from_json_file('geo.expt',check_format=False)[0]; u=flex.reflection_table.from_file('geo.refl'); u=u.select(u.get_flags(u.flags.used_in_refinement)); d=np.array(u['xyzobs.px.value'])-np.array(u['xyzcal.px']); z=np.array(u['xyzcal.px'])[:,2]; q=np.array([np.array(e.crystal.get_A()).reshape(3,3)@np.array(h) for h in u['miller_index']]); ax=np.array(e.goniometer.get_rotation_axis()); per=np.linalg.norm(q-np.outer(q@ax,ax),axis=1); bb=np.array(u['bbox']) if 0 else None
+print('median abs phi resid (frames) %.2f'%np.median(abs(d[:,2])),'by zeta-ish',[(round(a,2),int(m.sum()),round(float(np.median(abs(d[m,2]))),2)) for a in (0,.05,.1,.15,.2,.3) for m in [(per>=a)&(per<a+(.05 if a<.2 else .1))]])
+for a in range(0,int(z.max())+1,15): m=(z>=a)&(z<a+15); print(a,m.sum(),np.median(d[m],0).round(2),(1.48*np.median(abs(d[m]-np.median(d[m],0)),0)).round(2)) if m.any() else 0
+print('resid*per correlation',np.histogram(d[:,2],[-9,-2,-1,-.5,0,.5,1,2,9])[0])

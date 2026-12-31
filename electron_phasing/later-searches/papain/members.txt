@@ -1,0 +1,12 @@
+101 papain-a65Crude-soak_ed_960mm_0p3dps_3s-exposure_crystal1.mrc 8.32 GB, zipped 1.84, 4k frames 124
+1836116444 papain-inhibitorcocktail_ed_960mm_0p3dps_3s-exposure_crystal1.mrc 4.09 GB, zipped 1.35, 4k frames 61
+3188748657 papain-a65Crude-soak_ed_960mm_0p3dps_3s-exposure_crystal2.mrc 8.93 GB, zipped 2.28, 4k frames 133
+5469120584 papain-inhibitorcocktail_ed_960mm_0p3dps_3s-exposure_crystal2.mrc 5.44 GB, zipped 1.70, 4k frames 81
+7166808574 papain-a65-e315-e371-e405-cocktail_ed_960mm_0p6dps_1p5s-exposure_crystal1.mrc 8.46 GB, zipped 2.05, 4k frames 126
+9221652160 papain-e64-e64c-e64d-cocktail_ed_960mm_0p3dps_3s-exposure_crystal1.mrc 7.92 GB, zipped 1.83, 4k frames 118
+11048116707 papain-e64-e64c-e64d-cocktail_ed_960mm_0p6dps_1p5s-exposure_crystal2.mrc 6.24 GB, zipped 2.57, 4k frames 93
+13621263709 papain-e64-e64c-e64d-cocktail_ed_960mm_0p6dps_1p5s-exposure_crystal3.mrc 4.56 GB, zipped 1.38, 4k frames 68
+15005048862 papain-e315-e371-e405-cocktail_ed_960mm_0p6dps_1p5s-exposure_crystal1.mrc 8.93 GB, zipped 2.18, 4k frames 133
+17185320505 papain-e64Crude-soak_ed_960mm_0p6dps_1p5s-exposure_crystal2.mrc 7.11 GB, zipped 1.62, 4k frames 106
+18808428168 papain-e64Crude-soak_ed_960mm_0p6dps_1p5s-exposure_crystal1.mrc 8.19 GB, zipped 2.17, 4k frames 122
+20978319801 papain-e64-a65_ed_960mm_0p6dps_1p5s-exposure_crystal1.mrc 6.31 GB, zipped 2.25, 4k frames 94

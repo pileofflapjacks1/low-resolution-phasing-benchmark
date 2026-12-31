@@ -1,0 +1,5 @@
+pkAsF.pkl seed 61 starts 1024 best 8 [4415 4413 4409 4407 4407 4406 4406 4406] median 4356 sd 20.6 same: 1 of 8, 1 of 64, lead 0.1 not recognised 110 s
+pkAsF.pkl seed 61 starts 2048 best 8 [4444 4442 4425 4418 4415 4413 4412 4412] median 4357 sd 20.1 same: 1 of 8, 1 of 64, lead 0.1 not recognised 206 s
+pkAsF.pkl seed 61 starts 3072 best 8 [4444 4442 4426 4425 4422 4420 4419 4418] median 4356 sd 19.9 same: 1 of 8, 1 of 64, lead 0.1 not recognised 310 s
+pkAsF.pkl seed 61 starts 4096 best 8 [4444 4442 4426 4425 4422 4422 4420 4419] median 4356 sd 20.0 same: 1 of 8, 1 of 64, lead 0.1 not recognised 407 s
+END

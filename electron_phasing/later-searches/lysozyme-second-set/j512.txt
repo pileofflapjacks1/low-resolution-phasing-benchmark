@@ -1,0 +1,3 @@
+Q.pkl 512 measured cc of top 8 [0.08, 0.01, 0.11, 0.06, 0.05, 0.04, 0.04, 0.05] other hand 0.06 phase error 83 best 2402 median 2354
+  from true phases: score 2370 cc 0.54 (max possible 0.96)
+Q.pkl 512 scrambled cc of top 8 [0.08, 0.03, 0.0, 0.05, 0.06, 0.04, 0.03, 0.06] other hand 0.10 phase error 84 best 3064 median 3009

@@ -1,0 +1,6 @@
+crambin:t_24_1 greedy 64 links 495 loc 5.3 exact 269 relaxed 456 cc 0.31 | random starts best 473 median 470
+crambin:t_24_1 greedy 107 links 961 loc 6.8 exact 309 relaxed 577 cc 0.24 | random starts best 593 median 579
+crambin:t_24_1 greedy 180 links 3103 loc 6.3 exact 620 relaxed 989 cc 0.21 | random starts best 1022 median 1004
+crambin:t_24_1 greedy 304 links 8464 loc 5.9 exact 995 relaxed 1510 cc 0.43 | random starts best 1545 median 1521
+crambin:t_24_1 greedy 513 links 21596 loc 4.7 exact 1698 relaxed 2362 cc 0.64 | random starts best 2370 median 2339
+crambin:t_24_1 greedy 1024 links 86332 loc 3.5 exact 3147 relaxed 4249 cc 0.74 | random starts best 4128 median 4082

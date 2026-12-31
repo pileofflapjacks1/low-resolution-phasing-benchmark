@@ -1,0 +1,14 @@
+['/home/user/pk/q7f3000.pkl', '/home/user/pk/sv/ref.pdb', '/home/user/cg/o2.npy', '64', '1600', '8192', 'total', '1', 'scr']
+64 kept 8192 score 164 cc: mean 0.096 top 0.37, >=.5: 0.00%, cc of best score 0.01 13 s
+83 kept 6829 score 218 cc: mean 0.095 top 0.36, >=.5: 0.00%, cc of best score 0.15 14 s
+107 kept 5716 score 341 cc: mean 0.082 top 0.38, >=.5: 0.00%, cc of best score -0.01 16 s
+139 kept 4759 score 524 cc: mean 0.070 top 0.29, >=.5: 0.00%, cc of best score 0.03 19 s
+180 kept 3972 score 758 cc: mean 0.061 top 0.25, >=.5: 0.00%, cc of best score 0.06 23 s
+234 kept 3305 score 1144 cc: mean 0.059 top 0.23, >=.5: 0.00%, cc of best score 0.15 33 s
+304 kept 2752 score 1666 cc: mean 0.051 top 0.22, >=.5: 0.00%, cc of best score 0.02 45 s
+395 kept 2291 score 2394 cc: mean 0.046 top 0.20, >=.5: 0.00%, cc of best score 0.05 69 s
+513 kept 1908 score 3414 cc: mean 0.041 top 0.15, >=.5: 0.00%, cc of best score 0.06 106 s
+666 kept 256 score 4824 cc: mean 0.038 top 0.10, >=.5: 0.00%, cc of best score 0.04 122 s
+865 kept 256 score 6710 cc: mean 0.032 top 0.12, >=.5: 0.00%, cc of best score 0.03 126 s
+1024 kept 256 score 8225 cc: mean 0.027 top 0.09, >=.5: 0.00%, cc of best score 0.04 132 s
+ANSWER q7f3000.pkl scr seed 1 n 1024 score 8225, median 8104 share of final population agreeing with it (>0.7) 0.01 | map correlation with known structure 0.04, phase error 88 deg, other hand 0.04 132 s

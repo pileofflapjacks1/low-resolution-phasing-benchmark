@@ -24,7 +24,7 @@ The full write-up, including what failed, is in [WRITEUP.md](WRITEUP.md).
 
 > **Fourth study, 26 December 2026: [phasing proteins from electron multiple scattering](electron_phasing/README.md).** An outside check
 > of a new preprint's method on public images. It solved crambin and, after retuning, proteinase K, and failed a blind test on lysozyme.
-> Reviewed only by AI.
+> Later work solved a second set of lysozyme images, not blind; papain had too little signal. Reviewed only by AI.
 
 ## Findings in brief
 

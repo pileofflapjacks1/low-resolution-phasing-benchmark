@@ -1,0 +1,29 @@
+# Later searches (29 to 31 December 2026)
+
+More random starts, and weights from the preprint authors' own program. **Not blind.** Reviewed by one AI agent (`review/REVIEW.md`), by no human.
+
+| Test | Outcome |
+|---|---|
+| Lysozyme, second image set (Zenodo 15527919, 4 crystals), our weights | Not solved, 16,384 starts |
+| Same images, authors' weights | Solved twice from random phases: map correlation 0.76, phase error 30 to 31° (scrambled 0.09) |
+| Proteinase K, collection A, our fuller weights | Solved, about 1 start in 900 |
+| Same, authors' weights | Solved, 10 of 2,048 starts right (scrambled 0.02) |
+| Proteinase K, collection B, second half, authors' weights | Failed the signal check, not searched |
+| Papain (12 crystals) | Failed the signal check with both kinds of weights, not searched |
+| Crambin, fewer crystals, up to 4,096 starts | Set 1: 2, 3 and 5 of 5 subsets solved at 20, 24 and 28 crystals. Set 2: 2, 2 and 5 of 5 at 12, 16 and 20 |
+| A search that grows small groups of reflections | No better than the ordinary search in equal time |
+
+| Path | What |
+|---|---|
+| `authors-prep/` | Lysozyme, papain and proteinase K with the authors' weights: rules, signal checks, searches |
+| `few-crystals/` | Crambin by number of crystals. `log-own-software.txt` is the first part, before the switch of weights |
+| `core-growth/` | The growing search, and the equal-time comparison that ended it |
+| `lysozyme-second-set/`, `papain/` | Processing, rules and results with our own weights |
+| `modules/` | Shared modules that the search scripts import |
+| `review/` | The agent review and what was changed after it |
+
+The plans are working notes. Sentences on who asked for a run were removed; nothing else was. File dates cannot prove that a plan was written before its run.
+Verdicts in `lysozyme-second-set/` and `core-growth/` that call the lysozyme signal too weak were later overturned by `authors-prep/`.
+The weights come from [SSpence](https://github.com/Martynowycz-Lab/SSpence) (MIT), imported and not copied here. `fixbase.py` relabels reflections with restricted phases, which our search held to the wrong pair of values when first given these weights.
+Lysozyme images: Vlahakis, Flowers and Rodriguez, [Zenodo 15527919](https://doi.org/10.5281/zenodo.15527919), CC BY 4.0. Papain images: [Zenodo 14876608](https://doi.org/10.5281/zenodo.14876608).
+Saved answers and weight files are not included because of their size.

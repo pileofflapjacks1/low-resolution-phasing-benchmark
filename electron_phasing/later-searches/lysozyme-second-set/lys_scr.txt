@@ -1,0 +1,9 @@
+2048 starts, best 7103 482 s
+4096 starts, best 7108 988 s
+6144 starts, best 7113 1463 s
+8192 starts, best 7119 1894 s
+10240 starts, best 7119 2351 s
+12288 starts, best 7119 2815 s
+14336 starts, best 7123 3217 s
+16384 starts, best 7123 3637 s
+RESULT Q3.pkl scrambled starts 16384 best 8 [7123. 7119. 7114. 7113. 7112. 7112. 7111. 7110.] median 6996 sd 33.1 | agreement of best 8 with winner [1.   0.01 0.02 0.03 0.06 0.   0.03 0.05] | same answer: 1 of best 8, 1 of best 64 | best outside group 7119 | lead over best outside group 0.1 sd | NOT RECOGNISED 3637 s

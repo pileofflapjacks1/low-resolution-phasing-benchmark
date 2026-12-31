@@ -1,0 +1,7 @@
+core 32: right core +0 deg: 0/32 right core +40 deg: 0/32 right core +55 deg: 0/32  18 s
+core 48: right core +0 deg: 0/32 right core +40 deg: 0/32 right core +55 deg: 0/32  30 s
+core 64: right core +0 deg: 0/32 right core +40 deg: 0/32 right core +55 deg: 0/32  45 s
+core 96: right core +0 deg: 0/32 right core +40 deg: 0/32 right core +55 deg: 0/32  59 s
+core 128: right core +0 deg: 0/32 right core +40 deg: 0/32 right core +55 deg: 0/32  74 s
+core 192: right core +0 deg: 18/32 right core +40 deg: 7/32 right core +55 deg: 0/32  83 s
+core 256: right core +0 deg: 32/32 right core +40 deg: 22/32 right core +55 deg: 3/32  91 s

@@ -1,0 +1,5 @@
+SIGNAL lys-authors n 1024 links inside 138076 | strength 34.5 (sine part -0.7) | amplitude agreement 0.79 | right settled median 3492 best 3493 cc 0.69 | random median 3285 sd 17.4 best of 256 3331 | LEAD 11.9
+SIGNAL lys-authors-SCRAMBLED n 1024 links inside 137911 | strength -0.6 (sine part 1.0) | amplitude agreement 0.77 | right settled median 2913 best 2948 cc 0.12 | random median 2981 sd 14.4 best of 256 3017 | LEAD -4.8
+SIGNAL pap-authors n 1024 links inside 63297 | strength 25.1 (sine part 0.6) | amplitude agreement 0.76 | right settled median 3083 best 3110 cc 0.25 | random median 3127 sd 13.8 best of 256 3176 | LEAD -3.2
+SIGNAL pap-authors-SCRAMBLED n 1024 links inside 68782 | strength 1.2 (sine part -0.1) | amplitude agreement 0.77 | right settled median 2838 best 2858 cc 0.12 | random median 2891 sd 12.2 best of 256 2928 | LEAD -4.3
+SIGNAL pap-ours n 1024 links inside 131651 | strength 14.9 (sine part -0.1) | amplitude agreement 0.74 | right settled median 3903 best 3955 cc 0.22 | random median 3963 sd 17.5 best of 256 4034 | LEAD -3.5

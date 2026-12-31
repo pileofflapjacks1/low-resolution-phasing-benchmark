@@ -1,0 +1,1 @@
+CONTROL B q7f3000.pkl starts 5440 wall 887 s | top score 9400 median 7937 | cc of top 0.85, right among best 512: 4, best cc 0.85

@@ -1,0 +1,6 @@
+crambin:t_24_1 peel 64 links 221 loc 22.2 exact 296 relaxed 501 cc 0.25 | random starts best 506 median 497
+crambin:t_24_1 peel 107 links 621 loc 13.2 exact 443 relaxed 707 cc 0.25 | random starts best 721 median 705
+crambin:t_24_1 peel 180 links 1988 loc 12.1 exact 697 relaxed 1036 cc 0.19 | random starts best 1053 median 1034
+crambin:t_24_1 peel 304 links 5556 loc 10.1 exact 1075 relaxed 1509 cc 0.13 | random starts best 1524 median 1502
+crambin:t_24_1 peel 513 links 19523 loc 6.3 exact 1791 relaxed 2370 cc 0.27 | random starts best 2399 median 2365
+crambin:t_24_1 peel 1024 links 84235 loc 4.4 exact 3177 relaxed 4274 cc 0.73 | random starts best 4101 median 4081

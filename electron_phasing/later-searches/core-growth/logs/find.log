@@ -1,0 +1,8 @@
+q7f3000.pkl  core 32 links 57 exact right score 44, relaxed 101 (cc 0.12) | search 1536 best 102 median 101 cc of best -0.11 right-like 1, first at rank 884 best cc 0.51 mean cc top100 0.108 0 s
+q7f3000.pkl  core 48 links 159 exact right score 77, relaxed 153 (cc 0.21) | search 1536 best 157 median 152 cc of best 0.17 right-like 0, first at rank None best cc 0.48 mean cc top100 0.122 0 s
+q7f3000.pkl  core 64 links 426 exact right score 95, relaxed 201 (cc 0.15) | search 1536 best 211 median 201 cc of best 0.16 right-like 0, first at rank None best cc 0.41 mean cc top100 0.101 1 s
+q7f3000.pkl  core 96 links 1370 exact right score 186, relaxed 352 (cc 0.12) | search 1536 best 368 median 351 cc of best 0.12 right-like 0, first at rank None best cc 0.34 mean cc top100 0.072 2 s
+q7f3000.pkl  core 128 links 2769 exact right score 315, relaxed 502 (cc 0.14) | search 1536 best 529 median 501 cc of best 0.11 right-like 0, first at rank None best cc 0.34 mean cc top100 0.081 3 s
+q7f3000.pkl  core 192 links 7894 exact right score 553, relaxed 872 (cc 0.44) | search 1536 best 905 median 868 cc of best 0.14 right-like 0, first at rank None best cc 0.32 mean cc top100 0.080 11 s
+q7f3000.pkl  core 256 links 14888 exact right score 947, relaxed 1338 (cc 0.68) | search 1536 best 1347 median 1294 cc of best 0.08 right-like 0, first at rank None best cc 0.43 mean cc top100 0.056 18 s
+q7f3000.pkl  core 384 links 33114 exact right score 1713, relaxed 2352 (cc 0.71) | search 1536 best 2276 median 2217 cc of best 0.03 right-like 0, first at rank None best cc 0.21 mean cc top100 0.053 38 s

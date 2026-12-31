@@ -1,0 +1,5 @@
+import sys; sys.path[:0]=['/home/user/pk/code']; from gate import *; os.chdir('/home/user/ly')
+P=pickle.load(open('w4.pkl','rb')); phi,Fc,ok=truth(P,2.9,'/home/user/ly/placed.pdb'); O=P['OB']; jj=O['jj']; c=O['ci'][jj].astype(int)
+t=O['sa']*phi[O['fa']]+O['sq']*phi[O['fq']]+O['sG']*phi[O['fg']]+O['ph']; m=ok[O['fa']]&ok[O['fq']]&ok[O['fg']]; v=O['g'][jj]*O['C']; pr=np.bincount(jj[m],(O['C']*np.exp(1j*t)).real[m],len(O['g'])); d=O['g']*pr; ci=O['ci'].astype(int)
+print('all z %.1f'%(d.sum()/np.sqrt((d**2).sum()))); r=np.array([d[ci==i].sum()/np.sqrt((d[ci==i]**2).sum()) for i in range(ci.max()+1)])
+for i in np.argsort(-r): print(P['runs'][i],round(float(r[i]),1),'sc' ,end='; ')

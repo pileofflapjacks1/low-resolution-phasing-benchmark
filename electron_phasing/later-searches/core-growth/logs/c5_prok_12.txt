@@ -1,0 +1,18 @@
+hold/loc 64:0.19 83:0.25 107:0.29 139:0.35 180:0.41 234:0.59 304:0.65 395:0.70 513:0.77 666:0.87 865:0.97 1024:1.03 40 s
+['/home/user/pk/q7f3000.pkl', '/home/user/pk/sv/ref.pdb', 'peel', '64', '1600', '8192', 'total', '12', 'set=.7,.95,.5,150,1024', 'fin']
+64 kept 8192 score 215 cc: mean 0.115 top 0.44, >=.5: 0.00%, cc of best score 0.18 54 s
+83 kept 6829 score 299 cc: mean 0.102 top 0.39, >=.5: 0.00%, cc of best score 0.09 61 s
+107 kept 5716 score 428 cc: mean 0.088 top 0.37, >=.5: 0.00%, cc of best score -0.07 69 s
+139 kept 4759 score 598 cc: mean 0.081 top 0.38, >=.5: 0.00%, cc of best score 0.09 78 s
+180 kept 3972 score 833 cc: mean 0.073 top 0.42, >=.5: 0.00%, cc of best score 0.03 90 s
+234 kept 3305 score 1188 cc: mean 0.068 top 0.33, >=.5: 0.00%, cc of best score 0.03 107 s
+304 kept 2752 score 1694 cc: mean 0.061 top 0.36, >=.5: 0.00%, cc of best score 0.05 129 s
+395 kept 2291 score 2371 cc: mean 0.056 top 0.35, >=.5: 0.00%, cc of best score 0.12 157 s
+513 kept 1908 score 3581 cc: mean 0.052 top 0.77, >=.5: 0.16%, cc of best score 0.76 194 s
+666 kept 1024 score 5266 cc: mean 0.056 top 0.83, >=.5: 1.17%, cc of best score 0.81 245 s
+865 kept 1024 score 7568 cc: mean 0.061 top 0.85, >=.5: 2.64%, cc of best score 0.84 290 s
+1024 kept 256 score 9401 cc: mean 0.206 top 0.85, >=.5: 21.09%, cc of best score 0.85 341 s
+1024 kept 256 score 9400 cc: mean 0.379 top 0.85, >=.5: 42.19%, cc of best score 0.85 372 s
+1024 kept 256 score 9401 cc: mean 0.723 top 0.85, >=.5: 84.38%, cc of best score 0.85 407 s
+1024 kept 256 score 9401 cc: mean 0.850 top 0.85, >=.5: 100.00%, cc of best score 0.85 438 s
+ANSWER q7f3000.pkl real seed 12 n 1024 score 9401, median 9399 share of final population agreeing with it (>0.7) 1.00 | map correlation with known structure 0.85, phase error 20 deg, other hand 0.14 442 s

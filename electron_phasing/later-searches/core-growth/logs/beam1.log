@@ -1,0 +1,12 @@
+['/home/user/pk/q7f3000.pkl', '/home/user/pk/sv/ref.pdb', '/home/user/cg/o2.npy', '64', '1600', '8192', 'fresh', '1']
+64 kept 8192 score 201 cc: mean 0.150 top 0.52, >=.5: 0.78%, cc of best score 0.16 15 s
+83 kept 6829 score 239 cc: mean 0.116 top 0.42, >=.5: 0.00%, cc of best score -0.07 16 s
+107 kept 5716 score 347 cc: mean 0.103 top 0.39, >=.5: 0.00%, cc of best score 0.04 18 s
+139 kept 4759 score 512 cc: mean 0.085 top 0.42, >=.5: 0.00%, cc of best score 0.02 21 s
+180 kept 3972 score 748 cc: mean 0.076 top 0.32, >=.5: 0.00%, cc of best score 0.04 26 s
+234 kept 3305 score 1069 cc: mean 0.070 top 0.36, >=.5: 0.00%, cc of best score 0.12 36 s
+304 kept 2752 score 1537 cc: mean 0.061 top 0.52, >=.5: 0.05%, cc of best score 0.08 49 s
+395 kept 2291 score 2232 cc: mean 0.056 top 0.72, >=.5: 0.24%, cc of best score 0.70 74 s
+513 kept 1908 score 3415 cc: mean 0.058 top 0.78, >=.5: 1.83%, cc of best score 0.78 109 s
+666 kept 1589 score 5029 cc: mean 0.173 top 0.81, >=.5: 17.62%, cc of best score 0.80 171 s
+865 kept 1323 score 7234 cc: mean 0.820 top 0.84, >=.5: 100.00%, cc of best score 0.82 257 s

@@ -1,0 +1,5 @@
+lyssF.pkl seed 51 starts 1024 best 8 [3029 3027 3026 3024 3023 3021 3020 3020] median 2984 sd 14.8 same: 1 of 8, 1 of 64, lead 0.2 not recognised 206 s
+lyssF.pkl seed 51 starts 2048 best 8 [3029 3027 3026 3025 3024 3023 3023 3022] median 2984 sd 14.9 same: 1 of 8, 1 of 64, lead 0.2 not recognised 333 s
+lyssF.pkl seed 51 starts 3072 best 8 [3029 3029 3027 3026 3026 3025 3024 3023] median 2984 sd 14.8 same: 1 of 8, 1 of 64, lead 0.1 not recognised 442 s
+lyssF.pkl seed 51 starts 4096 best 8 [3033 3032 3029 3029 3029 3027 3026 3026] median 2984 sd 14.8 same: 1 of 8, 1 of 64, lead 0.0 not recognised 562 s
+END

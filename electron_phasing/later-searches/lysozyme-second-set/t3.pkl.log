@@ -1,0 +1,5 @@
+Wilson B free 25.75 used 25.75 families 2599 obs 61535 mult 23.7
+thickness [7000 5000 7000] chi [1.06 1.57 1.29]
+log I/expected by resolution [-0.42, -0.38, 0.28, 0.27, 0.16, 0.04, -0.12, -0.32] R 0.313
+per crystal R / I ratio / scale range / cc [(np.float64(0.27), np.float64(0.98), '7.5e+03-8.4e+04', np.float64(0.96), 'L0.015'), (np.float64(0.34), np.float64(1.03), '4.5e+04-3.3e+05', np.float64(0.92), 'L0.015'), (np.float64(0.29), np.float64(1.0), '1.3e+04-1.5e+05', np.float64(0.95), 'L0.015')]
+Terminated

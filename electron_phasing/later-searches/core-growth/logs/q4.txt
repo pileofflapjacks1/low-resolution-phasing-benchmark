@@ -1,0 +1,12 @@
+growth solved ['t_24_11', 't_24_12', 't_24_13', 't_20_13', 't_24_16', 't_20_16']
+CONTROL B crambin:t_24_11 starts 3456 wall 308 s | top score 4805 median 4446 | cc of top 0.74, right among best 512: 13, best cc 0.77
+CONTROL A crambin:t_24_11 starts 3648 wall 309 s | top score 4582 median 4215 | cc of top 0.74, right among best 512: 4, best cc 0.74
+t_24_11 largest possible lead {'A': 5, 'B': 5}
+CONTROL B crambin:t_24_12 starts 3808 wall 295 s | top score 4603 median 4220 | cc of top 0.77, right among best 512: 10, best cc 0.79
+CONTROL A crambin:t_24_12 starts 3040 wall 297 s | top score 4467 median 4049 | cc of top 0.78, right among best 512: 8, best cc 0.78
+t_24_12 largest possible lead {'A': 4, 'B': 4}
+CONTROL B crambin:t_24_13 starts 3840 wall 300 s | top score 4859 median 4526 | cc of top 0.77, right among best 512: 11, best cc 0.79
+CONTROL A crambin:t_24_13 starts 3328 wall 303 s | top score 4688 median 4329 | cc of top 0.77, right among best 512: 6, best cc 0.77
+t_24_13 largest possible lead {'A': 3, 'B': 3}
+CLEAR WIN IMPOSSIBLE, stop
+q4 done

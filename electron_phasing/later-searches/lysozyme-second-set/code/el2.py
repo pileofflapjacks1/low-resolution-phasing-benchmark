@@ -1,0 +1,4 @@
+"""common distortion for all sweeps (pixel ratio 1.023, distance 1450), cell set to 78.5 78.5 37.8, orientation kept"""
+import sys,os,numpy as np; from dials.array_family import flex; from dxtbx.model.experiment_list import ExperimentListFactory as E; from cctbx import uctbx
+r=sys.argv[1]; os.chdir('/home/user/ly/pr/'+r); e=E.from_json_file('m.expt',check_format=False); t=flex.reflection_table.from_file('m.refl'); p=e[0].detector[0]; cx,cy=p.get_beam_centre_px(e[0].beam.get_s0()); g=1.023**.5; ax,ay=.055*g,.055/g; p.set_pixel_size((ax,ay)); p.set_frame((1,0,0),(0,-1,0),(-cx*ax,cy*ay,-1450.))
+A0=np.array(e[0].crystal.get_U()).reshape(3,3); B=np.array(uctbx.unit_cell((78.5,78.5,37.8,90,90,90)).fractionalization_matrix()).reshape(3,3).T; e[0].crystal.set_A(tuple((A0@B).ravel())); t.centroid_px_to_mm(e); e.as_file('e0.expt'); t.as_file('e0.refl')

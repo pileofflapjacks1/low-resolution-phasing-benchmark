@@ -1,0 +1,4 @@
+"""judge saved answers against 9PIS, and settle the right phases"""
+import sys; sys.path[:0]=['/home/user/cg','/home/user/sp','/home/user/pk/code','/home/user/ed/code']; from beam5 import *; from vec import Judge; from truth import fc
+fn,ans=sys.argv[1:3]; P=pickle.load(open(fn,'rb')); A=np.load(ans); o=A['o']; J=Judge(P,o); c=J(A['Z']); E=Eng(P,o); h=cal(E); lo=h(.95); phi=np.angle(fc('/home/user/ed/ref/pdb9pis.ent',P['Hu']))[o]; x=E.quench(E.run(np.repeat(np.exp(1j*phi)[:,None],32,1),np.linspace(h(.85),lo,300),1),lo,2); q=energies(E,x)
+bad=A['e'][c<.5]; print('JUDGE',fn.split('/')[-1],'top %.2f'%c[0],'recognised' if A['rec'] else 'not recognised','right in best 64: %d'%(c>=.5).sum(),'| from right phases: best %.0f median %.0f cc %.2f | best wrong answer %.0f'%(q.max(),np.median(q),J(x)[q.argmax()],bad.max() if len(bad) else np.nan),'|','SOLVED' if A['rec'] and c[0]>=.5 else 'not solved',flush=True)

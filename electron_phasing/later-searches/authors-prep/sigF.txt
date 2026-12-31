@@ -1,0 +1,17 @@
+centric phases off their allowed values by at most 0.000
+SIGNAL lys-authors n 1024 links inside 138076 | strength 34.5 (sine part -0.7) | amplitude agreement 0.79 | right settled median 3557 best 3558 cc 0.76 | random median 3290 sd 17.1 best of 256 3339 | LEAD 15.6
+centric phases off their allowed values by at most 0.000
+SIGNAL pap-authors n 1024 links inside 63297 | strength 25.1 (sine part 0.6) | amplitude agreement 0.76 | right settled median 3113 best 3147 cc 0.36 | random median 3157 sd 15.4 best of 256 3199 | LEAD -2.9
+SIGNAL lys-authors-SCRAMBLED n 1024 links inside 137911 | strength -0.6 (sine part 1.0) | amplitude agreement 0.77 | right settled median 2911 best 2954 cc 0.12 | random median 2982 sd 14.0 best of 256 3021 | LEAD -5.1
+SIGNAL pap-authors-SCRAMBLED n 1024 links inside 68782 | strength 1.2 (sine part -0.1) | amplitude agreement 0.77 | right settled median 2849 best 2873 cc 0.11 | random median 2900 sd 13.8 best of 256 2941 | LEAD -3.7
+SIGNAL pap-ours n 1024 links inside 131651 | strength 24.2 (sine part 1.6) | amplitude agreement 0.74 | right settled median 3909 best 3940 cc 0.29 | random median 3963 sd 17.5 best of 256 4034 | LEAD -3.1
+SIGNAL pkA-authors n 1024 links inside 98749 | strength 29.9 (sine part 0.3) | amplitude agreement 0.46 | right settled median 6778 best 6779 cc 0.69 | random median 5691 sd 70.2 best of 256 6744 | LEAD 15.5
+SIGNAL pkA-ours n 1024 links inside 202903 | strength 34.5 (sine part 1.4) | amplitude agreement 0.49 | right settled median 9399 best 9400 cc 0.70 | random median 7939 sd 97.0 best of 256 9399 | LEAD 15.1
+SIGNAL pkB2-authors n 1024 links inside 140100 | strength 33.8 (sine part -0.3) | amplitude agreement 0.60 | right settled median 4077 best 4082 cc 0.67 | random median 4075 sd 51.8 best of 256 4201 | LEAD 0.0
+SIGNAL pkB2-ours n 1024 links inside 161747 | strength 33.1 (sine part 0.8) | amplitude agreement 0.75 | right settled median 6477 best 6509 cc 0.50 | random median 6429 sd 33.2 best of 256 6526 | LEAD 1.4
+SIGNAL pkA-authors-SCRAMBLED n 1024 links inside 107293 | strength 1.0 (sine part 0.4) | amplitude agreement 0.43 | right settled median 4276 best 4337 cc 0.12 | random median 4356 sd 19.8 best of 256 4425 | LEAD -4.1
+SIGNAL pkB2-authors-SCRAMBLED n 1024 links inside 149569 | strength 3.1 (sine part 1.3) | amplitude agreement 0.60 | right settled median 3230 best 3275 cc 0.14 | random median 3302 sd 15.9 best of 256 3356 | LEAD -4.5
+SIGNAL lys-ours n 1024 links inside 254162 | strength 28.9 (sine part -1.8) | amplitude agreement 0.80 | right settled median 5665 best 5694 cc 0.50 | random median 5654 sd 26.8 best of 256 5737 | LEAD 0.4
+SIGNAL pkA-authors-refinedref n 1024 links inside 98749 | strength 44.4 (sine part 1.0) | amplitude agreement 0.72 | right settled median 6778 best 6779 cc 0.84 | random median 5691 sd 70.2 best of 256 6744 | LEAD 15.5
+SIGNAL pkA-ours-refinedref n 1024 links inside 202903 | strength 54.2 (sine part 1.1) | amplitude agreement 0.69 | right settled median 9399 best 9400 cc 0.85 | random median 7939 sd 97.0 best of 256 9399 | LEAD 15.1
+ALLDONE

@@ -1,0 +1,9 @@
+2048 starts, best 5757 421 s
+4096 starts, best 5757 830 s
+6144 starts, best 5757 1250 s
+8192 starts, best 5757 1686 s
+10240 starts, best 5757 2111 s
+12288 starts, best 5757 2536 s
+14336 starts, best 5768 3001 s
+16384 starts, best 5768 3389 s
+RESULT Q3.pkl real starts 16384 best 8 [5768. 5757. 5753. 5750. 5750. 5749. 5745. 5744.] median 5654 sd 26.7 | agreement of best 8 with winner [1.   0.05 0.06 0.02 0.07 0.04 0.05 0.02] | same answer: 1 of best 8, 1 of best 64 | best outside group 5757 | lead over best outside group 0.4 sd | NOT RECOGNISED 3389 s

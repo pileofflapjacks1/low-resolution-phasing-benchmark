@@ -1,0 +1,2 @@
+q7f3000.pkl scr core 128 links 2519 exact right score -44, relaxed 478 (cc 0.21) | search 76800 best 497 median 475 cc of best -0.05 right-like 0, first at rank None best cc 0.36 mean cc top100 0.006 117 s
+q7f3000.pkl scr core 192 links 6803 exact right score -39, relaxed 865 (cc 0.18) | search 76800 best 921 median 880 cc of best 0.11 right-like 0, first at rank None best cc 0.28 mean cc top100 0.038 230 s

@@ -1,0 +1,98 @@
+SEARCH a1_24_0.pkl n 1024 starts 3072 best 4215 median 4060 sd 18.7 same in best 8: 1, best 64: 1, lead 4.7 sd RECOGNISED 224 s
+JUDGE a1_24_0.pkl top 0.74 recognised right in best 64: 1 | from right phases: best 4224 median 4222 cc 0.73 | best wrong answer 4127 | SOLVED
+SEARCH a2_16_0.pkl n 1024 starts 4096 best 3613 median 3490 sd 17.4 same in best 8: 1, best 64: 3, lead 0.5 sd not recognised 316 s
+JUDGE a2_16_0.pkl top 0.54 not recognised right in best 64: 5 | from right phases: best 3627 median 3622 cc 0.61 | best wrong answer 3604 | not solved
+SEARCH a1_20_0.pkl n 1024 starts 4096 best 2822 median 2774 sd 12.7 same in best 8: 1, best 64: 1, lead 0.0 sd not recognised 209 s
+JUDGE a1_20_0.pkl top 0.07 not recognised right in best 64: 0 | from right phases: best 2806 median 2796 cc 0.49 | best wrong answer 2822 | not solved
+SEARCH a2_12_0.pkl n 1024 starts 4096 best 3595 median 3534 sd 16.8 same in best 8: 1, best 64: 1, lead 0.0 sd not recognised 249 s
+JUDGE a2_12_0.pkl top 0.10 not recognised right in best 64: 0 | from right phases: best 3573 median 3564 cc 0.56 | best wrong answer 3595 | not solved
+SEARCH a1_16_0.pkl n 1024 starts 4096 best 3439 median 3387 sd 15.3 same in best 8: 1, best 64: 1, lead 0.3 sd not recognised 177 s
+JUDGE a1_16_0.pkl top 0.07 not recognised right in best 64: 0 | from right phases: best 3422 median 3403 cc 0.52 | best wrong answer 3439 | not solved
+SEARCH a2_20_0.pkl n 1024 starts 512 best 5317 median 4863 sd 138.7 same in best 8: 8, best 64: 49, lead 0.2 sd RECOGNISED 50 s
+JUDGE a2_20_0.pkl top 0.78 recognised right in best 64: 63 | from right phases: best 5311 median 5303 cc 0.78 | best wrong answer 5157 | SOLVED
+SEARCH a1_28_0.pkl n 1024 starts 512 best 5216 median 4647 sd 48.3 same in best 8: 3, best 64: 3, lead 10.4 sd RECOGNISED 45 s
+JUDGE a1_28_0.pkl top 0.79 recognised right in best 64: 3 | from right phases: best 5221 median 5220 cc 0.80 | best wrong answer 4716 | SOLVED
+SEARCH a2_8_0.pkl n 1024 starts 4096 best 2778 median 2737 sd 12.9 same in best 8: 1, best 64: 1, lead 0.0 sd not recognised 216 s
+JUDGE a2_8_0.pkl top 0.14 not recognised right in best 64: 0 | from right phases: best 2725 median 2700 cc 0.35 | best wrong answer 2778 | not solved
+SEARCH a1_12_0.pkl n 1024 starts 4096 best 3453 median 3389 sd 17.4 same in best 8: 1, best 64: 1, lead 0.0 sd not recognised 153 s
+JUDGE a1_12_0.pkl top 0.12 not recognised right in best 64: 0 | from right phases: best 3410 median 3402 cc 0.43 | best wrong answer 3453 | not solved
+SEARCH a1_24_1.pkl n 1024 starts 512 best 4778 median 4433 sd 31.1 same in best 8: 2, best 64: 2, lead 8.4 sd RECOGNISED 37 s
+JUDGE a1_24_1.pkl top 0.78 recognised right in best 64: 2 | from right phases: best 4781 median 4778 cc 0.78 | best wrong answer 4516 | SOLVED
+SEARCH a2_16_1.pkl n 1024 starts 512 best 4591 median 4324 sd 36.1 same in best 8: 4, best 64: 5, lead 1.5 sd RECOGNISED 46 s
+JUDGE a2_16_1.pkl top 0.71 recognised right in best 64: 9 | from right phases: best 4597 median 4594 cc 0.69 | best wrong answer 4479 | SOLVED
+SEARCH a1_20_1.pkl n 1024 starts 4096 best 4120 median 4046 sd 18.0 same in best 8: 1, best 64: 1, lead 0.8 sd not recognised 250 s
+JUDGE a1_20_1.pkl top 0.14 not recognised right in best 64: 0 | from right phases: best 4240 median 4239 cc 0.76 | best wrong answer 4120 | not solved
+SEARCH a2_12_1.pkl n 1024 starts 3072 best 3644 median 3531 sd 17.4 same in best 8: 5, best 64: 5, lead 1.2 sd RECOGNISED 192 s
+JUDGE a2_12_1.pkl top 0.51 recognised right in best 64: 4 | from right phases: best 3649 median 3644 cc 0.64 | best wrong answer 3632 | SOLVED
+SEARCH a1_16_1.pkl n 1024 starts 4096 best 2901 median 2854 sd 12.6 same in best 8: 1, best 64: 1, lead 0.1 sd not recognised 164 s
+JUDGE a1_16_1.pkl top 0.08 not recognised right in best 64: 0 | from right phases: best 2847 median 2817 cc 0.30 | best wrong answer 2901 | not solved
+SEARCH a2_20_1.pkl n 1024 starts 1024 best 4475 median 4235 sd 35.4 same in best 8: 3, best 64: 3, lead 0.6 sd RECOGNISED 78 s
+JUDGE a2_20_1.pkl top 0.64 recognised right in best 64: 14 | from right phases: best 4488 median 4482 cc 0.73 | best wrong answer 4446 | SOLVED
+SEARCH a1_28_1.pkl n 1024 starts 512 best 5012 median 4674 sd 85.1 same in best 8: 8, best 64: 33, lead 2.4 sd RECOGNISED 39 s
+JUDGE a1_28_1.pkl top 0.78 recognised right in best 64: 33 | from right phases: best 5012 median 5002 cc 0.79 | best wrong answer 4806 | SOLVED
+SEARCH a2_8_1.pkl n 1024 starts 4096 best 3219 median 3172 sd 13.4 same in best 8: 1, best 64: 1, lead 0.1 sd not recognised 193 s
+JUDGE a2_8_1.pkl top 0.09 not recognised right in best 64: 0 | from right phases: best 3199 median 3193 cc 0.40 | best wrong answer 3219 | not solved
+SEARCH a1_12_1.pkl n 1024 starts 4096 best 3483 median 3427 sd 16.2 same in best 8: 1, best 64: 1, lead 0.0 sd not recognised 166 s
+JUDGE a1_12_1.pkl top 0.10 not recognised right in best 64: 0 | from right phases: best 3498 median 3479 cc 0.47 | best wrong answer 3483 | not solved
+SEARCH a1_24_0s.pkl n 1024 starts 4096 best 3570 median 3509 sd 15.5 same in best 8: 1, best 64: 1, lead 0.6 sd not recognised 281 s
+JUDGE a1_24_0s.pkl top 0.07 not recognised right in best 64: 0 | from right phases: best 3497 median 3449 cc 0.16 | best wrong answer 3570 | not solved
+SEARCH a2_12_0s.pkl n 1024 starts 4096 best 3302 median 3246 sd 16.5 same in best 8: 1, best 64: 1, lead 0.3 sd not recognised 290 s
+JUDGE a2_12_0s.pkl top 0.06 not recognised right in best 64: 0 | from right phases: best 3209 median 3167 cc 0.17 | best wrong answer 3302 | not solved
+SEARCH a1_16_0s.pkl n 1024 starts 4096 best 3073 median 3017 sd 13.5 same in best 8: 1, best 64: 1, lead 0.3 sd not recognised 186 s
+JUDGE a1_16_0s.pkl top 0.06 not recognised right in best 64: 0 | from right phases: best 3000 median 2960 cc 0.10 | best wrong answer 3073 | not solved
+SEARCH a2_20_0s.pkl n 1024 starts 4096 best 4162 median 4085 sd 20.1 same in best 8: 1, best 64: 1, lead 0.4 sd not recognised 455 s
+JUDGE a2_20_0s.pkl top 0.10 not recognised right in best 64: 0 | from right phases: best 4046 median 4021 cc 0.19 | best wrong answer 4162 | not solved
+SEARCH a1_24_2.pkl n 1024 starts 512 best 4337 median 4161 sd 35.3 same in best 8: 8, best 64: 10, lead 1.8 sd RECOGNISED 37 s
+JUDGE a1_24_2.pkl top 0.66 recognised right in best 64: 13 | from right phases: best 4336 median 4332 cc 0.67 | best wrong answer 4248 | SOLVED
+SEARCH a2_16_2.pkl n 1024 starts 512 best 4342 median 4072 sd 56.0 same in best 8: 8, best 64: 14, lead 0.5 sd RECOGNISED 47 s
+JUDGE a2_16_2.pkl top 0.61 recognised right in best 64: 19 | from right phases: best 4337 median 4331 cc 0.67 | best wrong answer 4284 | SOLVED
+SEARCH a1_20_2.pkl n 1024 starts 512 best 4490 median 4245 sd 22.4 same in best 8: 1, best 64: 1, lead 8.5 sd RECOGNISED 33 s
+JUDGE a1_20_2.pkl top 0.80 recognised right in best 64: 1 | from right phases: best 4524 median 4522 cc 0.82 | best wrong answer 4300 | SOLVED
+SEARCH a2_12_2.pkl n 1024 starts 4096 best 3840 median 3774 sd 18.6 same in best 8: 1, best 64: 1, lead 0.0 sd not recognised 267 s
+JUDGE a2_12_2.pkl top 0.07 not recognised right in best 64: 0 | from right phases: best 3836 median 3819 cc 0.62 | best wrong answer 3840 | not solved
+SEARCH a1_16_2.pkl n 1024 starts 4096 best 3900 median 3833 sd 19.5 same in best 8: 1, best 64: 1, lead 0.3 sd not recognised 199 s
+JUDGE a1_16_2.pkl top 0.09 not recognised right in best 64: 0 | from right phases: best 3867 median 3863 cc 0.63 | best wrong answer 3900 | not solved
+SEARCH a2_20_2.pkl n 1024 starts 512 best 4639 median 4329 sd 35.6 same in best 8: 4, best 64: 4, lead 1.8 sd RECOGNISED 66 s
+JUDGE a2_20_2.pkl top 0.64 recognised right in best 64: 6 | from right phases: best 4652 median 4647 cc 0.65 | best wrong answer 4381 | SOLVED
+SEARCH a1_28_2.pkl n 1024 starts 512 best 5038 median 4495 sd 120.1 same in best 8: 8, best 64: 26, lead 3.8 sd RECOGNISED 46 s
+JUDGE a1_28_2.pkl top 0.81 recognised right in best 64: 26 | from right phases: best 5038 median 5037 cc 0.81 | best wrong answer 4582 | SOLVED
+SEARCH a2_8_2.pkl n 1024 starts 4096 best 2444 median 2406 sd 11.3 same in best 8: 1, best 64: 1, lead 0.1 sd not recognised 224 s
+JUDGE a2_8_2.pkl top 0.06 not recognised right in best 64: 0 | from right phases: best 2406 median 2377 cc 0.34 | best wrong answer 2444 | not solved
+SEARCH a1_12_2.pkl n 1024 starts 4096 best 2851 median 2809 sd 12.5 same in best 8: 1, best 64: 1, lead 0.2 sd not recognised 182 s
+JUDGE a1_12_2.pkl top 0.07 not recognised right in best 64: 0 | from right phases: best 2785 median 2770 cc 0.42 | best wrong answer 2851 | not solved
+SEARCH a1_24_3.pkl n 1024 starts 4096 best 3860 median 3797 sd 16.7 same in best 8: 1, best 64: 1, lead 0.2 sd not recognised 251 s
+JUDGE a1_24_3.pkl top 0.09 not recognised right in best 64: 0 | from right phases: best 3940 median 3934 cc 0.74 | best wrong answer 3860 | not solved
+SEARCH a2_16_3.pkl n 1024 starts 4096 best 3791 median 3731 sd 17.6 same in best 8: 1, best 64: 1, lead 0.4 sd not recognised 344 s
+JUDGE a2_16_3.pkl top 0.07 not recognised right in best 64: 0 | from right phases: best 3745 median 3733 cc 0.50 | best wrong answer 3791 | not solved
+SEARCH a1_20_3.pkl n 1024 starts 4096 best 3886 median 3812 sd 17.5 same in best 8: 1, best 64: 1, lead 1.1 sd not recognised 211 s
+JUDGE a1_20_3.pkl top 0.57 not recognised right in best 64: 1 | from right phases: best 3942 median 3938 cc 0.66 | best wrong answer 3866 | not solved
+SEARCH a2_12_3.pkl n 1024 starts 4096 best 3693 median 3635 sd 16.4 same in best 8: 1, best 64: 1, lead 0.4 sd not recognised 248 s
+JUDGE a2_12_3.pkl top 0.11 not recognised right in best 64: 0 | from right phases: best 3707 median 3701 cc 0.63 | best wrong answer 3693 | not solved
+SEARCH a1_16_3.pkl n 1024 starts 4096 best 3098 median 3047 sd 13.0 same in best 8: 1, best 64: 1, lead 0.1 sd not recognised 184 s
+JUDGE a1_16_3.pkl top 0.09 not recognised right in best 64: 0 | from right phases: best 3034 median 3020 cc 0.50 | best wrong answer 3098 | not solved
+SEARCH a2_20_3.pkl n 1024 starts 512 best 4706 median 4480 sd 23.0 same in best 8: 1, best 64: 1, lead 6.1 sd RECOGNISED 58 s
+JUDGE a2_20_3.pkl top 0.62 recognised right in best 64: 1 | from right phases: best 4747 median 4743 cc 0.72 | best wrong answer 4564 | SOLVED
+SEARCH a1_28_3.pkl n 1024 starts 512 best 4875 median 4513 sd 156.6 same in best 8: 8, best 64: 64, lead 99.0 sd RECOGNISED 47 s
+JUDGE a1_28_3.pkl top 0.79 recognised right in best 64: 64 | from right phases: best 4876 median 4874 cc 0.79 | best wrong answer nan | SOLVED
+SEARCH a2_8_3.pkl n 1024 starts 4096 best 2489 median 2444 sd 12.2 same in best 8: 2, best 64: 2, lead 0.4 sd not recognised 294 s
+JUDGE a2_8_3.pkl top 0.06 not recognised right in best 64: 0 | from right phases: best 2423 median 2398 cc 0.34 | best wrong answer 2489 | not solved
+SEARCH a1_12_3.pkl n 1024 starts 4096 best 2797 median 2753 sd 13.0 same in best 8: 1, best 64: 1, lead 0.2 sd not recognised 199 s
+JUDGE a1_12_3.pkl top 0.07 not recognised right in best 64: 0 | from right phases: best 2739 median 2719 cc 0.40 | best wrong answer 2797 | not solved
+SEARCH a1_24_4.pkl n 1024 starts 4096 best 3949 median 3878 sd 17.0 same in best 8: 1, best 64: 1, lead 0.2 sd not recognised 250 s
+JUDGE a1_24_4.pkl top 0.12 not recognised right in best 64: 0 | from right phases: best 3992 median 3990 cc 0.69 | best wrong answer 3949 | not solved
+SEARCH a2_16_4.pkl n 1024 starts 4096 best 4038 median 3949 sd 18.4 same in best 8: 1, best 64: 1, lead 1.1 sd not recognised 292 s
+JUDGE a2_16_4.pkl top 0.44 not recognised right in best 64: 0 | from right phases: best 4046 median 4034 cc 0.60 | best wrong answer 4038 | not solved
+SEARCH a1_20_4.pkl n 1024 starts 2048 best 3896 median 3778 sd 17.6 same in best 8: 1, best 64: 1, lead 3.0 sd RECOGNISED 128 s
+JUDGE a1_20_4.pkl top 0.61 recognised right in best 64: 1 | from right phases: best 3975 median 3968 cc 0.74 | best wrong answer 3843 | SOLVED
+SEARCH a2_12_4.pkl n 1024 starts 1024 best 4158 median 3941 sd 33.3 same in best 8: 3, best 64: 4, lead 0.4 sd RECOGNISED 62 s
+JUDGE a2_12_4.pkl top 0.58 recognised right in best 64: 14 | from right phases: best 4157 median 4151 cc 0.64 | best wrong answer 4136 | SOLVED
+SEARCH a1_16_4.pkl n 1024 starts 4096 best 3327 median 3280 sd 14.7 same in best 8: 1, best 64: 1, lead 0.2 sd not recognised 227 s
+JUDGE a1_16_4.pkl top 0.07 not recognised right in best 64: 0 | from right phases: best 3295 median 3268 cc 0.45 | best wrong answer 3327 | not solved
+SEARCH a2_20_4.pkl n 1024 starts 512 best 4760 median 4341 sd 92.5 same in best 8: 8, best 64: 28, lead 0.7 sd RECOGNISED 72 s
+JUDGE a2_20_4.pkl top 0.72 recognised right in best 64: 34 | from right phases: best 4761 median 4758 cc 0.75 | best wrong answer 4561 | SOLVED
+SEARCH a1_28_4.pkl n 1024 starts 512 best 4811 median 4352 sd 62.1 same in best 8: 8, best 64: 9, lead 6.3 sd RECOGNISED 47 s
+JUDGE a1_28_4.pkl top 0.80 recognised right in best 64: 9 | from right phases: best 4812 median 4810 cc 0.80 | best wrong answer 4418 | SOLVED
+SEARCH a2_8_4.pkl n 1024 starts 4096 best 2130 median 2092 sd 10.5 same in best 8: 1, best 64: 1, lead 0.5 sd not recognised 274 s
+JUDGE a2_8_4.pkl top 0.10 not recognised right in best 64: 0 | from right phases: best 2071 median 2041 cc 0.23 | best wrong answer 2130 | not solved
+SEARCH a1_12_4.pkl n 1024 starts 4096 best 2862 median 2808 sd 13.2 same in best 8: 1, best 64: 1, lead 0.6 sd not recognised 165 s
+JUDGE a1_12_4.pkl top 0.08 not recognised right in best 64: 0 | from right phases: best 2827 median 2804 cc 0.33 | best wrong answer 2862 | not solved

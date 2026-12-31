@@ -1,0 +1,9 @@
+centric phases off their allowed values by at most 0.000
+ans51.npz recognised | starts 3072 | winner score 3558 map cc 0.762 phase error 27.2 deg | ceiling with right phases 0.953 | mirror image 0.139 | next seven [0.07 0.05 0.03 0.08 0.01 0.08 0.04] | starts right in best 64: 1
+centric phases off their allowed values by at most 0.000
+ans52.npz recognised | starts 1024 | winner score 3558 map cc 0.758 phase error 27.8 deg | ceiling with right phases 0.953 | mirror image 0.139 | next seven [0.77 0.06 0.06 0.09 0.04 0.01 0.11] | starts right in best 64: 2
+centric phases off their allowed values by at most 0.000
+ansS51.npz not recognised | starts 4096 | winner score 3033 map cc 0.089 phase error 83.3 deg | ceiling with right phases 0.952 | mirror image 0.039 | next seven [0.03 0.02 0.1  0.03 0.08 0.   0.01] | starts right in best 64: 0
+ansA61.npz recognised | starts 1024 | winner score 6779 map cc 0.690 phase error 28.6 deg | ceiling with right phases 0.872 | mirror image 0.129 | next seven [0.7  0.69 0.69 0.69 0.69 0.68 0.68] | starts right in best 64: 8
+ansA62.npz recognised | starts 1024 | winner score 6778 map cc 0.691 phase error 28.6 deg | ceiling with right phases 0.872 | mirror image 0.131 | next seven [0.69 0.09 0.06 0.03 0.03 0.05 0.03] | starts right in best 64: 2
+ansAS61.npz not recognised | starts 4096 | winner score 4444 map cc 0.015 phase error 88.5 deg | ceiling with right phases 0.862 | mirror image 0.027 | next seven [0.03 0.01 0.03 0.04 0.04 0.01 0.01] | starts right in best 64: 0

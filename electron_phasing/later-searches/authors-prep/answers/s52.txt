@@ -1,0 +1,2 @@
+lysF.pkl seed 52 starts 1024 best 8 [3558 3550 3342 3340 3340 3339 3339 3338] median 3291 sd 20.2 same: 2 of 8, 2 of 64, lead 10.7 RECOGNISED 267 s
+END

@@ -1,0 +1,5 @@
+t_24_3 ordinary 2048 starts: top 4673 median 4244, cc of top 0.81, right starts 18
+
+real	3m54.940s
+user	11m55.313s
+sys	0m0.212s

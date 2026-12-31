@@ -1,0 +1,18 @@
+hold/loc 64:0.31 83:0.31 107:0.28 139:0.26 180:0.28 234:0.31 304:0.34 395:0.37 513:0.39 666:0.42 865:0.45 1024:0.47 18 s
+['crambin:t_24_3', 'crambin', 'peel', '64', '1600', '8192', 'total', '1', 'set=.7,.95,.5,150,1024', 'fin', 'scr']
+64 kept 8192 score 153 cc: mean 0.273 top 0.43, >=.5: 0.00%, cc of best score 0.26 27 s
+83 kept 6829 score 212 cc: mean 0.242 top 0.36, >=.5: 0.00%, cc of best score 0.21 29 s
+107 kept 5716 score 280 cc: mean 0.217 top 0.36, >=.5: 0.00%, cc of best score 0.24 31 s
+139 kept 4759 score 406 cc: mean 0.193 top 0.30, >=.5: 0.00%, cc of best score 0.18 35 s
+180 kept 3972 score 577 cc: mean 0.178 top 0.32, >=.5: 0.00%, cc of best score 0.20 40 s
+234 kept 3305 score 798 cc: mean 0.163 top 0.31, >=.5: 0.00%, cc of best score 0.12 47 s
+304 kept 2752 score 1075 cc: mean 0.125 top 0.24, >=.5: 0.00%, cc of best score 0.12 56 s
+395 kept 2291 score 1447 cc: mean 0.110 top 0.21, >=.5: 0.00%, cc of best score 0.14 71 s
+513 kept 1908 score 1932 cc: mean 0.099 top 0.22, >=.5: 0.00%, cc of best score 0.09 91 s
+666 kept 1024 score 2563 cc: mean 0.088 top 0.13, >=.5: 0.00%, cc of best score 0.13 119 s
+865 kept 1024 score 3297 cc: mean 0.084 top 0.13, >=.5: 0.00%, cc of best score 0.13 144 s
+1024 kept 256 score 3846 cc: mean 0.078 top 0.12, >=.5: 0.00%, cc of best score 0.10 177 s
+1024 kept 256 score 3846 cc: mean 0.078 top 0.13, >=.5: 0.00%, cc of best score 0.07 194 s
+1024 kept 256 score 3847 cc: mean 0.078 top 0.12, >=.5: 0.00%, cc of best score 0.05 210 s
+1024 kept 256 score 3846 cc: mean 0.076 top 0.12, >=.5: 0.00%, cc of best score 0.08 226 s
+ANSWER crambin:t_24_3 scr seed 1 n 1024 score 3846, median 3827 share of final population agreeing with it (>0.7) 0.05 | map correlation with known structure 0.08, phase error -1 deg, other hand 0.08 230 s
