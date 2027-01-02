@@ -1,0 +1,4 @@
+lysozyme n 1024 entries 460654 right phases raw: L 2362 V 4770 best scale 0.50 G 585
+lysozyme ka 0.0 right settled J 3554 G 1074 scale 0.60 stays right 0.81 | random J 3243 +- 20.6 best 3303, G 861 +- 13.0 best 897, scale 0.53 | LEAD J 15.0 G 16.4, over best 20%
+lysozyme ka 0.5 right settled J 2178 G 1175 scale 0.69 stays right 0.84 | random J 1849 +- 18.2 best 1884, G 968 +- 11.4 best 994, scale 0.63 | LEAD J 18.0 G 18.2, over best 18%
+lysozyme ka 1.0 right settled J 898 G 1082 scale 0.71 stays right 0.81 | random J 581 +- 39.6 best 657, G 840 +- 24.0 best 887, scale 0.64 | LEAD J 8.0 G 10.1, over best 22%

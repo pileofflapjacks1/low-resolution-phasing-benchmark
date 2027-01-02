@@ -1,0 +1,3 @@
+pkA n 1024 entries 291818 right phases raw: L 3540 V 9140 best scale 0.39 G 686
+pkA ka 0.0 right settled J 6775 G 2176 scale 0.64 stays right 0.81 | random J 5617 +- 113.8 best 6776, G 1397 +- 75.9 best 2177, scale 0.50 | LEAD J 10.2 G 10.3, over best -0%
+pkA ka 0.5 right settled J 4293 G 2352 scale 0.71 stays right 0.82 | random J 3006 +- 33.6 best 3132, G 1533 +- 19.6 best 1607, scale 0.58 | LEAD J 38.4 G 41.7, over best 46%

@@ -1,0 +1,1 @@
+lysozyme n 1024 entries 460654 right phases raw: L 2362 V 4770 best scale 0.50 G 585

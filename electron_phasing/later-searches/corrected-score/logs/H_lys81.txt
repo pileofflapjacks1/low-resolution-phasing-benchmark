@@ -1,0 +1,1 @@
+lysF.pkl  seed 81 starts 1024 best 8 [1165  993  993  992  992  989  988  988] median 951 sd 15.7 same: 1 of 8, 1 of 64, lead 11.0 RECOGNISED all-equal -0.03 210 s

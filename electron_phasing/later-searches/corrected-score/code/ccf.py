@@ -1,0 +1,2 @@
+"""ccf.py weights truth answer SG : saved answer against the right phases (I23 fake: one origin)"""
+import sys,pickle,numpy as np; P=pickle.load(open(sys.argv[1],'rb')); t=np.load(sys.argv[2]); d=np.load(sys.argv[3]); o=d['o']; z0=t[:,0]+1j*t[:,1]; w=P['F'][o]*t[:,2]; w/=w.sum(); c=[(w*(d['Z'][:,i]*z0.conj()).real).sum() for i in range(8)]; print('weighted phase agreement of best 8',np.round(c,2),'mean phase error of winner %.0f deg'%((w*np.degrees(abs(np.angle(d['Z'][:,0]*z0.conj())))).sum()))

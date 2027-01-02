@@ -1,0 +1,1 @@
+from lsq import *; P,o,E,S=load('/home/user/sc/w/pkB2_a.pkl','/home/user/sc/w/pkB2F.pkl'); t=np.load('/home/user/sc/w/truth_pkB2.npy'); z=(t[:,0]+1j*t[:,1])[:,None]*np.ones(16); L=S.val(z)[0][0]; r=np.concatenate([S.val(E.rand(i)[:,:16])[0] for i in range(20)]); print('strength of right phases %.1f random spreads (7skx)'%((L-r.mean())/r.std()))

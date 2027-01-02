@@ -1,0 +1,4 @@
+sim4 n 1024 entries 437707 right phases raw: L 6269 V 21194 best scale 0.30 G 927
+sim4 ka 0.0 right settled J 11940 G 2736 scale 0.46 stays right 0.52 | random J 12014 +- 76.7 best 12192, G 2684 +- 36.3 best 2783, scale 0.45 | LEAD J -1.0 G 1.4, over best -2%
+sim4 ka 0.5 right settled J 5453 G 2727 scale 0.51 stays right 0.39 | random J 5146 +- 156.4 best 5494, G 2574 +- 77.1 best 2748, scale 0.49 | LEAD J 2.0 G 2.0, over best -1%
+sim4 ka 1.0 right settled J -10139 G 18 scale 0.04 stays right 0.00 | random J -10235 +- 418.7 best -8964, G 13 +- 14.7 best 86, scale 0.03 | LEAD J 0.2 G 0.4, over best -79%

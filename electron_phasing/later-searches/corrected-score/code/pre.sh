@@ -1,0 +1,1 @@
+. /home/user/pk/code/env2.sh; cd /home/user/sc; for x in lys:P43212 pkB2:P43212 pap:P212121 pkA:P43212; do n=${x%:*}; python3 -W ignore auka.py $n /home/user/sc/w/$n > w/$n.log 2>&1; for s in "" s; do python3 -W ignore /home/user/cg/fixbase.py /home/user/sc/w/$n$s.pkl ${x#*:} /home/user/sc/w/$n${s}F.pkl >> w/$n.log 2>&1; done; done; echo done > w/pre.done

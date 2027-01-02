@@ -1,0 +1,4 @@
+pkB2_a.pkl x SCRAMBLED seed 91 starts 1024 best 8 [1063 1060 1058 1053 1052 1049 1048 1048] median 1004 sd 19.0 same: 1 of 8, 1 of 64, lead 0.2 not recognised all-equal -0.03 198 s
+pkB2_a.pkl x SCRAMBLED seed 91 starts 2048 best 8 [1069 1063 1060 1058 1054 1053 1052 1051] median 1004 sd 18.9 same: 1 of 8, 1 of 64, lead 0.4 not recognised all-equal 0.05 355 s
+pkB2_a.pkl x SCRAMBLED seed 91 starts 3072 best 8 [1069 1063 1060 1058 1055 1054 1054 1053] median 1004 sd 19.0 same: 1 of 8, 1 of 64, lead 0.4 not recognised all-equal 0.05 510 s
+pkB2_a.pkl x SCRAMBLED seed 91 starts 4096 best 8 [1069 1063 1060 1058 1055 1054 1054 1054] median 1004 sd 19.0 same: 1 of 8, 1 of 64, lead 0.4 not recognised all-equal 0.05 660 s

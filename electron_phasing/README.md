@@ -16,9 +16,10 @@ Diffraction*, bioRxiv, December 2026, https://doi.org/10.64898/2026.12.21.775898
 | Crambin, two halves of 20 crystals (first planned test) | Failed |
 | Crambin, two separate image sets, each solved from random phases | Maps agree at 0.78 (scrambled 0.07) |
 | Proteinase K, collection B | Solved at 3.0 Å, after the search was retuned using the known phases |
+| Proteinase K, collection B, second half alone (not blind) | Not solved at first. Solved later with a corrected score (`later-searches/corrected-score/`) |
 | Proteinase K, collection A | Not solved at first. Solved later with thousands of starts (`later-searches/`) |
 | Lysozyme, second image set (not blind) | Solved with the preprint authors' weights (`later-searches/`) |
-| Papain | Too little signal, not searched (`later-searches/`) |
+| Papain | Too little signal. A later search with the corrected score did not solve it (`later-searches/`) |
 | Lysozyme, blind test, two attempts | Not solved |
 | Rough model plus the signal, against standard refinement | Better on crambin and proteinase K; failed its rules on lysozyme |
 
@@ -36,7 +37,7 @@ Diffraction*, bioRxiv, December 2026, https://doi.org/10.64898/2026.12.21.775898
 | `full-scattering/` | 60-beam calculation with known phases, and the corrected signal strengths |
 | `results/` | Phases of the two crambin solutions as CSV, and logs |
 | `review/` | Two checks run by the reviewing agents |
-| `later-searches/` | Work added on 31 December 2026: more starts, the authors' weights, a second lysozyme set, papain |
+| `later-searches/` | Work added from 31 December 2026: more starts, the authors' weights, a second lysozyme set, papain, a corrected score |
 
 The plans are working notes, kept as written, with dated corrections at the end. **Where they differ from the write-up, the write-up is right.**
 Two known cases: "all cases at 34 or below failed" was withdrawn, and the proteinase K density gain is 0.299, just under its 0.3 rule.

@@ -1,0 +1,4 @@
+f0.15.pkl  seed 91 starts 1024 best 8 [1658 1656 1654 1653 1652 1652 1652 1651] median 1594 sd 24.9 same: 1 of 8, 1 of 64, lead 0.1 not recognised all-equal 0.03 67 s
+f0.15.pkl  seed 91 starts 2048 best 8 [1673 1671 1660 1658 1658 1656 1655 1654] median 1594 sd 24.9 same: 1 of 8, 1 of 64, lead 0.1 not recognised all-equal 0.02 116 s
+f0.15.pkl  seed 91 starts 3072 best 8 [1673 1671 1663 1662 1660 1658 1658 1658] median 1594 sd 24.9 same: 1 of 8, 1 of 64, lead 0.1 not recognised all-equal 0.02 165 s
+f0.15.pkl  seed 91 starts 4096 best 8 [2350 1680 1673 1671 1663 1663 1662 1661] median 1594 sd 27.4 same: 1 of 8, 1 of 64, lead 24.4 RECOGNISED all-equal 0.01 215 s

@@ -1,0 +1,8 @@
+pkB2F.pkl  seed 81 starts 1024 best 8 [1333 1327 1324 1322 1320 1319 1318 1316] median 1251 sd 27.2 same: 1 of 8, 1 of 64, lead 0.2 not recognised all-equal 0.04 210 s
+pkB2F.pkl  seed 81 starts 2048 best 8 [1333 1329 1328 1328 1327 1324 1322 1320] median 1251 sd 27.5 same: 1 of 8, 1 of 64, lead 0.1 not recognised all-equal 0.04 374 s
+pkB2F.pkl  seed 81 starts 3072 best 8 [1341 1333 1329 1328 1328 1328 1327 1324] median 1252 sd 27.9 same: 1 of 8, 1 of 64, lead 0.3 not recognised all-equal 0.02 535 s
+pkB2F.pkl  seed 81 starts 4096 best 8 [1341 1333 1331 1329 1328 1328 1328 1327] median 1252 sd 27.9 same: 1 of 8, 1 of 64, lead 0.3 not recognised all-equal 0.02 708 s
+pkB2F.pkl  seed 81 starts 5120 best 8 [1341 1341 1333 1333 1331 1329 1328 1328] median 1251 sd 28.0 same: 1 of 8, 1 of 64, lead 0.0 not recognised all-equal -0.01 879 s
+pkB2F.pkl  seed 81 starts 6144 best 8 [1344 1341 1341 1333 1333 1331 1329 1328] median 1251 sd 27.9 same: 1 of 8, 1 of 64, lead 0.1 not recognised all-equal 0.07 1054 s
+pkB2F.pkl  seed 81 starts 7168 best 8 [1349 1345 1344 1341 1341 1333 1333 1331] median 1251 sd 27.7 same: 1 of 8, 1 of 64, lead 0.1 not recognised all-equal 0.03 1221 s
+pkB2F.pkl  seed 81 starts 8192 best 8 [1350 1349 1345 1344 1341 1341 1340 1333] median 1251 sd 27.8 same: 1 of 8, 1 of 64, lead 0.0 not recognised all-equal -0.03 1431 s
