@@ -1,0 +1,4 @@
+h1x_a.pkl x SCRAMBLED seed 321 starts 1024 best 8 [1111 1100 1098 1097 1096 1096 1095 1094] median 1050 sd 19.3 same: 1 of 8, 1 of 64, lead 0.6 not recognised all-equal 0.05 161 s
+h1x_a.pkl x SCRAMBLED seed 321 starts 2048 best 8 [1111 1107 1106 1104 1103 1102 1100 1100] median 1050 sd 19.6 same: 1 of 8, 1 of 64, lead 0.2 not recognised all-equal 0.05 288 s
+h1x_a.pkl x SCRAMBLED seed 321 starts 3072 best 8 [1112 1112 1111 1111 1107 1106 1104 1103] median 1050 sd 19.6 same: 1 of 8, 1 of 64, lead 0.0 not recognised all-equal 0.06 432 s
+h1x_a.pkl x SCRAMBLED seed 321 starts 4096 best 8 [1112 1112 1111 1111 1111 1107 1106 1104] median 1050 sd 19.6 same: 1 of 8, 1 of 64, lead 0.0 not recognised all-equal 0.06 572 s

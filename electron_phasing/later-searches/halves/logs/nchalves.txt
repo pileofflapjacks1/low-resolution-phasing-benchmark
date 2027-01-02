@@ -1,0 +1,9 @@
+A321 A_pkB2_91 shared 709 MAPS AGREE 0.613 phase difference 42 mirror 0.135
+A321 A_pkB2_92 shared 709 MAPS AGREE 0.634 phase difference 40 mirror 0.149
+A322 A_pkB2_91 shared 709 MAPS AGREE 0.605 phase difference 42 mirror 0.127
+A322 A_pkB2_92 shared 709 MAPS AGREE 0.572 phase difference 45 mirror 0.085
+pol321 pol91 shared 709 MAPS AGREE 0.710 phase difference 33 mirror 0.163
+pol321 pol92 shared 709 MAPS AGREE 0.748 phase difference 30 mirror 0.162
+pol322 pol91 shared 709 MAPS AGREE 0.729 phase difference 32 mirror 0.191
+pol322 pol92 shared 709 MAPS AGREE 0.777 phase difference 27 mirror 0.198
+scrambled: mean 0.051 largest 0.135

@@ -1,0 +1,1 @@
+pkB1_a.pkl pkB1F.pkl  seed 92 starts 1024 best 8 [2401 2390 2389 2333 2331 2277 2223 2168] median 1660 sd 66.9 same: 8 of 8, 10 of 64, lead 7.2 RECOGNISED all-equal 0.01 161 s

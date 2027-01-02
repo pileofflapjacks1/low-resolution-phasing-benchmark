@@ -1,0 +1,17 @@
+s0000 w1 29157 osc 0.5001 start -19.68 frame misfit 0.058 Ewald residual 2.9e-15 cell [ 67.68  67.94 107.65  90.27  89.68  90.58] mosaic 0.06
+s0001 w12 29195 osc 0.5000 start -19.71 frame misfit 0.105 Ewald residual 2.9e-15 cell [ 67.83  67.64 107.96  89.44  89.94  90.58] mosaic 0.06
+s0002 w13 29508 osc 0.5000 start -19.67 frame misfit 0.155 Ewald residual 2.9e-15 cell [ 68.18  67.65 108.26  89.67  90.17  89.47] mosaic 0.06
+s0003 a3 32786 osc 0.5100 start -0.00 frame misfit 0.072 Ewald residual 2.9e-15 cell [ 67.89  68.18 107.2   90.31  90.01  90.29] mosaic 0.06
+s0004 a6 14758 osc 0.5094 start 0.01 frame misfit 0.410 Ewald residual 2.9e-15 cell [ 66.63  67.6  105.62  89.6   89.94  90.35] mosaic 0.06
+s0005 a8 32306 osc 0.5100 start -0.00 frame misfit 0.098 Ewald residual 2.9e-15 cell [ 67.81  68.36 106.54  89.97  90.06  90.13] mosaic 0.06
+s0006 b6 31300 osc 0.5100 start 0.00 frame misfit 0.557 Ewald residual 2.9e-15 cell [ 67.06  67.4  105.08  90.29  90.27  89.59] mosaic 0.06
+s0007 c5 71912 osc 0.5100 start 1.53 frame misfit 0.360 Ewald residual 2.9e-15 cell [ 67.72  67.98 106.54  89.67  89.71  90.5 ] mosaic 0.06
+s0008 d4 70742 osc 0.5100 start -0.00 frame misfit 0.195 Ewald residual 2.9e-15 cell [ 67.11  68.21 107.34  90.07  89.77  89.87] mosaic 0.064
+cell (67.83381748440017, 67.83381748440017, 107.20344856714975, 90.0, 90.0, 90.0)
+calibrated 172000 spots 5367 families, thickness [1000. 1000. 1000. 1580. 1000. 1000. 1000.  630. 3970.] 1 s
+misfit R per series [0.22, 0.21, 0.19, 0.5, 0.61, 0.6, 0.32, 0.36, 0.23]
+No local crossing: s0004 [6, 9, -19] source row 10443
+No local crossing: s0004 [-8, -12, 25] source row 12257
+links 1315188 494 s
+/home/user/sc/w/pkB1F.pkl centric 1227 with base not 0: 706
+/home/user/sc/w/pkB1sF.pkl centric 1227 with base not 0: 706

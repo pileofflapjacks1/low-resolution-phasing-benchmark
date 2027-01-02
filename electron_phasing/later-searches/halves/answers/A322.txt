@@ -1,0 +1,1 @@
+h1x_a.pkl h1xF.pkl  seed 322 starts 1024 best 8 [1952 1740 1740 1738 1732 1728 1726 1724] median 1661 sd 28.3 same: 1 of 8, 1 of 64, lead 7.5 RECOGNISED all-equal -0.05 158 s
