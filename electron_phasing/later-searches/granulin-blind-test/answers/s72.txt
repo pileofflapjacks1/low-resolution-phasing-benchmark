@@ -1,0 +1,4 @@
+realf.pkl seed 72 starts 1024 best 8 [1448 1442 1441 1440 1437 1436 1436 1435] median 1389 sd 13.0 same: 1 of 8, 1 of 64, lead 0.4 not recognised 135 s
+realf.pkl seed 72 starts 2048 best 8 [1448 1442 1441 1441 1440 1438 1437 1436] median 1389 sd 12.5 same: 1 of 8, 1 of 64, lead 0.4 not recognised 241 s
+realf.pkl seed 72 starts 3072 best 8 [1458 1456 1455 1452 1448 1442 1442 1441] median 1389 sd 12.7 same: 4 of 8, 4 of 64, lead 0.5 RECOGNISED 318 s
+winner against all-phases-zero: -0.54

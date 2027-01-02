@@ -1,0 +1,3 @@
+"""prep.py table.pkl out : preprint authors' preparation, same code as for lysozyme (auk.py), for granulin: I23, a = 103.3 A, 248 residues of average composition"""
+import sys,os; IN,OUT=[os.path.abspath(p) for p in sys.argv[1:3]]; rest=sys.argv[3:]; src=open('/home/user/cg/auk.py').read().replace("if __name__=='__main__':","if 1:")
+src=src.replace("SETS=dict(","SETS=dict(gr=(IN,None,'I 2 3',(103.3,103.3,103.3),dict(C=1225,N=337,O=367,S=10),24),"); src=src.replace("a=angular_response(a,S,ix,th,3.0,4);","a=angular_response(a,S,ix,th,3.0,4); pickle.dump(a,open(sys.argv[2]+'_a.pkl','wb'));"); sys.argv=['auk','gr',OUT]+rest; exec(src)

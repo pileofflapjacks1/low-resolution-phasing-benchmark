@@ -1,0 +1,37 @@
+s0000 01 4608 osc 0.4996 start 0.01 frame misfit 0.039 Ewald residual 0.0e+00 cell [104.12 104.12 104.12  90.    90.    90.  ] mosaic 0.06
+s0001 02 5232 osc 0.4993 start 0.02 frame misfit 0.067 Ewald residual 0.0e+00 cell [103.98 103.98 103.98  90.    90.    90.  ] mosaic 0.06
+s0002 03 5458 osc 0.4993 start 0.02 frame misfit 0.102 Ewald residual 0.0e+00 cell [103.3 103.3 103.3  90.   90.   90. ] mosaic 0.06
+s0003 04 5434 osc 0.4999 start 0.01 frame misfit 0.044 Ewald residual 0.0e+00 cell [103.18 103.18 103.18  90.    90.    90.  ] mosaic 0.06
+s0004 05 1392 osc 0.5041 start 0.00 frame misfit 0.088 Ewald residual 0.0e+00 cell [103.27 103.27 103.27  90.    90.    90.  ] mosaic 0.06
+s0005 06 1346 osc 0.5002 start 0.00 frame misfit 0.020 Ewald residual 0.0e+00 cell [103.89 103.89 103.89  90.    90.    90.  ] mosaic 0.06
+s0006 07 2332 osc 0.4999 start -0.00 frame misfit 0.002 Ewald residual 0.0e+00 cell [103.2 103.2 103.2  90.   90.   90. ] mosaic 0.06
+s0007 08 2013 osc 0.5000 start -0.00 frame misfit 0.000 Ewald residual 0.0e+00 cell [103.21 103.21 103.21  90.    90.    90.  ] mosaic 0.06
+s0008 10 1310 osc 0.5000 start -0.00 frame misfit 0.000 Ewald residual 0.0e+00 cell [103.27 103.27 103.27  90.    90.    90.  ] mosaic 0.06
+s0009 11 4168 osc 0.5005 start -0.01 frame misfit 0.066 Ewald residual 0.0e+00 cell [103.68 103.68 103.68  90.    90.    90.  ] mosaic 0.06
+s0010 12 2569 osc 0.5029 start 0.01 frame misfit 0.062 Ewald residual 0.0e+00 cell [103.33 103.33 103.33  90.    90.    90.  ] mosaic 0.06
+s0011 13 2732 osc 0.5000 start 0.00 frame misfit 0.010 Ewald residual 0.0e+00 cell [103.04 103.04 103.04  90.    90.    90.  ] mosaic 0.06
+s0012 16 1287 osc 0.5000 start -0.00 frame misfit 0.342 Ewald residual 0.0e+00 cell [102.96 102.96 102.96  90.    90.    90.  ] mosaic 0.06
+s0013 17 2425 osc 0.5006 start 0.01 frame misfit 0.021 Ewald residual 0.0e+00 cell [103.17 103.17 103.17  90.    90.    90.  ] mosaic 0.06
+s0014 18 2479 osc 0.5020 start 0.00 frame misfit 0.129 Ewald residual 0.0e+00 cell [103.23 103.23 103.23  90.    90.    90.  ] mosaic 0.06
+s0015 19 3079 osc 0.5000 start 0.00 frame misfit 0.000 Ewald residual 0.0e+00 cell [103.32 103.32 103.32  90.    90.    90.  ] mosaic 0.06
+s0016 20 3353 osc 0.5021 start 0.01 frame misfit 0.114 Ewald residual 0.0e+00 cell [103.4 103.4 103.4  90.   90.   90. ] mosaic 0.06
+s0017 21 2868 osc 0.5016 start 0.01 frame misfit 0.036 Ewald residual 0.0e+00 cell [103.53 103.53 103.53  90.    90.    90.  ] mosaic 0.06
+s0018 22 3081 osc 0.5000 start 0.00 frame misfit 0.000 Ewald residual 0.0e+00 cell [103.27 103.27 103.27  90.    90.    90.  ] mosaic 0.06
+s0019 23 2045 osc 0.5010 start 0.00 frame misfit 0.056 Ewald residual 0.0e+00 cell [102.73 102.73 102.73  90.    90.    90.  ] mosaic 0.06
+s0020 24 2031 osc 0.5009 start 0.00 frame misfit 0.014 Ewald residual 0.0e+00 cell [102.84 102.84 102.84  90.    90.    90.  ] mosaic 0.06
+s0021 25 2499 osc 0.5015 start 0.01 frame misfit 0.058 Ewald residual 0.0e+00 cell [102.98 102.98 102.98  90.    90.    90.  ] mosaic 0.06
+s0022 26 1230 osc 0.5004 start 0.01 frame misfit 0.355 Ewald residual 0.0e+00 cell [103.13 103.13 103.13  90.    90.    90.  ] mosaic 0.06
+s0023 27 1311 osc 0.5021 start 0.00 frame misfit 0.016 Ewald residual 0.0e+00 cell [102.66 102.66 102.66  90.    90.    90.  ] mosaic 0.06
+s0024 28 1315 osc 0.5028 start 0.00 frame misfit 0.060 Ewald residual 0.0e+00 cell [102.59 102.59 102.59  90.    90.    90.  ] mosaic 0.06
+s0025 29 2932 osc 0.5000 start 0.00 frame misfit 0.013 Ewald residual 0.0e+00 cell [102.88 102.88 102.88  90.    90.    90.  ] mosaic 0.06
+s0026 30 2655 osc 0.5002 start 0.00 frame misfit 0.049 Ewald residual 0.0e+00 cell [102.77 102.77 102.77  90.    90.    90.  ] mosaic 0.06
+s0027 31 2719 osc 0.5001 start 0.00 frame misfit 0.039 Ewald residual 0.0e+00 cell [102.91 102.91 102.91  90.    90.    90.  ] mosaic 0.06
+s0028 32 2359 osc 0.5001 start 0.00 frame misfit 0.057 Ewald residual 0.0e+00 cell [102.97 102.97 102.97  90.    90.    90.  ] mosaic 0.06
+cell (103.3, 103.3, 103.3, 90.0, 90.0, 90.0)
+calibrated 50722 spots 3780 families, thickness [1000. 1000. 1000. 1000. 1000. 1000. 1000. 1000. 1000. 1000. 1000. 1000.
+ 1000. 1000. 1000. 1000. 1000. 1000. 1000. 1000. 1000. 1000. 1000. 1000.
+ 1000. 1000. 1000. 1000. 1000.] 0 s
+misfit R per series [0.3, 0.3, 0.32, 0.25, 0.22, 0.31, 0.34, 0.24, 0.19, 0.42, 0.44, 0.23, 0.37, 0.17, 0.23, 0.35, 0.67, 0.25, 0.24, 0.32, 0.23, 0.31, 0.39, 0.23, 0.28, 0.32, 0.33, 0.22, 0.24]
+links 427872 221 s
+../w/realf.pkl centric 458 with base not 0: 0
+../w/realsf.pkl centric 458 with base not 0: 0

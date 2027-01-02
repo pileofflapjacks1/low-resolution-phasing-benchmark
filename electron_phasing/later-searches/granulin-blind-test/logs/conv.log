@@ -1,0 +1,62 @@
+03 other file gv_03/convert.txt 309
+03 images 40 1 40  osc start first/last 0 19.5 phi 19.5 | dist, beam x y mm, width, time, type, size [('1350', '28.126', '38.626', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(85.1), np.float64(85.1), np.float64(85.0), np.float64(84.4), np.float64(84.4), np.float64(84.6)] max 1167 min 0
+01 other file gv_01/convert.txt 309
+01 images 40 1 40  osc start first/last 0 19.5 phi 19.5 | dist, beam x y mm, width, time, type, size [('1350', '27.846', '39.018', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.8), np.float64(86.9), np.float64(86.6), np.float64(86.8), np.float64(86.4), np.float64(86.5)] max 834 min 0
+02 other file gv_02/convert.txt 309
+02 images 40 1 40  osc start first/last 0 19.5 phi 19.5 | dist, beam x y mm, width, time, type, size [('1350', '28.126', '38.626', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.2), np.float64(86.4), np.float64(86.1), np.float64(86.3), np.float64(85.9), np.float64(85.8)] max 1256 min 0
+05 other file gv_05/convert.txt 385
+05 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.05', '34.678', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.7), np.float64(86.9), np.float64(86.8), np.float64(86.7), np.float64(86.6)] max 1550 min 0
+06 other file gv_06/convert.txt 385
+06 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('1700', '29.12', '35.756', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(85.8), np.float64(85.8), np.float64(86.6), np.float64(86.7), np.float64(86.4)] max 514 min 0
+04 other file gv_04/convert.txt 385
+04 images 40 1 40  osc start first/last 0 19.5 phi 19.5 | dist, beam x y mm, width, time, type, size [('3130', '29.372', '35.854', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(87.6), np.float64(87.5), np.float64(87.9), np.float64(88.1), np.float64(88.1), np.float64(87.9)] max 1796 min 0
+10 other file gv_10/convert.txt 359
+10 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.274', '36.288', '0.5', '2', 'unsigned_short', '4096')] | mean by image [np.float64(87.5), np.float64(87.7), np.float64(88.2), np.float64(88.2), np.float64(87.9)] max 1090 min 0
+07 other file gv_07/convert.txt 385
+07 images 40 1 40  osc start first/last 0 19.5 phi 19.5 | dist, beam x y mm, width, time, type, size [('1700', '29.12', '35.756', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(87.4), np.float64(87.3), np.float64(87.2), np.float64(87.3), np.float64(87.5), np.float64(87.1)] max 525 min 0
+08 other file gv_08/convert.txt 359
+08 images 40 1 40  osc start first/last 0 19.5 phi 19.5 | dist, beam x y mm, width, time, type, size [('3130', '29.12', '35.756', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(87.1), np.float64(88.1), np.float64(88.0), np.float64(87.4), np.float64(88.0), np.float64(87.8)] max 2143 min 5
+11 other file gv_11/convert.txt 359
+11 images 40 1 40  osc start first/last 0 19.5 phi 19.5 | dist, beam x y mm, width, time, type, size [('3130', '29.372', '36.4', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.6), np.float64(86.6), np.float64(86.2), np.float64(86.5), np.float64(86.4), np.float64(86.1)] max 620 min 0
+12 other file gv_12/convert.txt 359
+12 images 40 1 40  osc start first/last 0 19.5 phi 19.5 | dist, beam x y mm, width, time, type, size [('3130', '29.68', '36.4', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(83.6), np.float64(83.4), np.float64(82.9), np.float64(82.9), np.float64(82.4), np.float64(83.3)] max 866 min 1
+13 other file gv_13/convert.txt 359
+13 images 40 1 40  osc start first/last 0 19.5 phi 19.5 | dist, beam x y mm, width, time, type, size [('3130', '29.288', '36.4', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(87.8), np.float64(88.3), np.float64(88.0), np.float64(87.6), np.float64(87.8), np.float64(86.7)] max 1249 min 0
+15 other file gv_15/convert.txt 359
+15 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.498', '36.302', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.2), np.float64(85.8), np.float64(85.4), np.float64(85.2), np.float64(84.8)] max 930 min 0
+16 other file gv_16/convert.txt 359
+16 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.456', '36.26', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(85.8), np.float64(85.7), np.float64(85.8), np.float64(85.6), np.float64(85.5)] max 1565 min 0
+14 other file gv_14/convert.txt 359
+14 images 40 1 40  osc start first/last 0 19.5 phi 19.5 | dist, beam x y mm, width, time, type, size [('3130', '29.498', '36.302', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(85.4), np.float64(85.7), np.float64(85.1), np.float64(85.6), np.float64(84.6), np.float64(84.1)] max 816 min 0
+18 other file gv_18/convert.txt 359
+18 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.456', '36.26', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(84.7), np.float64(84.4), np.float64(84.9), np.float64(84.4), np.float64(84.3)] max 1375 min 0
+17 other file gv_17/convert.txt 359
+17 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.456', '36.26', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(87.2), np.float64(87.2), np.float64(87.6), np.float64(87.7), np.float64(87.8)] max 3018 min 0
+19 other file gv_19/convert.txt 359
+19 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.33', '36.33', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(87.3), np.float64(87.3), np.float64(87.0), np.float64(86.9), np.float64(86.6)] max 1906 min 0
+20 other file gv_20/convert.txt 359
+20 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.33', '36.33', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.2), np.float64(86.1), np.float64(85.6), np.float64(85.7), np.float64(85.6)] max 801 min 0
+21 other file gv_21/convert.txt 359
+21 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.596', '36.33', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.4), np.float64(87.0), np.float64(86.0), np.float64(86.1), np.float64(86.6)] max 986 min 0
+22 other file gv_22/convert.txt 363
+22 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130000', '29.3811', '36.232', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(83.8), np.float64(84.3), np.float64(84.0), np.float64(84.1), np.float64(83.8)] max 1198 min 0
+23 other file gv_23/convert.txt 359
+23 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.106', '36.68', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(88.2), np.float64(88.5), np.float64(88.6), np.float64(88.0), np.float64(88.1)] max 1005 min 0
+24 other file gv_24/convert.txt 359
+24 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.19', '36.638', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.6), np.float64(87.3), np.float64(87.3), np.float64(87.1), np.float64(87.1)] max 702 min 0
+26 other file gv_26/convert.txt 358
+26 images 9 1 9  osc start first/last 0 4 phi 4 | dist, beam x y mm, width, time, type, size [('3130', '29.358', '36.638', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(82.6), np.float64(81.8), np.float64(80.8)] max 476 min 0
+27 other file gv_27/convert.txt 358
+27 images 9 1 9  osc start first/last 0 4 phi 4 | dist, beam x y mm, width, time, type, size [('3130', '29.358', '36.638', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.1), np.float64(86.3), np.float64(85.7)] max 1575 min 0
+25 other file gv_25/convert.txt 359
+25 images 20 1 20  osc start first/last 0 9.5 phi 9.5 | dist, beam x y mm, width, time, type, size [('3130', '29.358', '36.638', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.8), np.float64(86.9), np.float64(86.8), np.float64(86.9), np.float64(86.7)] max 783 min 0
+28 other file gv_28/convert.txt 358
+28 images 9 1 9  osc start first/last 0 4 phi 4 | dist, beam x y mm, width, time, type, size [('3130', '29.414', '36.484', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.4), np.float64(86.5), np.float64(86.1)] max 676 min 0
+29 other file gv_29/convert.txt 358
+29 images 9 1 9  osc start first/last 0 4 phi 4 | dist, beam x y mm, width, time, type, size [('3130', '29.316', '36.722', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.8), np.float64(87.7), np.float64(86.9)] max 1586 min 0
+30 other file gv_30/convert.txt 358
+30 images 9 1 9  osc start first/last 0 4 phi 4 | dist, beam x y mm, width, time, type, size [('3130', '29.316', '36.722', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(85.8), np.float64(85.8), np.float64(85.4)] max 2151 min 0
+31 other file gv_31/convert.txt 358
+31 images 9 1 9  osc start first/last 0 4 phi 4 | dist, beam x y mm, width, time, type, size [('3130', '29.316', '36.722', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(85.0), np.float64(84.9), np.float64(84.8)] max 910 min 0
+32 other file gv_32/convert.txt 361
+32 images 9 1 9  osc start first/last 0 4 phi 4 | dist, beam x y mm, width, time, type, size [('3130000', '29.316', '36.722', '0.5', '1', 'unsigned_short', '4096')] | mean by image [np.float64(86.8), np.float64(87.1), np.float64(86.8)] max 879 min 0

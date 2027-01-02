@@ -1,0 +1,7 @@
+# d_grid.sh nn : other spot-finding settings and beam centres; best = most spots indexed; results in pr/nn/g
+. /home/user/ed/code/env.sh; export OMP_NUM_THREADS=1; r=$1; W=/home/user/gr/pr/$r/g; mkdir -p $W; cd $W; for s in 3_5,5 2_9,9 1.5_13,13; do dials.find_spots ../im.expt nproc=1 d_min=2.4 d_max=30 min_spot_size=3 gain=${s%_*} kernel_size=${s#*_} lookup.mask=/home/user/gr/bs.mask output.reflections=s$s.refl output.log=x.log >/dev/null 2>&1; done
+read S F < <(python -c "
+from dxtbx.model.experiment_list import ExperimentListFactory as E
+d=E.from_json_file('../im.expt',check_format=False)[0]; x,y=d.detector[0].get_ray_intersection_px(d.beam.get_s0()); print(round(y),round(x))")
+for s in 3_5,5 2_9,9 1.5_13,13; do for a in 0 -6 6; do for b in 0 -6 6; do n=${s%_*}_${a}_$b; dials.import /home/user/gr/img/gv_$r/*.img goniometer.axis=1,0,0 beam.probe=electron slow_fast_beam_centre=$((S+a)),$((F+b)) distance=${DI:-3130} geometry.detector.panel.trusted_range=-1,65534 output.experiments=i$n.expt output.log=x.log >/dev/null 2>&1
+timeout 20 dials.index i$n.expt s$s.refl unit_cell=103.3,103.3,103.3,90,90,90 space_group=I23 indexing.method=real_space_grid_search detector.fix=distance beam.fix=all max_lattices=1 output.experiments=$n.expt output.reflections=$n.refl output.log=$n.log > $n.out 2>&1; echo $r $s $a $b $(grep -A5 '% indexed' $n.out | tail -3 | head -1 | tr -d ' ') $(grep -A6 'RMSDs by exp' $n.out | tail -2 | head -1 | tr -d ' ') $(grep 'Unit cell' $n.out | tail -1 | cut -c1-24); done; done; done > grid.txt

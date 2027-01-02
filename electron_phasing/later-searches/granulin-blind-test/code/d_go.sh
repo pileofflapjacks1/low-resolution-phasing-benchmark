@@ -1,0 +1,8 @@
+# d_go.sh nn [axis] [tag] : import, spots, index in the known cubic cell; hints from the depositors' script
+. /home/user/ed/code/env.sh; export OMP_NUM_THREADS=1; n=$1; AX=${2:-1,0,0}; T=$3; mkdir -p /home/user/gr/pr/$n; cd /home/user/gr/pr/$n; F=/home/user/gr/img/gv_$n/gv_${n}_0001.img
+v(){ head -c 512 $F | strings | sed -n "s/^$1=\(.*\);/\1/p" | tr -d ' '; }
+read _ D B < <(grep "^$n " /home/user/gr/code/hints.txt); [ "${D:--}" = - ] && D=$(v DISTANCE); if [ "${B:--}" = - ]; then B=$(python3 -c "print('%.0f,%.0f'%($(v BEAM_CENTER_X)/.028,$(v BEAM_CENTER_Y)/.028))"); else B=$(python3 -c "print('%.0f,%.0f'%tuple(x/2 for x in ($B)))"); fi
+dials.import /home/user/gr/img/gv_$n/gv_${n}_*.img goniometer.axis=$AX beam.probe=electron slow_fast_beam_centre=${BC:-$B} distance=${DI:-$D} geometry.detector.panel.trusted_range=-1,65534 output.experiments=im$T.expt > im$T.out 2>&1
+[ -f strong.refl ] || dials.find_spots im$T.expt nproc=2 d_min=2.2 d_max=30 min_spot_size=${MS:-3} gain=${GF:-10} kernel_size=${KS:-5,5} lookup.mask=/home/user/gr/bs.mask output.reflections=strong.refl > sp.out 2>&1
+timeout 100 dials.index im$T.expt strong.refl unit_cell=103.3,103.3,103.3,90,90,90 space_group=I23 indexing.method=${ME:-real_space_grid_search} detector.fix=distance beam.fix=all max_lattices=1 output.experiments=m$T.expt output.reflections=m$T.refl output.log=m$T.log > m$T.out 2>&1
+echo $n axis $AX D $D B $B $(grep Saved sp.out) '| indexed' "$(grep -A5 '% indexed' m$T.out | tail -3 | head -1 | tr -d ' ')" 'rmsd' "$(grep -A6 'RMSDs by exp' m$T.out | tail -2 | head -1 | tr -d ' ')" $(grep 'Unit cell' m$T.out | tail -1 | cut -c1-60) "$(tail -1 m$T.out | cut -c1-100)"

@@ -1,0 +1,17 @@
+realsf.pkl seed 71 starts 1024 best 8 [1393 1391 1382 1382 1381 1380 1380 1379] median 1355 sd 8.6 same: 1 of 8, 1 of 64, lead 0.1 not recognised 127 s
+realsf.pkl seed 71 starts 2048 best 8 [1393 1391 1387 1387 1385 1384 1383 1382] median 1355 sd 8.6 same: 1 of 8, 1 of 64, lead 0.1 not recognised 276 s
+realsf.pkl seed 71 starts 3072 best 8 [1393 1391 1387 1387 1387 1385 1385 1384] median 1355 sd 8.7 same: 1 of 8, 1 of 64, lead 0.1 not recognised 388 s
+realsf.pkl seed 71 starts 4096 best 8 [1393 1391 1387 1387 1387 1386 1385 1385] median 1355 sd 8.6 same: 1 of 8, 1 of 64, lead 0.1 not recognised 468 s
+realsf.pkl seed 71 starts 5120 best 8 [1393 1391 1389 1387 1387 1387 1386 1385] median 1355 sd 8.7 same: 1 of 8, 1 of 64, lead 0.1 not recognised 526 s
+realsf.pkl seed 71 starts 6144 best 8 [1393 1391 1389 1387 1387 1387 1386 1385] median 1355 sd 8.7 same: 1 of 8, 1 of 64, lead 0.1 not recognised 592 s
+realsf.pkl seed 71 starts 7168 best 8 [1393 1391 1389 1388 1387 1387 1387 1386] median 1355 sd 8.7 same: 1 of 8, 1 of 64, lead 0.1 not recognised 654 s
+realsf.pkl seed 71 starts 8192 best 8 [1393 1391 1389 1389 1388 1387 1387 1387] median 1355 sd 8.7 same: 1 of 8, 1 of 64, lead 0.1 not recognised 709 s
+realsf.pkl seed 71 starts 9216 best 8 [1393 1391 1391 1391 1390 1389 1389 1388] median 1355 sd 8.7 same: 1 of 8, 1 of 64, lead 0.1 not recognised 763 s
+realsf.pkl seed 71 starts 10240 best 8 [1393 1391 1391 1391 1390 1389 1389 1388] median 1355 sd 8.7 same: 1 of 8, 1 of 64, lead 0.1 not recognised 817 s
+realsf.pkl seed 71 starts 11264 best 8 [1393 1393 1391 1391 1391 1390 1390 1389] median 1355 sd 8.8 same: 1 of 8, 1 of 64, lead 0.0 not recognised 872 s
+realsf.pkl seed 71 starts 12288 best 8 [1393 1393 1393 1391 1391 1391 1390 1390] median 1355 sd 8.8 same: 1 of 8, 1 of 64, lead 0.0 not recognised 934 s
+realsf.pkl seed 71 starts 13312 best 8 [1394 1393 1393 1393 1391 1391 1391 1390] median 1355 sd 8.8 same: 1 of 8, 1 of 64, lead 0.1 not recognised 998 s
+realsf.pkl seed 71 starts 14336 best 8 [1394 1393 1393 1393 1393 1391 1391 1391] median 1355 sd 8.8 same: 1 of 8, 1 of 64, lead 0.1 not recognised 1061 s
+realsf.pkl seed 71 starts 15360 best 8 [1394 1393 1393 1393 1393 1391 1391 1391] median 1355 sd 8.8 same: 1 of 8, 1 of 64, lead 0.1 not recognised 1115 s
+realsf.pkl seed 71 starts 16384 best 8 [1401 1395 1394 1393 1393 1393 1393 1391] median 1355 sd 8.8 same: 1 of 8, 1 of 64, lead 0.8 not recognised 1168 s
+winner against all-phases-zero: 0.29

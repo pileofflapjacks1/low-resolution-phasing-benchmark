@@ -21,6 +21,7 @@ Diffraction*, bioRxiv, December 2026, https://doi.org/10.64898/2026.12.21.775898
 | Lysozyme, second image set (not blind) | Solved with the preprint authors' weights (`later-searches/`) |
 | Papain | Too little signal. A later search with the corrected score did not solve it (`later-searches/`) |
 | Lysozyme, blind test, two attempts | Not solved |
+| Granulin, second blind test | Not solved, no claim made (`later-searches/granulin-blind-test/`) |
 | Rough model plus the signal, against standard refinement | Better on crambin and proteinase K; failed its rules on lysozyme |
 
 ## Contents
@@ -37,7 +38,7 @@ Diffraction*, bioRxiv, December 2026, https://doi.org/10.64898/2026.12.21.775898
 | `full-scattering/` | 60-beam calculation with known phases, and the corrected signal strengths |
 | `results/` | Phases of the two crambin solutions as CSV, and logs |
 | `review/` | Two checks run by the reviewing agents |
-| `later-searches/` | Work added from 31 December 2026: more starts, the authors' weights, a second lysozyme set, papain, a corrected score |
+| `later-searches/` | Work added from 31 December 2026: more starts, the authors' weights, a second lysozyme set, papain, a corrected score, the granulin blind test |
 
 The plans are working notes, kept as written, with dated corrections at the end. **Where they differ from the write-up, the write-up is right.**
 Two known cases: "all cases at 34 or below failed" was withdrawn, and the proteinase K density gain is 0.299, just under its 0.3 rule.
@@ -57,4 +58,5 @@ Nothing here was measured by us. All images are public on Zenodo (CC BY 4.0):
 - Proteinase K, collection B: [4121986](https://zenodo.org/records/4121986), [4121978](https://zenodo.org/records/4121978), [4121942](https://zenodo.org/records/4121942), [4282541](https://zenodo.org/records/4282541). Beale and others.
 - Lysozyme: [6037632](https://zenodo.org/records/6037632). Xu, Bengtsson.
 - Lysozyme, second set: [15527919](https://zenodo.org/records/15527919). Vlahakis, Flowers, Rodriguez.
+- Granulin: [4327580](https://zenodo.org/records/4327580). Waterman, Buijsse, Kotecha, Yu.
 - Papain: [14876608](https://zenodo.org/records/14876608).

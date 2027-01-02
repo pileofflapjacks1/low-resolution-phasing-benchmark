@@ -1,0 +1,2 @@
+import re,pickle,numpy as np; from dials.array_family import flex; from PIL import Image,ImageDraw; from scipy.ndimage import binary_dilation
+s=open('/tmp/zs/pa.txt').read(); p=[int(x) for x in re.findall(r'\d+',re.search(r'polygon = (.*?)\n}',s,re.S)[1])]; im=Image.new('L',(2048,2048)); ImageDraw.Draw(im).polygon([(p[i]/2,p[i+1]/2) for i in range(0,len(p),2)],fill=1); m=binary_dilation(np.array(im)>0,iterations=4); m[:4]=1;m[-4:]=1;m[:,:4]=1;m[:,-4:]=1; print(m.mean()); pickle.dump((flex.bool(np.ascontiguousarray(~m)),),open('/home/user/gr/bs.mask','wb'))

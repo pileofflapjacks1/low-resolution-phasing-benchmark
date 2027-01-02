@@ -1,0 +1,44 @@
+crystals 28 spots [3608, 3609, 3607, 3494, 3613] flipped 0110110111111010011001010011
+best 6847.2, next different choice nan, reached by 200 of 200 starts
+TEST right choices 28 of 28
+links 841585 623 s
+/home/user/gr/w/sim3f.pkl centric 452 with base not 0: 0
+/home/user/gr/w/sim3sf.pkl centric 452 with base not 0: 0
+all 795722 strength 29.2 sine -1.1 share of weight^2 1.00
+same family twice 726 strength 0.6 sine 0.7 share of weight^2 0.02
+three families 794996 strength 29.3 sine -1.1 share of weight^2 0.98
+three families, strongest 1331 83571 strength 16.6 sine -0.9 share of weight^2 0.21
+size 0-0.02 372767 strength 0.6 sine 1.6 share of weight^2 0.00
+Traceback (most recent call last):
+  File "/home/user/gr/code/lk.py", line 13, in <module>
+    for lo,hi in ((0,.02),(.02,.1),(.1,.3),(.3,1),(1,3),(3,99)): S(~d&(a>=lo)&(a<hi),'size %g-%g'%(lo,hi))
+                                                                 ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/gr/code/lk.py", line 9, in S
+    def S(m,n): m=m&(abs(W)>0); print(n,m.sum(),'strength %.1f sine %.1f'%(v[m].real.sum()/np.sqrt((abs(W[m])**2).sum()/2),v[m].imag.sum()/np.sqrt((abs(W[m])**2).sum()/2)),'share of weight^2 %.2f'%((abs(W[m])**2).sum()/(abs(W)**2).sum()))
+                                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+all 795722 strength -2.1 sine 0.4 share of weight^2 1.00
+same family twice 726 strength 0.7 sine 0.8 share of weight^2 0.02
+three families 794996 strength -2.2 sine 0.3 share of weight^2 0.98
+three families, strongest 1331 83571 strength 0.5 sine -0.1 share of weight^2 0.21
+size 0-0.02 372767 strength -1.1 sine -0.5 share of weight^2 0.00
+Traceback (most recent call last):
+  File "/home/user/gr/code/lk.py", line 13, in <module>
+    for lo,hi in ((0,.02),(.02,.1),(.1,.3),(.3,1),(1,3),(3,99)): S(~d&(a>=lo)&(a<hi),'size %g-%g'%(lo,hi))
+                                                                 ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/gr/code/lk.py", line 9, in S
+    def S(m,n): m=m&(abs(W)>0); print(n,m.sum(),'strength %.1f sine %.1f'%(v[m].real.sum()/np.sqrt((abs(W[m])**2).sum()/2),v[m].imag.sum()/np.sqrt((abs(W[m])**2).sum()/2)),'share of weight^2 %.2f'%((abs(W[m])**2).sum()/(abs(W)**2).sum()))
+                                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+sim3f.pkl seed 71 starts 1024 best 8 [4157 4157 4157 4156 4156 4131 4130 4130] median 3542 sd 56.4 same: 5 of 8, 5 of 64, lead 0.5 RECOGNISED 251 s
+winner against all-phases-zero: -0.77
+indexing 0 hand 0 amplitude agreement 0.94 winner map cc -0.008 phase error 90.4 ceiling 0.99 right in best 64: 0
+indexing 0 hand 1 amplitude agreement 0.94 winner map cc -0.014 phase error 90.8 ceiling 0.99 right in best 64: 0
+indexing 1 hand 0 amplitude agreement 0.20 winner map cc -0.000 phase error 89.9 ceiling 0.81 right in best 64: 0
+indexing 1 hand 1 amplitude agreement 0.20 winner map cc -0.002 phase error 90.0 ceiling 0.81 right in best 64: 0
+BEST -0.000
+SIGNAL indexing 0 hand 0 strength 13.2 sine part -0.9 | settled 3475, starts median 3542 sd 56.4, LEAD -1.2
+SIGNAL indexing 0 hand 1 strength -12.5 sine part -0.3 | settled 3469, starts median 3542 sd 56.4, LEAD -1.3
+SIGNAL indexing 1 hand 0 strength -0.7 sine part 0.6 | settled 3457, starts median 3542 sd 56.4, LEAD -1.5
+SIGNAL indexing 1 hand 1 strength 1.0 sine part 0.5 | settled 3461, starts median 3542 sd 56.4, LEAD -1.4
+FINISHED
